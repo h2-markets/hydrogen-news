@@ -1,6 +1,34 @@
 {
- "generatedAt": "2026-12-04T08:23:48.407Z",
+ "generatedAt": "2026-12-04T10:15:14.378Z",
  "articles": [
+  {
+   "title": "Green hydrogen production begins at BP’s Castellón refinery",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xV2FUa2Q5M1FjT3FEVXNUMXVsMlRhZUlHS1RxVHJoc21uZmt4QzgzWWtubnpzbmJwY2pRTUZfVTUyU2FKMzlBUWJiTURKRzBabEE2d2tpQlc?oc=5",
+   "date": "2026-12-04T10:12:51.000Z",
+   "source": "ICEX-Invest in Spain",
+   "origin": "Deal search: refineries and industry",
+   "image": "",
+   "topic": "Steel & Industry",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Germany, Luxembourg and Austria cleared to spend €2.1 billion on eSAF",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmwwcHlmc2ZTVmlnejdCd0VHaWNLM1JsZ3lsTnhuQ0tkdUEzdmtERkRHZGFWc29ITGZ5ZTVsUHpfQTFOYVBVU2l0R2xzMHZmdEJZUzBJR0lua05td0htS2R6ZHIxbkE3b0xaRjhwTGZKYk5XYzFQRDlGN1Z1QTIyZnBlTHBPRVY2WGlzdjFMSlM4MUlVOHBZ?oc=5",
+   "date": "2026-12-04T08:46:51.000Z",
+   "source": "energynews.pro",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Germany",
+   "market": "core",
+   "score": 7
+  },
   {
    "title": "Eisen voor waterstofsubsidie worden strenger bij potje van 780 miljoen",
    "titleEn": "Requirements for hydrogen subsidies are becoming stricter with a budget of 780 million",
@@ -121,7 +149,7 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkxvQnB2cXY4U2EtNEtkTWdyaXJxZTJNR2FSdlluengydkd2bTVuMENPN3lTS0tQMF9jc0I3bW9teFZQdGJCa0d1Z21NWWk2aVZfeTdVLUNVcHFucUJyckZ0VF94aVhuQkZlclpQaW9FSFFQUmxfRkFlRXU4aHdoQmlvMkprc0xnTGFTTzRzN3VfeUN4eWsxNjg3TndQTWs?oc=5",
    "date": "2026-12-03T22:34:23.000Z",
    "source": "energynews.pro",
-   "origin": "Deal search: cancellations and delays",
+   "origin": "Deal search: policy and auctions",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Benelux",
@@ -614,7 +642,7 @@
    "lang": "en",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQT3NUOXYyclFfWExCZURaa2R3V0JRZHhCYjc2LVduTWNrSzh4enpXNE45dWM5Ym1VcTl5eVNXazhETTA2VG5LSkhrbXlnSUZvR3NBbXVlS3VhZ29fLTZ2LURuRmg3VVNYMERDT0pEeVFQeXZqX240eFZ5LXVsSDk5aGxkYXE1bkpUWGZZMmE5UV9NQXpyMlN0UVVDdTRfQjlBUUJpMTZKYWRqN3JKNVBjdnNyR3NrR1BQV0dzVFJJYjJNOGlLTlVFMUpyM0Z3VjkzSGxxTGkzZWZ3ZXd4ekJhYVJHM0R3OXZsOVhvSkNhUV9OSTJD?oc=5",
-   "date": "2026-12-03T05:23:36.000Z",
+   "date": "2026-12-03T05:33:20.000Z",
    "source": "Hydrogen Insight",
    "origin": "Hydrogen Insight",
    "image": "",
@@ -1011,7 +1039,7 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXVkxxYXhBeDdwakdpMTBaS0ROenZTajFOdnp1QUtwUUNTQ01WUG1lQVl2VGc3dHppcjd4Z1pxNGNJems2RTBpREswM1BrOUxMcUxPYUhkLXlzaVNsX09rRS1FUUxjNE5mYVBtZk5tTHRRRHRhNVVV?oc=5",
    "date": "2026-12-02T11:38:15.000Z",
    "source": "SuaraGarut.ID",
-   "origin": "Deal search: Germany (DE)",
+   "origin": "Deal search: fuel cells and e-fuels (DE)",
    "image": "",
    "topic": "Production & Technology",
    "region": "Germany",
@@ -1676,7 +1704,7 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalVQbWNHWktMbF83OG12b3d6VERodTJDWFRuUThvZU1kUFZiNkxjbUxSU0dMTTlmcC1DXzE1TmR2REFRQURqcWNJYlVmeEc1OHpmX0pBLWhPVU1QdDVIM29OZllEbjZsMC1TMk5JNTF1RkgyZmdaUVV0QmNaSElwTGdFLXR1MjgtcmpyblB6aUh1NE53aFFhUUZQU0lTNVdESVNwMjRB?oc=5",
    "date": "2026-11-30T15:38:44.000Z",
    "source": "Hydrogen Central",
-   "origin": "Deal search: cancellations and delays",
+   "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Ammonia & e-Fuels",
    "region": "Other Europe",
@@ -1760,7 +1788,7 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVNlbTZQb21QaXBOa1h6LTdpNm1xUTZTUTNlcnh3QXF4VTZBaE93ZDAyRjJINzRFQnlQTEYtcmFtNzB2c2dYb3NXRVl3eENvVnl0RVM3anFOanRaWktYdDlZVzBJdHZZM1FxVWtiV3dvUVkyOW5aYXNtTUFyLXd1RmZreldHb1J3RWllQ2FnUWx2amJDTi1rYXBsa1Bsdjh1LVRuOUVjSWZpX2xuazNWS01RRlpTaFVldkl4QUhvSFFtUmxueElPUWZiVlZLUQ?oc=5",
    "date": "2026-11-30T15:13:40.000Z",
    "source": "Hydrogen Central",
-   "origin": "Deal search: cancellations and delays",
+   "origin": "Deal search: policy and auctions",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Global",
@@ -2520,7 +2548,7 @@
    "lang": "en",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdExXclA3VkVncFhGQnhnX0NoYmJ2ZGdDdzNseXdDa2FUMllJT0xFazFNcDIzblZkeWhYZWxGdnktZ2FWemkyOTJjaTJnWkRJY1hJU205NDU1MVRfcWJNNVV1OEQxalZBQS1veWtkU1VrdzFsMTFZTTE3N1piU1VZNlQzV1E1dThWTFczY2lsR2czM2NQcjNPMDRCYUx4TzRhejRfbzBKSmh4SlpkMmlFLXhsSlBCdEx1VUl0aWhrUC0xenp4YlVqQnk2RnExaDY5Wmg4QQ?oc=5",
-   "date": "2026-11-27T11:37:54.000Z",
+   "date": "2026-11-27T11:38:15.000Z",
    "source": "Hydrogen Insight",
    "origin": "Hydrogen Insight",
    "image": "",
@@ -4272,6 +4300,20 @@
    "score": 5
   },
   {
+   "title": "ACME’s $3.6 billion green ammonia project to boost India’s chemical sector",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeTNERXV2WUlqNEFLNzZxQ1d2enVSNDlqMkdiWWY1MzhCZV85d05MUjN2cDczMFlPUHJTTnBFNk9iTzZnNVVXeGhOSVhMN05KMDBoSHNCX19ELUJtek9QT2p3TTg1SGhYUGo2X2k0MXM5OWxUN28wX0QwOTRrSmZFYlBKam9sMG1yOEh6VWZBdGR4R0dIN2cyTXdqZmptS2QwV2hkdUdKVXVmTDc3eUxIbC1yTmsxRXRncGo5b0JLUmRIRlQySEE2TmpBa0hXbmtpSl9vTFhPdjdvQ3pxMFJhQkdpWDhBcVNkU3RqZzMwbFQ5NWNqSzl4d2xPQTLSAYICQVVfeXFMTy1ZVkZUM2hCZDUyZlAyNlNURDFwalNaZFJmY2pmcGpWY2V0dVh6cktENm9CN3lHVW1yaGk4OERnS0JjOUFiNHBYX0Q3QzFPLWdmQm9HTlIxd0pzMURsTWhFOHdrMFpSMDlaeWk1ZWdWX1pWX0NwbDVwaTdKeTBxYUxpOC1Fbk1CXzZnLXZzOTNjVDFBMUZ1eHN0Z1VtREZITGdrU01mTjk0NG0wNXV1Y2c5RUcxcXRlbEdZNTFFNW5KbFk1WUJJNC15Y2ctNTFmR1BDNjRzYVFYaW1TMkI2UkVKWllFOFBZTHJqZEJIb2lNM2RRTDZ1XzB6MFlMSzl0SDZ3?oc=5",
+   "date": "2026-11-24T08:00:00.000Z",
+   "source": "ET Chemicals",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 8
+  },
+  {
    "title": "U.K. Slashes Hydrogen and Carbon Capture Funding",
    "lang": "en",
    "summary": "",
@@ -4610,20 +4652,6 @@
    "score": 7
   },
   {
-   "title": "ACME’s $3.6 billion green ammonia project to boost India’s chemical sector",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeTNERXV2WUlqNEFLNzZxQ1d2enVSNDlqMkdiWWY1MzhCZV85d05MUjN2cDczMFlPUHJTTnBFNk9iTzZnNVVXeGhOSVhMN05KMDBoSHNCX19ELUJtek9QT2p3TTg1SGhYUGo2X2k0MXM5OWxUN28wX0QwOTRrSmZFYlBKam9sMG1yOEh6VWZBdGR4R0dIN2cyTXdqZmptS2QwV2hkdUdKVXVmTDc3eUxIbC1yTmsxRXRncGo5b0JLUmRIRlQySEE2TmpBa0hXbmtpSl9vTFhPdjdvQ3pxMFJhQkdpWDhBcVNkU3RqZzMwbFQ5NWNqSzl4d2xPQTLSAYICQVVfeXFMTy1ZVkZUM2hCZDUyZlAyNlNURDFwalNaZFJmY2pmcGpWY2V0dVh6cktENm9CN3lHVW1yaGk4OERnS0JjOUFiNHBYX0Q3QzFPLWdmQm9HTlIxd0pzMURsTWhFOHdrMFpSMDlaeWk1ZWdWX1pWX0NwbDVwaTdKeTBxYUxpOC1Fbk1CXzZnLXZzOTNjVDFBMUZ1eHN0Z1VtREZITGdrU01mTjk0NG0wNXV1Y2c5RUcxcXRlbEdZNTFFNW5KbFk1WUJJNC15Y2ctNTFmR1BDNjRzYVFYaW1TMkI2UkVKWllFOFBZTHJqZEJIb2lNM2RRTDZ1XzB6MFlMSzl0SDZ3?oc=5",
-   "date": "2026-11-23T13:42:31.000Z",
-   "source": "ET Chemicals",
-   "origin": "Deal search: final investment decisions",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 8
-  },
-  {
    "title": "Three Green Hydrogen Projects Slip Through The Trump Chopper",
    "lang": "en",
    "summary": "The startup Plug Power is among the green hydrogen stakeholders carving out more space for renewable energy in the US market, despite last year's sharp U-turn in federal energy policy. The post Three Green Hydrogen Projects Slip Through The Trump Chopper appeared first on CleanTechnica .",
@@ -4871,7 +4899,7 @@
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVHNwVVgtVmxXa3l3eFRWUDg0Mm51ODlxeEZlMVBlcWdWTjNwVEpkUjIwSlFGUTRkV19uaTVMN25qcm1iamd0TzRKRUFwZ2MtUlI1U2U0UzRUaks1R1RvVkk2bjlsSmUyM1h4M042dDhUeUtMUjNDV1ZPdFFfb0NaWE5NamFTWmNveDRvRkRzOF9YbU0zZ0tQSGM3eXAybi1TSnZlcmtkQ3piYkZhdURnVlJTSWdFQVlXQ2I4ZUd6Y0ZnbEJxbHp3cEFfbXUtcFROSVY5TnRGX3dVNzYzMjhhTGVR?oc=5",
    "date": "2026-11-22T19:03:35.000Z",
    "source": "PropNewsTime",
-   "origin": "Deal search: large investments and funding",
+   "origin": "Deal search: final investment decisions",
    "image": "",
    "topic": "Ammonia & e-Fuels",
    "region": "Global",
@@ -5043,7 +5071,7 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa1UyWUdiVGN3b3d3TnlhOW8wUl8yOU1tY3JlNFJ2MFdYXzNNUHkyeEpjX09ObU1vajhnVHNVcnpuSS03MUhFbmJONlRVU0NDV1JGXzZ4aHZUcFNSSFZ1aUtJdE5mZm52MFJ1c2xFRi1QdXFSV1A1eDBTY2wyOU1BTUNCdS1KOENoQXJ6U1hCbkNlTkNLWVBrRVp1SEtPVnZQQnNXbHJycXIxQlJT?oc=5",
    "date": "2026-11-21T04:48:28.000Z",
    "source": "Hydrogen Central",
-   "origin": "Deal search: policy and auctions",
+   "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Other Europe",
@@ -5323,7 +5351,7 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTdEZnFNN3RlbjM1U2x6V0JLUklJbFpNd2N2bHZfSmp1S3dpY3pXd253aHVrWi05aDZIVmQ2cmpZZ2RXYW0yS1REMmZReVJHWFp6cmFEdXNfaWotemhMOHVoQmJjYkplU1BPajE3VTBjTlhVTGJka254Tm5rc214QWVTQkhzWUZBMHo4UW9NRXZCbzc1MlJvdW9YcGRmZS1oWFdMY1ZxX1Y1b1FIdjd3X244TVVSdw?oc=5",
    "date": "2026-11-20T13:58:10.000Z",
    "source": "ChemAnalyst",
-   "origin": "Deal search: final investment decisions",
+   "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Investments & FIDs",
    "region": "Global",
@@ -6126,7 +6154,7 @@
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQYTYyN0lKZ3dMUWtuOW9wMHZVdGswY1M3TERRaTdjdXRwbDlIejM4T2lvNmwxdWE5Z1JvWktCenJ0OUQ0VkxRNld0UTFON2FDNmR2NE1HMjNJaG9heFJZYWdpaUtVOEVBOU5PZnFaRXFmMVR2eGZVMHJWWXVWaGhhYVNER1FOREtlNGJpY0xtX2p6WENpSWh2V2F2el9sYU03ZGkzYU9fUTA4bVNYTVNPNzZYREVfenA5MWEtal9YYVhyTnJlcFd2MFMxdnZHOVZac0k5eW5BV0FUZFZXYWYzN2R5WFJFTEZteFlqSUdTcGFvYUlVR2czY20ya0RZSVNwMThpYnNWM2ppZHRwajhEaFFzcw?oc=5",
    "date": "2026-11-19T12:19:00.000Z",
    "source": "Kalkine India",
-   "origin": "Deal search: project milestones",
+   "origin": "Deal search: final investment decisions",
    "image": "",
    "topic": "Investments & FIDs",
    "region": "Global",
@@ -6268,7 +6296,7 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLTNEdXowOFZsY0VnZl82clY2ZExtNndPRUdLcjBVRGpXSFdpdkM5ek9LRlAyeXBfZ2tNd1I3T3VCa2RraW02akthMGtiUkhrRVhOQk96eVZjUWJUQ3d0dVpLdEt3aWpqX2pxcTVYS3BFSnB5US1PU3RRNVBvQldhbTlGVXpZaTh2N1JEcFRZeGF6R3dYcWxhYXNQQkZyUQ?oc=5",
    "date": "2026-11-19T08:52:03.000Z",
    "source": "Urban Acres",
-   "origin": "Deal search: large investments and funding",
+   "origin": "Deal search: final investment decisions",
    "image": "",
    "topic": "Investments & FIDs",
    "region": "Global",
@@ -7093,6 +7121,20 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 11
+  },
+  {
+   "title": "EU Hydrogen Market: Electrolyser Projects Totalling 4.2 GW Secured – Deployment Remains Below Targets",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeU5TUXh5Q0NsUGdjamRMWnY1aFNELWY4UXZNckZoWTZLM3lhTXd6ek9KR2FvQjY4dG92UWpGVE1nX0F2aU9uWGhJZ2dsVkxONTU2VUVyYVQxQ1p5dllmWVJ6WUhOQlc5UDhNTGR0SXhmaVhhRGxxN1g0cjBxYkdHQUJqWGh3OG1tRFRWMEhEWlJrSnd6YzlqNzZkVDhkUVlqVUFGYUZva2w1TE13dWpETU5YRmtjM0l3ZWhJcllaajY1ZmRNaG5qZ0VFMXVEWWZWclR5TEJqeGM0c2VJZFFSd3B4enVXQ0R5U2xHc0tDaDc5aVJQS1E?oc=5",
+   "date": "2026-11-18T08:00:00.000Z",
+   "source": "Renewable Energy Industry",
+   "origin": "Deal search: final investment decisions",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 9
   },
   {
    "title": "Asahi Kasei, Circularise und Furuya Metal starten ein Projekt zur Rückverfolgbarkeit von Edelmetallen in Elektroden für die Chlor-Alkali-Elektrolyse - Demonstrationsprojekt zielt auf Versorgungssicherheit für die knappen Metalle Iridium und Ruthenium ab",
@@ -9239,20 +9281,6 @@
    "score": 11
   },
   {
-   "title": "India’s green hydrogen offtake commitments exceed 0.55 million MTPA: MNRE",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3pDUTJSS1JMalF3RkE4Z0pxQThjdWRqUWdaaHpacUd4QUk2alQ1Y3pkcHlnVzI3ZTVyencta2FORUZoUUlyakxHdTZKclZPOGJPRmJlOTB4eE1XaUJzbHNacUtlZWczYk0zRnhVR2t4MEdrNlNWUVY4eUxabkxLb2VZRVZuUlpLOTI3U3MtWmhkSkdpU1ktelFnSFdRSldLdi1qdnJvZzFMTFlVX0lJ?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "source": "Renewable Watch",
-   "origin": "Deal search: offtake and supply agreements",
-   "image": "",
-   "topic": "Offtake & Supply",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 9
-  },
-  {
    "title": "Hyd’Occ has been inaugurated; with a capacity of 20 MW, it is the largest operational renewable hydrogen production plant in France",
    "lang": "en",
    "summary": "",
@@ -9264,6 +9292,20 @@
    "topic": "Production & Technology",
    "region": "Other Europe",
    "market": "eu",
+   "score": 9
+  },
+  {
+   "title": "India’s green hydrogen offtake commitments exceed 0.55 million MTPA: MNRE",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3pDUTJSS1JMalF3RkE4Z0pxQThjdWRqUWdaaHpacUd4QUk2alQ1Y3pkcHlnVzI3ZTVyencta2FORUZoUUlyakxHdTZKclZPOGJPRmJlOTB4eE1XaUJzbHNacUtlZWczYk0zRnhVR2t4MEdrNlNWUVY4eUxabkxLb2VZRVZuUlpLOTI3U3MtWmhkSkdpU1ktelFnSFdRSldLdi1qdnJvZzFMTFlVX0lJ?oc=5",
+   "date": "2026-11-13T08:00:00.000Z",
+   "source": "Renewable Watch",
+   "origin": "Deal search: offtake and supply agreements",
+   "image": "",
+   "topic": "Offtake & Supply",
+   "region": "Asia-Pacific",
+   "market": "other",
    "score": 9
   },
   {
@@ -10984,7 +11026,7 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcUNoMVpLY0cyUkFvckJLdVJOZWpSa1R4Y0hHaHpiR0hYb1A0eThuMDgtM0pfMnBWRFlLRUdZV2xVUnlpTzluSjg1SFZsMExHQ1NpVlhDXzFVRUZzc0x5MVh3ZzBiV1FZQkpjTXhRei0zLTBoTWdPTHdpQThMNXEweWFtYktBb1R4RXkyTzFlSi1RU000d2I1dGlxaE5kNnZYb1Q4c01IY01pQ29rdkhUYjQ4eFN4cnpSRU5ZTWRNZDVQcXhrQlpIU24yX1h5Mjg?oc=5",
    "date": "2026-11-10T09:41:41.000Z",
    "source": "Review Energy",
-   "origin": "Deal search: policy and auctions",
+   "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Investments & FIDs",
    "region": "Germany",
@@ -11076,20 +11118,6 @@
    "score": 5
   },
   {
-   "title": "Scaling Low-Carbon Ammonia: Investment, Partnerships and Execution",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcmNETnFxdWdjTkhXTW5SbFI1WFNaWURpb1pXa05HS2c4bUI2X2FEVC1VcVFxMDNia3IxaUo5TDNPQ0pTbUI5T3RCandVbGJzSEZtaHpDNjdUVGxyWXF6R0l1SUlIaEs5WW9BUlNyLV9pNEpSQzJxTU8wRzhaMFhFdjBOY1NMVmVybU5ERl9Paml1STFkbTVFQklJZlR1cmRtYldfdWxJVzY?oc=5",
-   "date": "2026-11-10T08:00:00.000Z",
-   "source": "Ammonia Energy Association",
-   "origin": "Ammonia Energy Association",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 4
-  },
-  {
    "title": "‘There will not be enough green hydrogen export infrastructure in 2030 globally to ship planned volumes’",
    "lang": "en",
    "summary": "",
@@ -11097,6 +11125,20 @@
    "date": "2026-11-10T08:00:00.000Z",
    "source": "Hydrogen Insight",
    "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Global",
+   "market": "other",
+   "score": 4
+  },
+  {
+   "title": "Scaling Low-Carbon Ammonia: Investment, Partnerships and Execution",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcmNETnFxdWdjTkhXTW5SbFI1WFNaWURpb1pXa05HS2c4bUI2X2FEVC1VcVFxMDNia3IxaUo5TDNPQ0pTbUI5T3RCandVbGJzSEZtaHpDNjdUVGxyWXF6R0l1SUlIaEs5WW9BUlNyLV9pNEpSQzJxTU8wRzhaMFhFdjBOY1NMVmVybU5ERl9Paml1STFkbTVFQklJZlR1cmRtYldfdWxJVzY?oc=5",
+   "date": "2026-11-10T08:00:00.000Z",
+   "source": "Ammonia Energy Association",
+   "origin": "Ammonia Energy Association",
    "image": "",
    "topic": "Ammonia & e-Fuels",
    "region": "Global",
@@ -12101,7 +12143,7 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORG84QmJtNml6bVFDQ0UzdklJUWZrWEhBVTVhR2JfbW5mNnJ2VnlkVkNfR2l2bG1BblF5QUV6SzRpYjlKOHRMdmF0SU44VjhhTVlhYnRFa21IZS16MVkwQ2pnNXd6U1ljd3NVY2N3b3h3SmtXUkI5eE5maEVaRVRNVW94YlpoTVk2cVp5eFRiY0hLMXpfY0pYRnpnUGlqR2V0Nl9B?oc=5",
    "date": "2026-11-06T19:47:16.000Z",
    "source": "Dealroom",
-   "origin": "Deal search: policy and auctions",
+   "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Investments & FIDs",
    "region": "Germany",
@@ -13018,20 +13060,6 @@
    "score": 6
   },
   {
-   "title": "Hadean gains ARENA funding for pilot hydrogen facility",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0VIUGlOWWlMZk5XOHgxM0IxdFRIZ2JWSnYwZHJVQUlTQ2Z0MFlCTHpmcUc4bnFJNmRCRVZRRnhWaTFQZWpybjNIT3M2MlVFUGxfdDdCXzBoLXlXd0RlMmhTWHRTZ0ptZl9zYUw0aGxnXzRqQnkweUJnM1VDUXhTWHpvN3dNbGFfVDlHYXBmTnprNWdFQUdpdDVB?oc=5",
-   "date": "2026-11-05T08:00:00.000Z",
-   "source": "Renewables Now",
-   "origin": "Renewables Now",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 5
-  },
-  {
    "title": "Low-cost green hydrogen hopeful lands fresh grant to build pilot at site of proposed offshore wind hub",
    "lang": "en",
    "summary": "",
@@ -13041,6 +13069,20 @@
    "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Infrastructure & Storage",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Hadean gains ARENA funding for pilot hydrogen facility",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0VIUGlOWWlMZk5XOHgxM0IxdFRIZ2JWSnYwZHJVQUlTQ2Z0MFlCTHpmcUc4bnFJNmRCRVZRRnhWaTFQZWpybjNIT3M2MlVFUGxfdDdCXzBoLXlXd0RlMmhTWHRTZ0ptZl9zYUw0aGxnXzRqQnkweUJnM1VDUXhTWHpvN3dNbGFfVDlHYXBmTnprNWdFQUdpdDVB?oc=5",
+   "date": "2026-11-05T08:00:00.000Z",
+   "source": "Renewables Now",
+   "origin": "Renewables Now",
+   "image": "",
+   "topic": "Investments & FIDs",
    "region": "Global",
    "market": "other",
    "score": 5
@@ -14150,7 +14192,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 32,
+   "shown": 34,
    "status": "ok",
    "error": ""
   },
@@ -14162,37 +14204,37 @@
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 41,
+   "shown": 42,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 19,
+   "shown": 20,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 83,
+   "shown": 87,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: cancellations and delays",
-   "shown": 33,
+   "shown": 30,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 32,
+   "shown": 31,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: Germany (DE)",
-   "shown": 8,
+   "shown": 7,
    "status": "ok",
    "error": ""
   },
@@ -14204,7 +14246,7 @@
   },
   {
    "name": "Deal search: fuel cells and e-fuels (DE)",
-   "shown": 2,
+   "shown": 3,
    "status": "ok",
    "error": ""
   },
@@ -14216,7 +14258,7 @@
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 25,
+   "shown": 24,
    "status": "ok",
    "error": ""
   },
