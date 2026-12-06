@@ -1,6 +1,63 @@
 {
- "generatedAt": "2026-12-06T13:23:11.403Z",
+ "generatedAt": "2026-12-06T22:45:37.551Z",
  "articles": [
+  {
+   "title": "IOC to Set Up 5,00,000-tonne Green Ammonia Plant in TN",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGYxaGctN3ZsUnZndEU3Z2c4WUcwNExmR1RBaVEtZ1I3bnV0VU9qMFZFV0pUWjRNbWZMekd5cjFMTGMtOUxJZXg0c2dxWHRjUm1FOGNvejZCa2c2UklfMXZoMjV0ZV9iODRjTXpOb0QzZjVVMEM5YjhQbHdBWlIwWlk2VXc0RXlmRGs1Z2tQUGJjcUFRTXFsVlZaWGlPaDE0S3p0V0loUW9rV0tzSUJTMNIBtgFBVV95cUxQMmxzXzJUZHdMcHVWd2RveGRTcHdlQTB4M2lvLWQ2NlNSRXJMYnhIN3pNYld0emlSaGdtS0RqdjVldVJteHltSjctR0JYSmxVcmhhZU9hOTJoa3pGY0ZSRTRTYlFIQkpLa212RDN6M1gtUWtCUFVCUlB4aW1IRTZTRXBtWXkxaVUzN3lER1dwWmZnWHp1UXFLRTRHblRYdURIWE5GQ01tT1VJMTA4MEF6alprSzRqUQ?oc=5",
+   "date": "2026-12-06T16:52:04.000Z",
+   "source": "Deccan Chronicle",
+   "origin": "Deal search: refineries and industry",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Master’s Thesis: Experimental Investigation of Material Effects in PEM Water Electrolysis",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPczZjZzQtOVQ2dDh6X1JxclBSZ19xWDZrNUJhMHJJaTdOXzhCQm9IaVpGWWRqS21Ial9fbGNIeDRoSFAtczBIcFQ4YjZMdVFFUzNxMWxoUjZyUFkwWWdtTjFadzBpdS1haVp0YXIxbGVkelNSRHYxbzBjU2dueThpbGZoQkFHMklPMDRSTXBmMG5FV1JlYjhtSUhPVjRIODVZNDRmdFNFanlkU3RrQnpKYS16YTlKdXYxTlNsal9MLUNMRGVnMWJwUXhzSzFQbVA0RzVveVk3dlAyQW01UGNMWk9zemRaZw?oc=5",
+   "date": "2026-12-06T15:45:45.000Z",
+   "source": "Siemens Energy",
+   "origin": "Siemens Energy",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "A Working Hydrogen Station Drew Zero Bids. Germany’s Hydrogen Truck Exit Has a Disposal Problem",
+   "lang": "en",
+   "summary": "A hydrogen refuelling station in northern Germany was offered for sale for €246,000 in September. It was functional, had been serviced six months earlier, and nobody bid. The successful buyer would have been responsible for dismantling and removing the equipment. The completed Zoll-Auktion listing shows zero bids, not ",
+   "link": "https://cleantechnica.com/2026/12/06/hydrogen-station-zero-bids-germany-disposal/",
+   "date": "2026-12-06T15:05:44.000Z",
+   "source": "CleanTechnica",
+   "origin": "CleanTechnica",
+   "image": "",
+   "topic": "Offtake & Supply",
+   "region": "Germany",
+   "market": "core",
+   "score": 8
+  },
+  {
+   "title": "Drei Euro für saubere Energie: \"Grüner Wasserstoff kann so günstig werden wie Erdgas\"",
+   "titleEn": "Three euros for clean energy: \"Green hydrogen can become as cheap as natural gas\"",
+   "lang": "de",
+   "summary": "Grüner Wasserstoff soll in Industrie, Raffinerien und der Stromversorgung Erdgas ersetzen. Doch der Hochlauf klemmt. Die Herstellung ist zu teuer. Elektrolyseur-Hersteller Nils Aldag hält Schwarzmalerei für übertrieben - und einen Preisverfall wie bei Wind- und Solarenergie für möglich.",
+   "link": "https://www.n-tv.de/wirtschaft/Gruener-Wasserstoff-kann-so-guenstig-werden-wie-Erdgas-id31607412.html",
+   "date": "2026-12-06T14:55:06.000Z",
+   "source": "n-tv",
+   "origin": "n-tv",
+   "image": "https://www.n-tv.de/img/31607381/1796309777/Img_4_3/250/447145642.jpg",
+   "topic": "Steel & Industry",
+   "region": "Germany",
+   "market": "core",
+   "score": 6
+  },
   {
    "title": "India's IOC approves $1.8 billion green ammonia, petrochemical projects",
    "lang": "en",
@@ -16,6 +73,20 @@
    "score": 8
   },
   {
+   "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaDJjNXk0N2RvRHU2aHJlQ01MbXFUekdEYVdkczNmU2RiV1lzNnJ4bGFDX29xQlZwUmNTMVRsb1J1ZmFnMFo5eWE4b3RubVdBZ2ZmbWd3S0VyZGJwTXJtbnNWTHFza0JtNXluUUpmbTh1TlVrck0wSjB2cDZzeG9Kdml2WGxOWVh2S01TM1VlaTh2aGpHTXI3RG1nR0VucDJmNS1CcEFJZ3RGN1dUaWV5a0tFN0NTYlMxQmU0RzByZ1M?oc=5",
+   "date": "2026-12-06T11:39:17.000Z",
+   "source": "TIKR.com",
+   "origin": "Deal search: fuel cells and e-fuels (DE)",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
    "title": "Indian Oil approves ₹16,649 crore investment in green ammonia, refining and petrochemical projects",
    "lang": "en",
    "summary": "",
@@ -28,20 +99,6 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 5
-  },
-  {
-   "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnFrZTFUS2gwT29mdncwSjJNdVdKeThpOUdrcWdyelVBYzlZUHBSVWdZdzZtN3hDWFRMbW51NnhPWUdNNHBKcjlmR1ZxZG9OUGNjQThFQ1RiUHVBMjd2T1U0LW01dk9jWDZlVlBGN3VJdmxua2lQODVReVR6Q1l3WThKcjdfSXVJTTl4UlpUemFsNFdJNGVCVWgzS2I4NV9kZ0pJbk1MeXBvY3h1VWR2SlEzay15czBXUjBKQUJvYzZlUQ?oc=5",
-   "date": "2026-12-05T15:35:19.000Z",
-   "source": "TIKR.com",
-   "origin": "Deal search: fuel cells and e-fuels (DE)",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Global",
-   "market": "other",
-   "score": 7
   },
   {
    "title": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test",
@@ -184,20 +241,6 @@
    "region": "Global",
    "market": "other",
    "score": 4
-  },
-  {
-   "title": "Master’s Thesis: Experimental Investigation of Material Effects in PEM Water Electrolysis",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZlk3N1R2eTZXSXI3T3ViamNETWN1MXF3LWRiVTROaXhTLUg1TWlDclBySFl6RHAyWU92RVJVTXA3dENpc09fT3VrQk5uYkl6ckpkVEFtMmtoZmZLSm5VMmdhaE5OZFJvWF96RUh5VkJuNFA1eUtqTkJ3LXNIdnBUZHZ6WEJ2b0lQRi1qYUY4czNVY2hzM3l1TC1BeHY1VEl5VDlNQTkzaWZQUjlubU9aOGt0bWcyR0dSZHp4a0wybVRuUjRTUVhfa29CaGVEdnplaWs3ZUkyd1RUcFdCYlVqemFjNUFERHljQXA0Z2VfOWhXVUhEOWlsbw?oc=5",
-   "date": "2026-12-05T00:39:58.000Z",
-   "source": "Siemens Energy",
-   "origin": "Siemens Energy",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Global",
-   "market": "other",
-   "score": 5
   },
   {
    "title": "bp and Iberdrola start operation of green hydrogen plant at Castellón refinery",
@@ -475,7 +518,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN0NPaG1pZTdNRER5VE5QYjJYVFRrenhLNm9VSFN0ZDEwZ2JiZng4WFJONWU2Q2xJRVVXbU1mOHkySTVwVENOTGdjcjdwZ2Z2cnBjNk8xcHljUkZuNmhTUU5aZWJWVVBkUHNLcEstYjdId0JCNnJFV2luemwtTmxnRE5VdzYzYjV4YWRxSTdzX1JQeUVOVEwzallqbk54dFAzRmFfRzZTUkE2QVAteWRUSU5kT3RvXzBRejRtbl9ZQnJQcHI0SHdRLTNn?oc=5",
    "date": "2026-12-04T13:39:21.000Z",
-   "source": "Ontario Newsroom",
+   "source": "ontario.ca",
    "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Investments & FIDs",
@@ -556,6 +599,20 @@
    "score": 4
   },
   {
+   "title": "bp and Iberdrola Launch Spain's Largest Green Hydrogen Plant at Castellon Refinery - News and Statistics",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMFlaLXFzT095bDJSTlZaTGkzMUNNYnJPR04zb2tZX2E0VF8zbmd4WXBPS2FxX0hNaWhFX0tZY2lSZ0FKa0JCZHVrNWdMYmdMdDgwclpUSUk2Mnk3bHJhWVpDalBKZjFxOWloX0NkVjJYTnJoRXdJZl9QQml3cDVoLVkxMzE5bGZGXzduVFpaSVVUbjhPaWx1VGx0dGpJTFpUQnFiQw?oc=5",
+   "date": "2026-12-04T11:21:49.000Z",
+   "source": "IndexBox",
+   "origin": "Deal search: project milestones",
+   "image": "",
+   "topic": "Steel & Industry",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 5
+  },
+  {
    "title": "bp und Iberdrola nehmen 25-MW-Anlage für grünen Wasserstoff in Castellon in Betrieb",
    "titleEn": "Bp and Iberdrola commission 25-MW green hydrogen plant in Castellón",
    "lang": "de",
@@ -568,20 +625,6 @@
    "topic": "Production & Technology",
    "region": "Germany",
    "market": "core",
-   "score": 5
-  },
-  {
-   "title": "bp and Iberdrola Launch Spain's Largest Green Hydrogen Plant at Castellon Refinery - News and Statistics",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMFlaLXFzT095bDJSTlZaTGkzMUNNYnJPR04zb2tZX2E0VF8zbmd4WXBPS2FxX0hNaWhFX0tZY2lSZ0FKa0JCZHVrNWdMYmdMdDgwclpUSUk2Mnk3bHJhWVpDalBKZjFxOWloX0NkVjJYTnJoRXdJZl9QQml3cDVoLVkxMzE5bGZGXzduVFpaSVVUbjhPaWx1VGx0dGpJTFpUQnFiQw?oc=5",
-   "date": "2026-12-04T11:21:49.000Z",
-   "source": "IndexBox",
-   "origin": "Deal search: refineries and industry",
-   "image": "",
-   "topic": "Steel & Industry",
-   "region": "Other Europe",
-   "market": "eu",
    "score": 5
   },
   {
@@ -12833,6 +12876,20 @@
    "region": "Global",
    "market": "other",
    "score": 8
+  },
+  {
+   "title": "Feds, Alberta government to fund more than $470 million in new blue hydrogen energy complex",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2lnczBnSHdjRDhIREVyc0JleVFVZEZMd2YtMHR6UXRrMTUyX3NFYk4xN1VhYUxJQ0NzLVBRekZmdVF0OEw5S1JJZFhWemhtOF90RHpFNW5FMEZGUU15RndzclZoWGJVSkVqRmJQc2p3cXlRcEVsTnhnRnhQTTBSYkpESGVVMUt4R2o1TFpROXJ6UFgwU1RZM1M0T1p6V2dsM2lLQlNsV0cwc3FWUkUxOWJKeF8zZVpGdGNBZ2JBQkZCLU1laXBwYkEzQlp4aFU?oc=5",
+   "date": "2026-11-07T08:00:00.000Z",
+   "source": "Edmonton Journal",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Global",
+   "market": "other",
+   "score": 7
   }
  ],
  "sources": [
@@ -13012,7 +13069,7 @@
   },
   {
    "name": "CleanTechnica",
-   "shown": 10,
+   "shown": 11,
    "status": "ok",
    "error": ""
   },
@@ -13162,7 +13219,7 @@
   },
   {
    "name": "n-tv",
-   "shown": 1,
+   "shown": 2,
    "status": "ok",
    "error": ""
   },
@@ -13792,7 +13849,7 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 86,
+   "shown": 87,
    "status": "ok",
    "error": ""
   },
@@ -13834,7 +13891,7 @@
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 21,
+   "shown": 22,
    "status": "ok",
    "error": ""
   },
