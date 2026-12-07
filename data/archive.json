@@ -1,6 +1,405 @@
 {
- "generatedAt": "2026-12-07T07:58:47.823Z",
+ "generatedAt": "2026-12-07T21:49:38.330Z",
  "articles": [
+  {
+   "title": "India’s CGS eyes 2027 FID for renewable ammonia project",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSDc3SFJUdk9wWkJjaDFGbEl1N0hqOXFLdmRrYVllT0wtLVRkNFRMVmhuSXBROUlnbXNyVEk0UHRScGVjMW1xS2ZqSFNEU3VlY3VuSy1WWWVUcG83MkUyREstV3VmdWx1cDNWek9vcXdwaER6RlpEZDlWUjRpTmdpQzFkbmFGdzBSYUV0dnFCUVd4UXU3d2lWdE9ZVVdzRDROYzVhZjZ4NVNtck9Ra1lsOXZsTjlENjNDTVllaXBzUFZ4Tkp4TC14ZHdn?oc=5",
+   "date": "2026-12-07T20:50:57.000Z",
+   "source": "Argus Media",
+   "origin": "Argus Media",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 9
+  },
+  {
+   "title": "EU approves €300 million Dutch state aid scheme for industrial green hydrogen",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTEI5bVJlcnpKazZiNU9ENkJReFItaV9yOGZuMWtaTHowdUJDbDkyU0pfSXloUGcyNFoybUMydnRRQXFDRy16RDVwQU5OcUtUeUo1VlBNcldmbklpVVd1eFFJWWFjbXBhd1ZRa1JTSnFYelQ5bTgxRFNNLUtMeFgxaHcwSXdSbzMwU0M4R0pwRWVoVk5BRHdhQ0NmeHZrakRiTWQybTFVS3loREx0OTdyZTJXczJXbGQxQ19ZR3ZiSU9IdWJSNi05YjlDbk5zU3FVZ0JR?oc=5",
+   "date": "2026-12-07T19:08:35.000Z",
+   "source": "Upstream",
+   "origin": "Upstream",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Benelux",
+   "market": "core",
+   "score": 10
+  },
+  {
+   "title": "Rotterdam: Wasserstoff brennt in Leitung, europäisches Prestigeprojekt schon vor Inbetriebnahme gescheitert?",
+   "titleEn": "Rotterdam: Hydrogen burns in pipeline – has this prestigious European project already failed before it has even been commissioned?",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNa2hzRjJlTFB3Vm04c21xdjFMZk1MeVdGVm5FS2ppaFlxU3Z6TUZFSXRsZWxlWXJvdjE0TVlCNkUybGdxRVdhb1p6ZkFYckpqZ0N3WWU4YlVLRktaN1ZhNFFjR3NaSkNKYmI0dU1TNF92Y2d1TDdjdG5LeUxLQlZhSS0tcXRlMkVNd0lkVU1PLVRZTU1NbV9lc1htODNRVUNVVW5TeXhqU0lxTEtDOEJoSm1taEdaTlcySC1kVUZPbGJuTHIxWjM2Q2I3WmVNN0lzVEpLTm5hQjExRVNYVGpUUEM1SGgtQnJVV1ItVlUxbGg0TjQ?oc=5",
+   "date": "2026-12-07T18:12:16.000Z",
+   "source": "Tichys Einblick",
+   "origin": "Deal search: project milestones (DE)",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 5
+  },
+  {
+   "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
+   "lang": "en",
+   "summary": "[…] The post Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments appeared first on Hydrogen Europe .",
+   "link": "https://hydrogeneurope.eu/commission-makes-e5-2-billion-of-eu-emissions-trading-revenues-available-for-clean-transition-investments/",
+   "date": "2026-12-07T16:48:27.000Z",
+   "source": "Hydrogen Europe",
+   "origin": "Hydrogen Europe",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 8
+  },
+  {
+   "title": "PowerCell Secures SEK 15 Million Engineering Contract Within Hydrogen-Electric Aviation",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/07/electrolyzer/powercell-sweden-secures-sek-15-million-engineering-contract-within-hydrogen-electric-aviation",
+   "date": "2026-12-07T16:21:24.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "Indian Oil Gives Initial Approval for $1.09 Billion Green Hydrogen and Ammonia Plant in India With 500,000-Tonne Annual Capacity",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/07/h2/indian-oil-gives-initial-approval-for-1-09-billion-green-ammonia-plant-in-india-with-500-000-tonne-annual-capacity",
+   "date": "2026-12-07T15:54:49.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 11
+  },
+  {
+   "title": "Fire breaks out at Rotterdam hydrogen pipeline",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRm92ZDNXTTZNU1p4OGotMlUzaEJKVTRHdXN4UWFkTEJkTWpOblNQSEk1OVlVQlNlVGdleGU1Q0dLZ2dPeVg0Wm9oT3JMNUdpdW56NTAyVGM3STVxQ2M5OWowbm5vaS1wb0lqamJTSWExZDQxRFVaQmhKdHBpWHExWi16SEFNdE1Bay1zMG05dw?oc=5",
+   "date": "2026-12-07T15:50:19.000Z",
+   "source": "Renewables Now",
+   "origin": "Renewables Now",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Benelux",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "Indian Oil approves $1.1bn green hydrogen and ammonia facility",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaENMdFE2OTNLSThKeXhYWktWUmdkdmxZc1AwdGJMTjNxWmRVdzBoOXkxczlHMnpEQ0dLMEpnOWMwb3NUOEItOURyaVRTeGZjbkxUVDEyNFl3d2FjNG5kakgxQnhKWEUtTkxwczJucnlUWlF4MkJVTEdmVkNDVndOeE42VS1obXgwRF9fUHlQLU5uZVdvbjQzaVlrUWZHODFPUU1tYnFSY1p6N1NpbVRiX252NnBfdzA?oc=5",
+   "date": "2026-12-07T15:23:12.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "China Electrolyzer Capacity Report: Nov. 15–30, 2026",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/05/electrolyzer/china-electrolyzer-capacity-report-nov-15-30-2026",
+   "date": "2026-12-07T15:07:15.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 4
+  },
+  {
+   "title": "EU Opens €500 Million Hydrogen Bank Auction",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/07/h2/eu-opens-500-million-hydrogen-bank-auction",
+   "date": "2026-12-07T15:00:07.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 10
+  },
+  {
+   "title": "Europe’s Hydrogen Needs Jump 2.7 Times When Cheaper Industrial Options Are Blocked",
+   "lang": "en",
+   "summary": "Europe’s hydrogen infrastructure plans depend on what its factories, airlines and shipping companies can buy instead. A new TFIE Strategy scenario analysis finds that physical hydrogen use across selected European industrial and transport markets rises from 1.887 million tons a year in 2050 to 5.119 million tons when f",
+   "link": "https://cleantechnica.com/2026/12/07/europes-hydrogen-needs-jump-2-7-times-when-cheaper-industrial-options-are-blocked/",
+   "date": "2026-12-07T14:30:16.000Z",
+   "source": "CleanTechnica",
+   "origin": "CleanTechnica",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 10
+  },
+  {
+   "title": "Oxford-based Electrogenos raises €6.71 million to deploy its first megawatt-class green hydrogen electrolyser",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY0l3dGhHTkJGb0JxM1VlYndUeFNraS1ycUg0cDVET3hDU1cta0FJdWVnTWZESnlOdmFpZ2x6emwyRFpqZVNBa3B0ejd1R0tPUnctUUMtRy1neWJIRjFMemMxbWZKYVpIbTlLT2RPcWQteDA5SjhDZFZxc19xR0Ywc0JxN2dQa2hkdWJfUFNDSkZaVHpPY0JDLVo5cnRwdEVHODRlUXJaVlhoWFROVTRHaHBQMFVJd2VMX2xFeWJfZk9Ka1BWRjNHNTRIUmxFNVRoN1lfSnhPRTZLWjZtd1FR?oc=5",
+   "date": "2026-12-07T14:11:51.000Z",
+   "source": "EU-Startups",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "Hydrogen fire breaks out in Rotterdam after leak from pipeline",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdk53QXJTREJwSWxraTM4b3ZDSHNQejFsbUpQOTBveU1CUWFfRTJabUlqNl8xTzZpc0VYb2V6MTk3TlhkVDFaZDdxSURaY1ZrcmdGeHZUU2VraW5VY0tjdjhTb3JVQUV3dGllRU11YnptUERZckdQTEd0Sk9MLVpLdUs5MFVBM01XUmhQSHhLb3BCcWJfX2lfdkdVQ1JKdGhQVVlZVEFZdjkxR3k0cnh3c3ZTZExmSjdO?oc=5",
+   "date": "2026-12-07T14:08:12.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Benelux",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "EU Launches 500M Euro Hydrogen Bank Auction for 2024",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOS0wUEI1MlZ0YXpCWFV4ZEtEaG41cmFLZ3Z0Y0J2c2ZhYTdvWm8za21kRDBERUd5RS1pWC1Ud1NYcGRSdF9jcGxnUW90Y29venVfc2ZNM0dLcWo0Y1lBeHlvLW5QaXdXSThuNF81M003RXNQU01rS3h5TFZSLUNvX05pb1Nzejg5eWFj?oc=5",
+   "date": "2026-12-07T14:00:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 8
+  },
+  {
+   "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+   "titleEn": "Fire in hydrogen pipeline brings Rotterdam port to a standstill",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42RUdqakNxZDUza25JdWxGZmlDMVFncHRaNC1YUUs1RVUzdG1MZDNKV21TSGdiMmNSWl9qX3hoRTc5VnNSN3k2Q1dLRHhDdERsTEVEZ3BJUWx1RHBDaWo5UVpOMnprVnd6ckJPekFzZ2hQdlpYZTZ4UWFoTQ?oc=5",
+   "date": "2026-12-07T13:56:04.000Z",
+   "source": "Tagesschau",
+   "origin": "Tagesschau",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "Großbrand in Wasserstoff-Pipeline führt zur Sperrung des Rotterdamer Hafengebiets",
+   "titleEn": "Major fire in hydrogen pipeline leads to closure of the Port of Rotterdam area",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtTWpSTHRqZllLeTl1WkZGRjJLUlRJdEtFOVVoMGc0ZVVBRkkyQnZ1ZXhoNVp4UG9XS2k0NkdYOGxhUk1YUE1EaGo0T1N6NjljYkRsYkVGZEh2Vm4xbVUw?oc=5",
+   "date": "2026-12-07T13:56:04.000Z",
+   "source": "Tagesschau",
+   "origin": "Tagesschau",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "Hydrogen pipeline fire disrupts Rotterdam port operations",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNVFjUFcwRDhXYlhFeUd5Z1ZMQjFDX3JWVDRWRDVEV0hTV2M3NzZMdDBJUkQ3eks4ZXdFbVkxdmIyVUNTQ0xSaXJWNjFacHM0b2lLSXJhNFNWMjk4UTUxR0FERHU1M1FkUDNneC1tSEVGTTZWWUEzbjQ5NHdXYzZlc1dZemJLZ0E?oc=5",
+   "date": "2026-12-07T13:55:17.000Z",
+   "source": "Splash247 (shipping)",
+   "origin": "Splash247 (shipping)",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Benelux",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "€500m European Hydrogen Bank auction opens call for proposals",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeUxvX2wySDV4UkMzNGpBaExROEhPT0g4SUMzcmFSVHFjTDBuTjNmQ2RXc3I0eEFTb09JaWNFOUYyQmhwQjJjZjlPZk11d20wSVk1V2hUSFdZNUFTSm1hbzRXSVZDVXpHaVpzNUM2NUp1MEd2OU1INXA4Q0hjOWF1MF9PNEZTWC1tOTFRZnlDUE5mb2ZwWXhXcEhlbUFYM2dxQjhfUmV3Q1pkdm1POXc?oc=5",
+   "date": "2026-12-07T13:15:48.000Z",
+   "source": "gasworld",
+   "origin": "Deal search: policy and auctions",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 10
+  },
+  {
+   "title": "PEM Motion advances fuel cell range extender for trucks",
+   "lang": "en",
+   "summary": "RWTH Aachen spin-off PEM Motion Innovation aims to bring a hydrogen fuel cell range extender for heavy-duty commercial vehicles to series production. The RWTH Aachen Campus Innovation GmbH has granted the company the usage rights to the research project 'SeLv'.",
+   "link": "https://www.electrive.com/2026/12/07/pem-motion-advances-fuel-cell-range-extender-for-trucks/",
+   "date": "2026-12-07T13:00:00.000Z",
+   "source": "electrive",
+   "origin": "electrive",
+   "image": "https://www.electrive.com/media/2026/12/202612-pem-rwth-aachen-brensttofzellen-lkw-range-extender-400x267.jpeg",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "Electrogenos Raises USD 7.3M for Electrolyser",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdUUxQ1Nhckl3OGJ1eFBiVHl6dURyaXAycjVpYVo0dnlfV1pkZWg5QWZNTHg3S1dzUEdrVWRuQXROSmdrakIyREV5clVWVS1wcFhQTnYweUFweXpKb3lNTFJxTWRMWXVOUXJIU1lnX3ExZW9UOVFjaFgyUFJ6NDVEMTlKQQ?oc=5",
+   "date": "2026-12-07T12:25:00.000Z",
+   "source": "Wisevoter",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "Electrogenos Raises USD 7.3 Million to Build Its First Megawatt-Class Electrolyser",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmg2SGQ0RlE4ODFlalM4ODFkUDFwSE1ZSjE4ZVU5QWJhWFVlS3BYVUdKaGtlWjdQdVlBZ0Q0akhvYkl1QjJVYUoxYWxPemZCU2Mwc0M2dV96UXgxYUcxVk9Na1RiS3dGVjlFcjhROWc4NHgxazZOT1Vsdi1udmdCbXQtZnowMXRHZ2d2RkhkZWJfT2xrQldzQkd3cGViOUE0dWdvbC1BbEJJQkMxZGl0U3RJTFhtYl9pSnc?oc=5",
+   "date": "2026-12-07T12:04:09.000Z",
+   "source": "greatreporter",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "Methanol Reformer schließt Werksabnahme für PowerCell-Projekt mit DLR ab",
+   "titleEn": "Methanol Reformer completes factory acceptance for PowerCell project with DLR",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdldaMTQ4Y3puNG9URWFPTk9Ca2lyTklEQk5UaXR6cTdYNkdzYTlXbFdDTl8wd3RkcHpOdHFNVE50Z2NGRUtIclFjOHhyZFJiRDFWRVpqSmRIUEp1LTBOUEFZTlhoZmtIZkxQZ0RGTEExZXdpUVdsbnJLMjhKZkVqTExzcWJhSlhXN2pqaFlON0xLbnhXWjJfTTg3Q2JITlprSXR1SHhVS0lzdm1YUTNGTGdLNERWUQ?oc=5",
+   "date": "2026-12-07T11:52:56.000Z",
+   "source": "HZwei",
+   "origin": "HZwei",
+   "image": "",
+   "topic": "Offtake & Supply",
+   "region": "Germany",
+   "market": "core",
+   "score": 7
+  },
+  {
+   "title": "Großbrand in Wasserstoff-Pipeline legt Hafen lahm",
+   "titleEn": "Major fire in hydrogen pipeline paralyzes port",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWtCblNST1V5LTdmdWhRSjliUjNRRHE2cWhteTRxOXU4V3dxQkxuYUJfeUZjbjFGbVdiWkNVN2RQTF9LV3dXRzJ1d2YxaVgyb1ZiZnVOYXlxaUtPclBNU3ZiUGFJZ2V4azNRRENjbl9mWnNBa1VOYXUtTEJia0ZOb0pqYTJVM2cwQ2pKLTEweU8ta0lITUp5Mm1VQVNudzVTZkduRHFPMkRWM1RJVG5iUlZsWU5rbUpqRHpWWl84c2pxUnM?oc=5",
+   "date": "2026-12-07T11:20:00.000Z",
+   "source": "Energie & Management",
+   "origin": "Energie & Management",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "EU RFNBO rules and RED IV uncertainty slow some green hydrogen investment",
+   "lang": "en",
+   "summary": "EDP has reportedly paused some renewable-hydrogen projects as EU uncertainty grows around future RFNBO demand rules and the post-2030 RED IV framework. The current EU hydrogen rules remain in force, but developers are waiting for clearer signals before committing capital.",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-eu-rfnbo-rules-and-red-iv-uncertainty-slow-some-green-hydrogen-inv/8577244/",
+   "date": "2026-12-07T11:02:33.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1796641353019.jpeg",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 11
+  },
+  {
+   "title": "Leck in Wasserstoffpipeline löst Brand aus",
+   "titleEn": "Leak in hydrogen pipeline causes fire",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVpCOTNvaW9vQ2UxSnJHaW0ySElHdzhHNjZ2NnJ2RFJiVjVkNTBsaXg3NU5CUFdkdkV2STBxWkZVdEdYN1BvZlFOSXBmS0JRZ3NoZFRxd2hXX3YwVGVtanNmNzJQWEI5U3IzTXNtTEFvb3E2aFlhcFRESnZqaFZqOGRLODg0YTFFbGdVYVpiZDdXZUE?oc=5",
+   "date": "2026-12-07T10:52:00.000Z",
+   "source": "energate messenger+",
+   "origin": "energate messenger+",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "A hydrogen pipeline leak and fire closes parts of Rotterdam port and halts trains",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGJsWE9hZFJNQ3NRVFdsd0xHb1U0cFVDYVk5ejdDX2pQajFyUC1sQ3d3OVE5SW9aWE5ZZGNrM0FtV2Zib3JJZzNkQXZlcTRMWE83MVlHZHg4UVp6dVhSVG1IdkZMdEl2enY3bmdDc0ZBR1RrYk1jLTdsRy1KRjBIa2swSmtIMnRjREdLWjJUSnNRSXpCcURF?oc=5",
+   "date": "2026-12-07T10:03:00.000Z",
+   "source": "WTAE",
+   "origin": "Deal search: cancellations and delays",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Benelux",
+   "market": "core",
+   "score": 6
+  },
+  {
+   "title": "Europese Waterstofbank halveert ruim: 500 miljoen euro in nieuwe veiling",
+   "titleEn": "European Hydrogen Bank more than halves: €500 million in new auction",
+   "lang": "nl",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjhERmJsMnN4MjlnNVRHaG01T2VwMll5a0FBeEQ3TkNEUXM5T2hIMmJPb3RIYnhob21iS2pnTkN3NzQtS0s5b2E1dUMxSkotVXlrYUhCQ25yQ04wTVdPNzNyS3ZFd3FDTDlHNDJybFhGYlhiSzdjVExwMF83QkFFSk00bmhPN3RaaERyTTlnZnI2N2xEc3lMUXJuV184NnNkNGVKTUhSUnlHN21yTmdqWA?oc=5",
+   "date": "2026-12-07T08:38:52.000Z",
+   "source": "Industrielinqs",
+   "origin": "Deal search: Netherlands (NL)",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Benelux",
+   "market": "core",
+   "score": 7
+  },
+  {
+   "title": "INTERVIEW | Combining biomass and electrolysis can cut the cost of renewable ammonia by 25%, says Indian developer",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNc21xTm52bG5MY252RXA0QlNPUnFrSF9GQVNPMjRZakhmTmVfUDRKWHY1OXNWYk04VDh3SnEtbjVnalpPZ1U3M2wtYXY3a2NxTTBkRnRrOFVJNDVaakd1Vnc0VmRqSHRIWXkxTnAtanE0aDFqeGRvLWp0MVpqQ2Z3NFpBWE1Ud3g2NS1HZE0zUTk1elhNYjVSSVhEdmZFakJjRGpiX3FsemlBdG5fRFZaVVYxYmpNb0Y5aVF2SENPVWxxM0ZFUWRhY3dGM0lZdy1GRnVoLVVfeE5IUVBmbU02c0RjMGYwNHBmZmotZ2N4TTFLQWhmOG9LeQ?oc=5",
+   "date": "2026-12-07T08:08:12.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 3
+  },
   {
    "title": "Elektrolyseur auf Freiburger Energieberg versorgt 22 Müllfahrzeuge mit Wasserstoff",
    "titleEn": "Electrolyzer on Freiburg's Energieberg supplies 22 garbage trucks with hydrogen",
@@ -45,20 +444,6 @@
    "score": 8
   },
   {
-   "title": "INTERVIEW | Combining biomass and electrolysis can cut the cost of renewable ammonia by 25%, says Indian developer",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNc21xTm52bG5MY252RXA0QlNPUnFrSF9GQVNPMjRZakhmTmVfUDRKWHY1OXNWYk04VDh3SnEtbjVnalpPZ1U3M2wtYXY3a2NxTTBkRnRrOFVJNDVaakd1Vnc0VmRqSHRIWXkxTnAtanE0aDFqeGRvLWp0MVpqQ2Z3NFpBWE1Ud3g2NS1HZE0zUTk1elhNYjVSSVhEdmZFakJjRGpiX3FsemlBdG5fRFZaVVYxYmpNb0Y5aVF2SENPVWxxM0ZFUWRhY3dGM0lZdy1GRnVoLVVfeE5IUVBmbU02c0RjMGYwNHBmZmotZ2N4TTFLQWhmOG9LeQ?oc=5",
-   "date": "2026-12-07T05:33:07.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 3
-  },
-  {
    "title": "Indian Oil approves $1.8 billion green ammonia, petrochemical projects",
    "lang": "en",
    "summary": "",
@@ -99,6 +484,20 @@
    "region": "Middle East",
    "market": "other",
    "score": 3
+  },
+  {
+   "title": "Jordan Green Ammonia pushes towards FID",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFJjMHN0NVRQU0NaQUlhZzRmWndySEkxQ1B1RldHc0JNbGw4U0NORGpWdkVuV185UW9SS2NLY0hRNDZDcXUxY1ZKWmhvcXhDaDJGMFFNSzJRSnVHUG9MWF9zUlp6LXVHbklwUmpsWkJvRnd0QnZKZ3lHSlNqWUVpZQ?oc=5",
+   "date": "2026-12-07T00:49:55.000Z",
+   "source": "Ammonia Energy Association",
+   "origin": "Ammonia Energy Association",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 8
   },
   {
    "title": "Santa Cruz in Argentina pushes green hydrogen planning, but projects remain at development stage",
@@ -640,6 +1039,20 @@
    "score": 9
   },
   {
+   "title": "EU Commission Greenlights €2.1 Billion State Aid for Synthetic Sustainable Aviation Fuel Production",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzRDNllmSnRxc1VON2dKaUt0bWtXUy1FTERybXcxZ1lXUHFlall2Z3liXzVEZ1V3M1dlck92NFQyREh4V3BLTjZ0dFRUVTNqc3AzZDFaclBTTWxmUEhVUFJwN21Cclc3NWhnNkhJWjNiS0dhek9fQzNpbkhmM18tTzg1Ym0ta3V4N3dOSnZTbWduS3NmRzFsVmZoWmZqTklpNVVuRmFLNDQyRmhlQ2thZzNiYlZ1emRpRjNtSDFVU3hLdEE?oc=5",
+   "date": "2026-12-04T13:41:56.000Z",
+   "source": "ESG Today",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 11
+  },
+  {
    "title": "Ontario Invests More Than $11 Million to Advance Hydrogen Innovation Across the Province",
    "lang": "en",
    "summary": "",
@@ -732,7 +1145,7 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMFlaLXFzT095bDJSTlZaTGkzMUNNYnJPR04zb2tZX2E0VF8zbmd4WXBPS2FxX0hNaWhFX0tZY2lSZ0FKa0JCZHVrNWdMYmdMdDgwclpUSUk2Mnk3bHJhWVpDalBKZjFxOWloX0NkVjJYTnJoRXdJZl9QQml3cDVoLVkxMzE5bGZGXzduVFpaSVVUbjhPaWx1VGx0dGpJTFpUQnFiQw?oc=5",
    "date": "2026-12-04T11:21:49.000Z",
    "source": "IndexBox",
-   "origin": "Deal search: refineries and industry",
+   "origin": "Deal search: project milestones",
    "image": "",
    "topic": "Steel & Industry",
    "region": "Other Europe",
@@ -787,7 +1200,7 @@
    "titleEn": "Hydrogen: Common IT platform for the H2 core network planned",
    "lang": "de",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQREFSOEFIcVBqcU5DQkRxSndBalFuSUNOWVhmN1d3SEkxbU44aEx3TW5ENWhzUTF3SEtjVTNPM1J6SjBkM3hOanZlYTNkajdmNHFrZVl1RFpIYUhnNWd2Z0Rlb3JQaDFTRkoya25rLUVSSDNTTzRlN2RnMkQ4MUJhckRCZEl4azVETkpYT3lsbmY1eERoOTFIN1RueHAyZExnb084bXZRUFZHLWFnSmY1bmdoUF9BQWxvZkZKY0Z3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUtBcmItMDE3QVJLbUZkdlRPcm9Qc3JjbF8yOFVWUG5yQ29Xd1I5SlZMc1NJSHVLZmQxTjZkZnJuYTJFdUZmZ29KdERBVU93d2YyU1YxOEw1UUxkR2p2Ym4tTzBUekR1VGNZLXlYOGJRVGNuandSNjlKc0FXbmo3a0hka3UzZjBGTFBKOUdOOF9rckZ2WjRiZGt1cGpmMUowUTloUGVhNnN6dUlDLXVVZ21Lc29LN1g2TjBhTndqbkJVQQ?oc=5",
    "date": "2026-12-04T10:42:00.000Z",
    "source": "Energie & Management",
    "origin": "Energie & Management",
@@ -1709,7 +2122,7 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlc1eGJXa1hyTGRaQUxyazR1TGswMzJYbnk4SldTbE5mYVk3alMwNUZfanAxTi1ISk5jbmg1YWY5eUh2b21KV3l4cVBsejFtY3lBNUYweUtQMmtPT0dqRjZCT05fZXNZRV9QN2QxQWFMeVlJRnN6bkNhRlFpcDNjQzJmTklQMFZ1Yko3S1U3TlI0ZEJJMTBnc0JwdUFSa2xSc0hDRXFDRGF1NjI3YmZMeDZpOA?oc=5",
    "date": "2026-12-02T14:12:25.000Z",
    "source": "TradingView",
-   "origin": "Deal search: large investments and funding",
+   "origin": "Deal search: policy and auctions",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Other Europe",
@@ -1828,20 +2241,6 @@
    "region": "Nordics",
    "market": "eu",
    "score": 10
-  },
-  {
-   "title": "India’s CGS eyes 2027 FID for renewable ammonia project",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSDc3SFJUdk9wWkJjaDFGbEl1N0hqOXFLdmRrYVllT0wtLVRkNFRMVmhuSXBROUlnbXNyVEk0UHRScGVjMW1xS2ZqSFNEU3VlY3VuSy1WWWVUcG83MkUyREstV3VmdWx1cDNWek9vcXdwaER6RlpEZDlWUjRpTmdpQzFkbmFGdzBSYUV0dnFCUVd4UXU3d2lWdE9ZVVdzRDROYzVhZjZ4NVNtck9Ra1lsOXZsTjlENjNDTVllaXBzUFZ4Tkp4TC14ZHdn?oc=5",
-   "date": "2026-12-02T12:09:14.000Z",
-   "source": "Argus Media",
-   "origin": "Argus Media",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 9
   },
   {
    "title": "Electrolyser maker HydrogenPro files for bankruptcy citing slow growth in green H₂ market",
@@ -2361,7 +2760,7 @@
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQTN6THFIUXVzb28xUk1kZEwwaWlOZUxsWWVoUU9FVUFKYXprYW9KOENHbUJ2UEhXUnRhVldoZVQzZVRhcENUQTBZbGRaX0lRZ1hRdUlUUkduMEtqS0l5NFhMTjhKVzhLOVRTRjAxdDJTdkpySjA1elZNLTYxWmwwclAzOUxWNlllTnBwVTZEbTNpczBaNFNUNU9FX2hGUk9QWmhFNmZvR1l1SVBxZlZuMG1LT2ZIX3lWVGU2bFdmXzM1ZHBXWi1DV2hQd01SUjJnVktxVzVJVDR2eEVqaUltdnkwcjN2ajhWMzJ2VFVZa3h6OEF0UFZuNQ?oc=5",
    "date": "2026-12-01T05:29:03.000Z",
    "source": "Hydrogen Insight",
-   "origin": "Deal search: refineries and industry",
+   "origin": "Hydrogen Insight",
    "image": "",
    "topic": "Production & Technology",
    "region": "Asia-Pacific",
@@ -12909,13 +13308,13 @@
  "sources": [
   {
    "name": "Hydrogen Fuel News",
-   "shown": 38,
+   "shown": 39,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Fuel Cells Works",
-   "shown": 101,
+   "shown": 105,
    "status": "ok",
    "error": ""
   },
@@ -12945,7 +13344,7 @@
   },
   {
    "name": "Hydrogen Europe",
-   "shown": 5,
+   "shown": 6,
    "status": "ok",
    "error": ""
   },
@@ -13083,7 +13482,7 @@
   },
   {
    "name": "CleanTechnica",
-   "shown": 11,
+   "shown": 12,
    "status": "ok",
    "error": ""
   },
@@ -13101,7 +13500,7 @@
   },
   {
    "name": "electrive",
-   "shown": 4,
+   "shown": 5,
    "status": "ok",
    "error": ""
   },
@@ -13215,7 +13614,7 @@
   },
   {
    "name": "Tagesschau",
-   "shown": 2,
+   "shown": 4,
    "status": "ok",
    "error": ""
   },
@@ -13341,7 +13740,7 @@
   },
   {
    "name": "Hydrogen Insight",
-   "shown": 73,
+   "shown": 76,
    "status": "ok",
    "error": ""
   },
@@ -13383,7 +13782,7 @@
   },
   {
    "name": "Renewables Now",
-   "shown": 36,
+   "shown": 37,
    "status": "ok",
    "error": ""
   },
@@ -13407,7 +13806,7 @@
   },
   {
    "name": "energate messenger+",
-   "shown": 7,
+   "shown": 8,
    "status": "ok",
    "error": ""
   },
@@ -13635,7 +14034,7 @@
   },
   {
    "name": "HZwei",
-   "shown": 19,
+   "shown": 20,
    "status": "ok",
    "error": ""
   },
@@ -13671,7 +14070,7 @@
   },
   {
    "name": "Energie & Management",
-   "shown": 5,
+   "shown": 6,
    "status": "ok",
    "error": ""
   },
@@ -13755,7 +14154,7 @@
   },
   {
    "name": "Upstream",
-   "shown": 3,
+   "shown": 4,
    "status": "ok",
    "error": ""
   },
@@ -13797,13 +14196,13 @@
   },
   {
    "name": "Ammonia Energy Association",
-   "shown": 9,
+   "shown": 10,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Splash247 (shipping)",
-   "shown": 4,
+   "shown": 5,
    "status": "ok",
    "error": ""
   },
@@ -13851,31 +14250,31 @@
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 43,
+   "shown": 41,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 23,
+   "shown": 24,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 85,
+   "shown": 88,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: cancellations and delays",
-   "shown": 32,
+   "shown": 33,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 26,
+   "shown": 28,
    "status": "ok",
    "error": ""
   },
@@ -13899,19 +14298,19 @@
   },
   {
    "name": "Deal search: Netherlands (NL)",
-   "shown": 17,
+   "shown": 18,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 21,
+   "shown": 22,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: project milestones (DE)",
-   "shown": 6,
+   "shown": 7,
    "status": "ok",
    "error": ""
   }
