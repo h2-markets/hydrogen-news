@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T17:21:05.540Z",
+ "generatedAt": "2026-12-10T17:22:49.537Z",
  "articles": [
   {
    "title": "Damage to Dutch hydrogen pipeline may have been deliberate",
@@ -2155,6 +2155,20 @@
    "score": 9
   },
   {
+   "title": "Ontario Invests $11M in Hydrogen Technology Innovation",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMkR5V2QyZG9mN3ppN0FGM1pnVDF6UEQ1aDd5aEdqVWpjX0RYVlFJQXF5Z2o3LVBTUnJUNndEcm1xVy0wdVZuQWJhdmtzQW1TTlc4S19kb2ZJQy1PM3l3Z3k5cnREQUhXQ3pZRnhNcXFOOGxPUW5Od1JZWFFmeHRaOFN6bGpLdVRJWkVuMFpPNUxDYi1ROGlLMU1Id2IzRGV3SGY5T0h3SVBGOWhWVVpkRGRpNzVtaXIwekFMdGFVNXhxSGFQN0NtSkxYdVBZc1dfekRfUUZXWm56UQ?oc=5",
+   "date": "2026-12-06T08:00:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
    "title": "Indian Oil approves ₹16,649 crore investment in green ammonia, refining and petrochemical projects",
    "lang": "en",
    "summary": "",
@@ -2808,6 +2822,20 @@
    "region": "Benelux",
    "market": "core",
    "score": 10
+  },
+  {
+   "title": "European Commission Approves 2.1 Billion Euros in State Aid for Synthetic Aviation Fuel Production",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTnBJT2c5eXMyRXM4c002b1o3SU1qRGp4ZmkxaVVkQ09FNzdLYmctVDJhTE96UHJ5dnQ1UjlYM1pyS0lPRENBSkVSeEEzNUNONnkwSV84dnBfWTFBbFJiNVFYNWlpMkdxU0p5aGtQVGx0TVJxLUltUDhGT1g0clNaRzhnampVSzY3di1Qek43NUxkcHJvUWZYYzNFcGtLRnZyd3BFUjdjQzg2TjBYMDAtOXlYZkxaRUJFbXYzZmtpRVJEdXNtV1lMcXRoalpoQQ?oc=5",
+   "date": "2026-12-04T06:46:34.000Z",
+   "source": "The Daily Scrum News",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 11
   },
   {
    "title": "Commission approves €5,5 billion Finnish State aid scheme to support clean industrial investments - hydrogen included",
@@ -9061,7 +9089,7 @@
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQYTYyN0lKZ3dMUWtuOW9wMHZVdGswY1M3TERRaTdjdXRwbDlIejM4T2lvNmwxdWE5Z1JvWktCenJ0OUQ0VkxRNld0UTFON2FDNmR2NE1HMjNJaG9heFJZYWdpaUtVOEVBOU5PZnFaRXFmMVR2eGZVMHJWWXVWaGhhYVNER1FOREtlNGJpY0xtX2p6WENpSWh2V2F2el9sYU03ZGkzYU9fUTA4bVNYTVNPNzZYREVfenA5MWEtal9YYVhyTnJlcFd2MFMxdnZHOVZac0k5eW5BV0FUZFZXYWYzN2R5WFJFTEZteFlqSUdTcGFvYUlVR2czY20ya0RZSVNwMThpYnNWM2ppZHRwajhEaFFzcw?oc=5",
    "date": "2026-11-19T12:19:00.000Z",
    "source": "Kalkine India",
-   "origin": "Deal search: final investment decisions",
+   "origin": "Deal search: project milestones",
    "image": "",
    "topic": "Investments & FIDs",
    "region": "Global",
@@ -14578,7 +14606,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 37,
+   "shown": 36,
    "status": "ok",
    "error": ""
   },
@@ -14596,13 +14624,13 @@
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 28,
+   "shown": 29,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 89,
+   "shown": 90,
    "status": "ok",
    "error": ""
   },
@@ -14644,7 +14672,7 @@
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 22,
+   "shown": 23,
    "status": "ok",
    "error": ""
   },
