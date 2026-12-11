@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:49:30.658Z",
+ "generatedAt": "2026-12-11T08:51:46.682Z",
  "articles": [
   {
    "title": "Messer seals €21m Lhyfe plant investment and 10-year green hydrogen deal",
@@ -199,6 +199,20 @@
    "score": 7
   },
   {
+   "title": "Europe launches fourth renewable hydrogen auction for 500 million euros with a deadline of February 18",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQeTRKcml2R2pKNWRVbGpJRUtzSmZDdWVac1pOVFgzdEpVY1ZZSjFrWHdkZ2lUdkppeDBJRUx6aXRqVGVheXhjQnBWZWJ4R3NrYk0ydjRfZENRdl9YMWZzcGVuakstMExYUlZyRVZjU1JpOVNqbWVsVFNEbkw3TWdHamI0bEFfMzlSYWJrMGd2akpBSjJoZUduSklXM2VNSkphUDhhakpsbGhWUGhTcnlrOXBCcl8wcDBxQ0EzLTlfUGtNZ0dzQld6UXdzdV81cXp3YVdnWWFwTUFlX2gyLU5yaE1BUmptVlVCcW5SOExyNEVNcGl3M2JJNlhKOHVzNFA5UVdJOVpR?oc=5",
+   "date": "2026-12-10T16:07:30.000Z",
+   "source": "Energía Estratégica",
+   "origin": "Deal search: policy and auctions",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 10
+  },
+  {
    "title": "Shell has postponed the start of operations at Holland Hydrogen 1 until 2027",
    "lang": "en",
    "summary": "Shell does not expect to begin commissioning Holland Hydrogen 1 (HH1), the 200-megawatt hydrogen plant at Maasvlakte 2, until 2027. Previously, this was scheduled for the end of 2026, with production scaling up in 2027. The new schedule is listed on Shell’s project page. In its 2025 annual report, the company had state",
@@ -281,20 +295,6 @@
    "region": "Global",
    "market": "other",
    "score": 3
-  },
-  {
-   "title": "Europe launches fourth renewable hydrogen auction for 500 million euros with a deadline of February 18",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ1p2dkFTSWdIQ2tiVUwydE9zVGwxU2ZDMFhUcFhnT2tkMlRTbTZoSkxfOHdGUFZySTA0VUpaMldMZ2R6Ti1FVE1pOFBwcHIycUo3dlY5ZG1sUFh0eW5GWGl3N0RSRmlDSjItWDYwSktZcEk4cC1MZloyS2QtZHB1UGw1bnNTSnlvVlFXaVFTdVdsMWRPX20xek4tYlhFWHNiTUg3S2MzSE1VSmk0ZmJvX0ZiaWRFV1JuRHFhX1ZRSGdxMWlWWGNady10WDBrYmVwX01hRW9wT2xlcjFYYkNJTkJuc3pNS2d4Wm5zQQ?oc=5",
-   "date": "2026-12-10T13:36:12.000Z",
-   "source": "Energía Estratégica",
-   "origin": "Deal search: large investments and funding",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 10
   },
   {
    "title": "Wasserstoffspeicher: MAHS 2026 zeigt Handlungsbedarf auf",
@@ -13362,8 +13362,8 @@
   {
    "name": "Industrylinqs",
    "shown": 17,
-   "status": "unreachable",
-   "error": "HTTP 403"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Hydrogen Tech World",
@@ -13410,8 +13410,8 @@
   {
    "name": "Gasworld",
    "shown": 0,
-   "status": "unreachable",
-   "error": "HTTP 403"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "European Hydrogen Observatory",
@@ -14303,7 +14303,7 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 90,
+   "shown": 89,
    "status": "ok",
    "error": ""
   },
@@ -14315,7 +14315,7 @@
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 28,
+   "shown": 29,
    "status": "ok",
    "error": ""
   },
