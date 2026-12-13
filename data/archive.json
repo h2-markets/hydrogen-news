@@ -1,6 +1,21 @@
 {
- "generatedAt": "2026-12-13T00:00:25.569Z",
+ "generatedAt": "2026-12-13T13:19:33.695Z",
  "articles": [
+  {
+   "title": "SpaceX-Brennstoffzellenauftrag: Bloom Energy winkt bis zu 14 Milliarden Dollar",
+   "titleEn": "SpaceX fuel cell contract: Bloom Energy stands to gain up to $14 billion",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1lDRVREdkRId2Exd1ZMRS1jZW9vNG16UDNhN2hsbnVPdy1HdHNhZEJWWk5aNHhvX3pHa2RtODE0a0tvd0k3dWFnY3FoU25Nd0JIeXpwZFdxLVhVcUF6cXUxMVEwSDg2TnM1aVJsdVJJRGRDeDZBd1RaSXVpRlNxcWVpNFVXcnp1SmVfb3liaHdpRzF6aWRkQ1BmYTVJVnNISU5Z?oc=5",
+   "date": "2026-12-13T07:52:15.000Z",
+   "source": "aktien.news",
+   "origin": "Deal search: fuel cells and e-fuels (DE)",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 9
+  },
   {
    "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
    "lang": "en",
@@ -480,6 +495,20 @@
    "topic": "Investments & FIDs",
    "region": "Global",
    "market": "other",
+   "score": 9
+  },
+  {
+   "title": "Hydrogen news: Atlantica withdraws two IF25 green hydrogen projects as EU auction moves forward",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN3pMOHBEYnc2MjRIeDFnSUJiQkRpLVhGRVBKakxhS2t2M1RyRWNSNjBETjFjYmFLM3FsM2lPRC1oc0QtdkV3TFVEVzdzbi0wd2ZUX013V3VlU0ZmU0VoaUxxTEtyNF9PNXdPWmNwTzFYQ0FkV3Z4RkpEOVpLZVhUSnY3Y0RrLUtYMEZNR1pSWFBGVTVGeVR2cXN1S1RjUTgzdm9RNUhLWU9IaTBLdFZIZnQtaWYyaU9ldzU5ZjdIRQ?oc=5",
+   "date": "2026-12-11T08:00:00.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
    "score": 9
   },
   {
@@ -1664,7 +1693,7 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSzluLTV3VkFZNWpZYXVLUk80UEphTUhHY0wwbllVR2RhNGc5SmJYRkRJazBveVl3aEltN1JzTEVUM0hPOHg5TjUyaUJMeXh2dEpfSGNXbWxhVlF2cjRFbnVQNlhtZTY5RXdLWXdPbng2bFFTQkY3dWs1SW9JMXBsTUpEOTh6THFYSWxvelp1QnA2QmpIYWhtZ0xfaS1kNU1iaWhpU0Q0TFpHVDR0c3VNNDBJcGh6NmpFeHVheFVlM29mQQ?oc=5",
    "date": "2026-12-08T16:28:16.000Z",
    "source": "Hydrogen Insight",
-   "origin": "Deal search: final investment decisions",
+   "origin": "Deal search: policy and auctions",
    "image": "",
    "topic": "Investments & FIDs",
    "region": "Middle East",
@@ -3158,6 +3187,20 @@
    "region": "Global",
    "market": "other",
    "score": 4
+  },
+  {
+   "title": "Plug Power signs 1 GW electrolyzer partnership with Arcadia eFuels",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmR2NzBWMkxuSmw4UnA2TGNESF9TWVNRTEdDSlVJNVlDaGRQR3NfT1FhTWhWTkg2UWF0Y2Fac2JITmpsZklsdmltQjQ4ZmozZElvSUpiVFZyWlU4cUtEYmVVeXd5RllOR205Nk9mRVJac0hhZGpJRXZRWmNXNmtydW02cTRLMkJTZFVCYnB1bG50SXVJMHdOVE5lRzQ5OC1vMV9ZM2NnMG5zTVdkNjc4Qm45V1NveUhPa3c?oc=5",
+   "date": "2026-12-05T01:35:17.000Z",
+   "source": "scanx.trade",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Global",
+   "market": "other",
+   "score": 13
   },
   {
    "title": "bp and Iberdrola start operation of green hydrogen plant at Castellón refinery",
@@ -8863,6 +8906,20 @@
    "score": 6
   },
   {
+   "title": "Siemens Energy selected to supply 200 MW electrolyser for Sweden’s e-SAF project",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN29zbTJudG9RbjQ1YVdrYUlfOG1BNDNkRnJCVlRMRDhnejdyOGMxazBielZ5ai1tWlVuUkVtMDZCUWRQem81NU5FYlUwZURQVzFkdGJ4aVZmN0N3bVpQWkFaTnJNRkdLb2k4WkMxcTNLZEtzVTk4dmE2VDFtaWs4ZzFMcUhCOUpQcEpKREJiRDNJMDZrNDBwR1NEXzBqdXBiQmMtYlpMUHNEQUk?oc=5",
+   "date": "2026-11-21T08:00:00.000Z",
+   "source": "BioEnergy Times",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Nordics",
+   "market": "eu",
+   "score": 11
+  },
+  {
    "title": "Egypt’s ECHEM Holds Workshop to Attract Investment in First Sustainable Aviation Fuel Project",
    "lang": "en",
    "summary": "",
@@ -10178,7 +10235,7 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMkpobkgybWVrdlZnOFZReXBXdXR3RzByWC1vLUZsZzhMcGVzT1RJRWJTZTFBVEEzSWtucjlaQWJ2aVhWX3VKVFRFZkdJS2NmYjl6aVh5YTFlbTJXZGptZEk3aTZOel9Pd05NNTBCajBVdWtGTG0wZndMT3pyTE1WTE5yR1g5bFJGYk52eGVpVkFsUTVoekx0NUFPNEUxaTJ3S2I1MXI0aEhuUThiUFp6TS1YN1F6UkJGQm9WMGZzbVFzTjIzaGxDdU5jSlFnd9IBwwFBVV95cUxNQ0Q1Yk5xN2hwRlRJRk5sa2ZSVDdubnJFeFRsZnBfOEM4OFQ3WHdEeXFyMEQ4X1RLYmRsQ0FCcVRTY1R2WFVtWGN6dnJ2ZXJDbTg3OHVnVk44YVdPMGluS21Fa1ZnRTVFaGdJV2t3TzRXeTU2TlFHUWdHLS1naWxWd0hnamdrRzFRRjhUdVRGTUZtZGVzNk44TVpTX0UxeVZrNzVKTkFsVkJydFlUUWM5bVU0NTU3TXBqN1NUeHVXeDVQbkE?oc=5",
    "date": "2026-11-19T08:04:47.000Z",
    "source": "HydroNews",
-   "origin": "Deal search: large investments and funding",
+   "origin": "Deal search: policy and auctions",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Other Europe",
@@ -13729,7 +13786,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 39,
+   "shown": 38,
    "status": "ok",
    "error": ""
   },
@@ -13747,7 +13804,7 @@
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 30,
+   "shown": 32,
    "status": "ok",
    "error": ""
   },
@@ -13765,7 +13822,7 @@
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 26,
+   "shown": 28,
    "status": "ok",
    "error": ""
   },
@@ -13783,7 +13840,7 @@
   },
   {
    "name": "Deal search: fuel cells and e-fuels (DE)",
-   "shown": 6,
+   "shown": 7,
    "status": "ok",
    "error": ""
   },
