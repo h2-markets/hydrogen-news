@@ -1,6 +1,34 @@
 {
- "generatedAt": "2026-12-12T05:49:02.195Z",
+ "generatedAt": "2026-12-13T00:00:25.569Z",
  "articles": [
+  {
+   "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+   "lang": "en",
+   "summary": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. The post The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain appeared first on pv magazine Global .",
+   "link": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
+   "date": "2026-12-12T10:00:00.000Z",
+   "source": "pv magazine",
+   "origin": "pv magazine",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Other Europe",
+   "market": "core",
+   "score": 9
+  },
+  {
+   "title": "Hazer raises $7.3m to take Kwinana hydrogen and graphite plant towards FID",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnZGOTlPcDFob2lvUlhKTThCQnpyYWxSNjhIaUZtV2NEMk5YZ0hnTVhJQy0yUzY1STR3LUxhX1BLNmtuMWRUOVpFMnc0d0o0VUpDZ2wwT3lTQXJUYmMzbmFoVTdjeFdndlVFcVlDSE1PX2ROVExGZ0FZNFg0VEpfcGFsdTY0OVktNGk3c0h3eU81UFlPRENBZGNFX1hRalYyODg3d01EVUtMOWNqVllEdFBtVzdpdw?oc=5",
+   "date": "2026-12-12T06:42:23.000Z",
+   "source": "OwnedCore",
+   "origin": "Deal search: final investment decisions",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 11
+  },
   {
    "title": "China anchors world’s first floating wind-to-hydrogen platform off Hainan",
    "lang": "en",
@@ -343,6 +371,20 @@
    "score": 11
   },
   {
+   "title": "Police investigate signs of ‘deliberate’ damage to pipeline serving Shell hydrogen project",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQlhNVmxxajFZWVpMOGp1U0lGX2d2VThzWE4wUE1fOXRSd2pJSUNFTlFrMlIzWmJOQmswalZCLWZ1NGo5UGhpNGNIdG9yMHY0UFB0dl84WW44c2lmeUhLRlFsZ21RQWpwMnhtblBFSnZNUExjNkJTUUhxNmVNem5yUlpELUNobXY4VWxUVGpveW5uMkthYl9PeGlpX2ttcGh0c1pwVXNRWFNtTW5mVXlBdnFaQlhwZEt1M3RwQVQ1WHdoZzBHcFNrbEhBM3JWRlN1OGt6bGZ5UQ?oc=5",
+   "date": "2026-12-11T11:09:44.000Z",
+   "source": "Upstream",
+   "origin": "Upstream",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Global",
+   "market": "other",
+   "score": 8
+  },
+  {
    "title": "Qingqiji to supply 48 electrolysers for Sinopec green hydrogen project",
    "lang": "en",
    "summary": "",
@@ -483,6 +525,21 @@
    "region": "Germany",
    "market": "core",
    "score": 4
+  },
+  {
+   "title": "Millionen-Projekt gestoppt: Warum Mainz sein Wasserstoffnetz jetzt doch nicht baut",
+   "titleEn": "Million project stopped: Why Mainz is not building its hydrogen network now",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS01XaVV4VGl0YVhLblVFSUhSYnpkSXpYOVF3NWhyRy00emZIdTgtc2Y2NnVBMXNuYlhnSkRYT1JhS2FsemM1Y09SbWFiOHc2N3UzMFlaU1dPTEtLR092S0stbTgzakp1MUs5UEFURUJXZGYxQmVmUmVlVkFLaGZDdWdndHFvMGpMaTVZSVk5c1pwdmowNEtKUUZleGZ5RWh4dGxna3Q3cFBGeU0?oc=5",
+   "date": "2026-12-11T05:00:00.000Z",
+   "source": "SWR",
+   "origin": "Deal search: Germany (DE)",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 6
   },
   {
    "title": "Gold Hydrogen Chief Sells 10 Million Shares to Long State Investments for Notional $4.4 Million",
@@ -767,6 +824,20 @@
    "score": 11
   },
   {
+   "title": "Rotterdam Hydrogen Pipeline Fire Under Sabotage Investigation",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSTdGZUZzcVJ2X1VOeHNxTl9mQVc3LWlwZEZWS3owdndXd2F6VTBhRUZvMnF5aUdJMFRieFFrNlB1OEsyRVE5SGpBSERDQnBZeXdIM0tMSm5QNi1PWlQ3emNRT19OS2V5QmxEQm4wQ19QY0p1Yjlib2ZBeDZNYVVjS0RiTVJVc1ZuZjFnY04tRUR3Zm1GRXpxSnpnWEF5ZWVxd3JORmZfTWhxNDhMU0V3bkdYYmNDLXBKNl9YQ1h3SFgyaWgzWFBSQnBoV1dWVGxjaXg3Ym1zOHQzY0tNbDFTNDdTSDhwWkE?oc=5",
+   "date": "2026-12-10T12:38:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Deal search: project milestones",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Benelux",
+   "market": "core",
+   "score": 5
+  },
+  {
    "title": "Dutch police launch sabotage probe after H2 pipeline blaze",
    "lang": "en",
    "summary": "",
@@ -952,6 +1023,20 @@
    "score": 5
   },
   {
+   "title": "Syntholene Says eSAF Could Cost About $2 a Gallon at Scale, but Has Not Yet Produced Any Synthetic Jet Fuel",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkSkJaOG9xU1JwQTFGZTE5bHBEMG4zUVk2RXVlTUZDZHY3VGV6T2RtODk3bzJ4dWp2T0J3aTUwMlpsT0JjNGxRdUtldGw5YlJOSl81Mzdma3lSM3FBaHdKbm51YVFkTlEzdUJ0Mm9jQ25maHc?oc=5",
+   "date": "2026-12-10T00:48:19.000Z",
+   "source": "Avi-Go",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
    "title": "Eaton wins UK funding for liquid hydrogen aviation pump project - Investing.com",
    "lang": "en",
    "summary": "",
@@ -1118,6 +1203,20 @@
    "region": "Other Europe",
    "market": "eu",
    "score": 8
+  },
+  {
+   "title": "Syntholene says eSAF could cost $2 a gallon. It hasn't made any yet",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDl4aGxXbnQzWlpiY0tTVlpIYkMyV1RjQ19Mb1l3ZElDZEViNzlWYmtvQk9OaTM0T1llYjhvT2RockpjWWNWSUFrRkFDMFdSbk1KcFpza2psMzFxem01NXNzYk5wZGZWSEkwRE9BSXNQYWN2NjJfeHlBYW1sb0pQTjBsQ0p0dkV5OEdqZ1VVTVczZjN6b3VYeHQ3UDRhVjBid3lSeE5TZVM?oc=5",
+   "date": "2026-12-09T16:39:00.000Z",
+   "source": "GlobalAir.com",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Global",
+   "market": "other",
+   "score": 5
   },
   {
    "title": "Enbridge Wins C$1 Million for Hydrogen Refuelling Station to Supply 10 MiWay Buses in Ontario",
@@ -1289,6 +1388,20 @@
    "region": "Other Europe",
    "market": "eu",
    "score": 11
+  },
+  {
+   "title": "Synhelion receives $25m for e-SAF pilot plant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXBIUjZ3NEFGd1BFekEyVHB4X3JOS29ZRXZXby1XWWJJd2dReUNPajd4WHRKdmpSa1pwb0ZFLTFPel8yMTEyLWE3WFAtenNfa2NDRkZhenpMUUlzRGVoay1nMXRGVDl3STkwa2dfTnJqTHRYT2UxUm5kVi0wUk5GVW80RUxHLTc1RVY2ZUFfaVUwRmtYcmllTHdfS2w?oc=5",
+   "date": "2026-12-09T08:00:00.000Z",
+   "source": "Quantum Commodity Intelligence",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Global",
+   "market": "other",
+   "score": 5
   },
   {
    "title": "Alfa Laval delivers first product from its investment in electrolyzer and fuel cell technologies",
@@ -2511,7 +2624,7 @@
    "titleEn": "Major fire in hydrogen pipeline paralyzes port",
    "lang": "de",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQVR5QVUyTWpERU5Oel9WZTdOMGpyNlV4cndpRWRjOFc3Uzkwa3BXSmFHM04ydDJjNXhRYjdaYVA4UzYyVTQ0c3FhekVYakRIUVd5dHFVaHRUcmQxLXpEdU1fei12M0o4MGZIcFdPMGg0Z09BLTNvSkdSb1NYcTdaNkd2Q2MwZlZpVmN3XzhWN0ZxemNQWmRwZFp0enBuYWZkWVJESFRWT0J6V3VNTkhTdVRTajE4WmRzWWJV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdy1OWHZQaURGTkxjbHhFUzZTMVVIaWx2Y1g3eGFvd3gtUjlxWHFROEZ2N282US0zVkJEWDcwY3pNMHAybGx5N2FFdmg3STB0VmVmbUFENXZUbGRPSk5OdDkwUHdJeEpwOF9xdUs0ZUE0V0xpT2dpbEVyZFhNb0tYa3l0MWF4bGI5U3IzT3hJa19rb2NrQnpvSm9KcTMyVnNPM3VIYU1mbEh5bF9tRUkxdmpKamY?oc=5",
    "date": "2026-12-07T11:20:00.000Z",
    "source": "Energie & Management",
    "origin": "Energie & Management",
@@ -2582,7 +2695,7 @@
    "title": "Update 9 December 2026, 22:00 | Police investigation into hydrogen pipeline fire on the Maasvlakte",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdW9KVlZldEppNFZrVnNBWGwyN3lRY0MwMjA3cUctUzk3dDhCa3VnYlhUaThwZ0lpRHNDRWJTcnA2LURDNGE2Tms2dFB0RlhhOFh6RWdRU1I2a1EtSkR1akk0b2doWlNHZDRFLXNIcG5EUEs2THRodllpS2JKSlVwYjhlTG5Zbk9OeFR6WGFNaWZwV1Uzcm9Oa2dzbEt4T3p4M3Nv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakp4QVVFTWQtM3k1M2tJb2xPRWNyQndkTzZDaGxNa2Roam92amRnankxTHA2TnNQVmlWZWhTYlAzSHVJM3h5MmxQNEdvTU9DZlowdDBjWDBpaDRwWTh0Z1hPQWpSdk1EMFhRTWtmRExjMDd1MzY4LWJKZzhXVHFudVBoMGlXbUR0UTZQSVNGWWxQb09tYW56NTZQV3FsMnVPSVlv?oc=5",
    "date": "2026-12-07T08:53:32.000Z",
    "source": "Port of Rotterdam",
    "origin": "Port of Rotterdam",
@@ -4153,6 +4266,20 @@
    "score": 11
   },
   {
+   "title": "EU greenlights €2.1 billion in state aid for synthetic aviation fuel shift",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZE9xN2ZYMzYxR2dyVXJHYWpMU0ktOEFjaVdscDJ6eVhCR1p1TFFiTVpBUXZuT1VwcHNWSTU3VndITzRoWDdSdEdvX1Rpd19QZXFfVmQ4YkNueUhmSk5vUUpGMVdldE9xUWNpYWkweUdESUJxcTJQWnFhdDN6NUdxTUt1ZXNIMXN4RFJWWXFCX1g2T1BpTG81UnRYc3pBZnZTOUc4UGJKWVlJRjV1X1ppclRFam1kQTVNNFNWTG9wUXM?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "source": "The Brussels Times",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 10
+  },
+  {
    "title": "EU approves €2.1bn e-SAF support scheme",
    "lang": "en",
    "summary": "",
@@ -5045,6 +5172,21 @@
    "score": 5
   },
   {
+   "title": "Wasserstoff-Kernnetz: Emmericher Industrie prüft Anschlussmöglichkeiten",
+   "titleEn": "Hydrogen core network: Emmerich industry examines connection options",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlloTEtVOXFpTW4zNFlYS2h6Ym9VREVFeHNuYWt5VnJEQ0FkWmU1cVFYaVJiWkJMd0E5T2NmemJJWm5tOG1mSlZ0UTZOSTJ2YVFNRUw1b1hEME51UVBSRnFkV1l4RWgwTHVBelR3X0YtQks1bnJkNHFWTUZWaVNsZUM1dlY5OUp2ZDc1YjFpTDcxTzB1YnpveVNqaWpJdWJfNzdPRFN5WllaeFVnSGlLV3B4ZThrV0hTdHc?oc=5",
+   "date": "2026-12-01T08:00:00.000Z",
+   "source": "H2 News Germany",
+   "origin": "H2 News Germany",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 5
+  },
+  {
    "title": "Plug Power Inc. | Investor Relations",
    "lang": "en",
    "summary": "",
@@ -5057,21 +5199,6 @@
    "region": "Global",
    "market": "other",
    "score": 4
-  },
-  {
-   "title": "Wasserstoff-Kernnetz: Emmericher Industrie prüft Anschlussmöglichkeiten",
-   "titleEn": "Hydrogen core network: Emmerich industry examines connection options",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlloTEtVOXFpTW4zNFlYS2h6Ym9VREVFeHNuYWt5VnJEQ0FkWmU1cVFYaVJiWkJMd0E5T2NmemJJWm5tOG1mSlZ0UTZOSTJ2YVFNRUw1b1hEME51UVBSRnFkV1l4RWgwTHVBelR3X0YtQks1bnJkNHFWTUZWaVNsZUM1dlY5OUp2ZDc1YjFpTDcxTzB1YnpveVNqaWpJdWJfNzdPRFN5WllaeFVnSGlLV3B4ZThrV0hTdHc?oc=5",
-   "date": "2026-12-01T06:46:33.000Z",
-   "source": "H2 News Germany",
-   "origin": "H2 News Germany",
-   "image": "",
-   "topic": "Infrastructure & Storage",
-   "region": "Germany",
-   "market": "core",
-   "score": 5
   },
   {
    "title": "Successfully commissioned a 20% hydrogen-LPG blending plant: Vikas Thakur, Sr. Manager - Engg. & Compliance, HyChaser Gas Equipments",
@@ -5637,6 +5764,20 @@
    "score": 9
   },
   {
+   "title": "HD Hydrogen lands $302 million from National Growth Fund",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGNDRjlGaHdUX0NlYVJlOWhjRXBXMzZLWEhzNVpnOGE4dGVUQWhIUkhWNkxJYmwzS1ZKM0JZZUpfVkVENW5SRExZVmYtbU9lZGZnN2tSSmNOMDBHcEZ6alZIdGo5cFJRTGtUTEI4UUN3LWlTUUNKY1pISVhpYk8wOGhOWFhXV3lMRDM0c2c3dkFJZjNLYU1jenpJRVRLUXlPelhwbXpQaFJlcnQz?oc=5",
+   "date": "2026-11-30T08:00:00.000Z",
+   "source": "Korea JoongAng Daily",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
    "title": "NYK orders dual-fuel methanol carrier against Mitsubishi Gas Chemical deal",
    "lang": "en",
    "summary": "",
@@ -5649,20 +5790,6 @@
    "region": "Global",
    "market": "other",
    "score": 4
-  },
-  {
-   "title": "HD Hydrogen lands $302 million from National Growth Fund",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGNDRjlGaHdUX0NlYVJlOWhjRXBXMzZLWEhzNVpnOGE4dGVUQWhIUkhWNkxJYmwzS1ZKM0JZZUpfVkVENW5SRExZVmYtbU9lZGZnN2tSSmNOMDBHcEZ6alZIdGo5cFJRTGtUTEI4UUN3LWlTUUNKY1pISVhpYk8wOGhOWFhXV3lMRDM0c2c3dkFJZjNLYU1jenpJRVRLUXlPelhwbXpQaFJlcnQz?oc=5",
-   "date": "2026-11-30T06:49:09.000Z",
-   "source": "Korea JoongAng Daily",
-   "origin": "Deal search: large investments and funding",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 7
   },
   {
    "title": "HD Hydrogen Secures 400 Billion Won as National Growth Fund’s First Hydrogen Investment",
@@ -5831,21 +5958,6 @@
    "region": "Africa",
    "market": "other",
    "score": 9
-  },
-  {
-   "title": "Millionen-Projekt gestoppt: Warum Mainz sein Wasserstoffnetz jetzt doch nicht baut",
-   "titleEn": "Million project stopped: Why Mainz is not building its hydrogen network now",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS01XaVV4VGl0YVhLblVFSUhSYnpkSXpYOVF3NWhyRy00emZIdTgtc2Y2NnVBMXNuYlhnSkRYT1JhS2FsemM1Y09SbWFiOHc2N3UzMFlaU1dPTEtLR092S0stbTgzakp1MUs5UEFURUJXZGYxQmVmUmVlVkFLaGZDdWdndHFvMGpMaTVZSVk5c1pwdmowNEtKUUZleGZ5RWh4dGxna3Q3cFBGeU0?oc=5",
-   "date": "2026-11-28T23:00:00.000Z",
-   "source": "SWR",
-   "origin": "Deal search: Germany (DE)",
-   "image": "",
-   "topic": "Infrastructure & Storage",
-   "region": "Germany",
-   "market": "core",
-   "score": 6
   },
   {
    "title": "BarMar: Advancing Hydrogen Infrastructure with Strategic Collaborations",
@@ -6318,7 +6430,7 @@
    "lang": "en",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPclVqMHFHM0d1UnppT1lWbFBqbHVSV0lFNkJpcGtoWTdGeTc5TEFpZC1qY0hPM3JvLTBCemd5SkU5R0xZTDAtUHVFSUhGSlRuTXVkOXh6WHF3QkJ1cHN2LWZvN2xLNzZ6NUowV0l5Nnd3SW9JRU52MktXSnNaVjh5cnZFMFVBaFM2Y1B1ZnZ3TzYyUlFubFBUektDRmZqeWF3YXpMSFBPTEd6WFFYYk9xX1VWY0JyZw?oc=5",
-   "date": "2026-11-27T07:50:39.000Z",
+   "date": "2026-11-27T08:00:00.000Z",
    "source": "SolarQuarter",
    "origin": "Deal search: project milestones",
    "image": "",
@@ -6466,6 +6578,20 @@
    "region": "Global",
    "market": "other",
    "score": 4
+  },
+  {
+   "title": "E-kerosene: Why investment in production facilities remains low",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2JkSkt5Q2ZVcjBtNUxrYjZPcVZrUFI5bUxpUDRsSFhSa2ZXeEpiSGNwQ1pVSmwxcTlVRnI3SWdQNndTeEk1T1N2Qjk3YTJnZm9NYzVDQldXcHpPZG1DaXBULVQ4eUpadDN6dHN3bzFsQ2dTbkQ0MHMzM2EwMnFxTlZQeGh3R0lrUjZMTjFLOWVYWTVGSzRYc2MyYlZkUQ?oc=5",
+   "date": "2026-11-27T04:04:59.000Z",
+   "source": "Table.Briefings",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Global",
+   "market": "other",
+   "score": 5
   },
   {
    "title": "Poland’s First Hydrogen Passenger Trains to Be Built in Bydgoszcz as PESA Wins Koleje Dolnośląskie Tender",
@@ -7457,7 +7583,7 @@
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUUpBYTNUZUxFS2ZaRFFLSTZQd0VMVVJwUlBVcUNYRjJreFd0UkU1LW8zVnBNMlRpUExWbGxCQndiTUtnaXBkVHhhSW52NXRNRmY2eWFkdUxFQVZGYXRzSms5RHFROWVtWUNnRjg1YVBjVVIxbFdKbG1JM2lra0d0TF9SaXVfelJBN2oxSEMwd1NJVU9rd2RacXBuZHZBTm85VmpIa0VUTTh0U0FyZUNqcFYzS0VHenFscV9PTjVwSjdvamVZRVVYcEdQRDFDWVYzWmRFaTRUeTM3RFdhenJCejZxcEs?oc=5",
    "date": "2026-11-25T08:00:00.000Z",
    "source": "climate.economictimes.indiatimes.com",
-   "origin": "Deal search: large investments and funding",
+   "origin": "Deal search: final investment decisions",
    "image": "",
    "topic": "Ammonia & e-Fuels",
    "region": "Global",
@@ -8124,6 +8250,20 @@
    "region": "Global",
    "market": "other",
    "score": 17
+  },
+  {
+   "title": "Alby PtX ha scelto Siemens Energy per i 200 MW di elettrolisi destinati al suo progetto di produzione di e-SAF in Svezia",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVGNra1pPSXVUZGNYUHR4NEQwZkhNclVCcnVoVmIxT2VrNlp6V2ZuVXY4UkFLLXQxZTAzZm1TV29tajZpNkNQRGlMa04zakNudDZ0dWpmdm1xZDh1MXZtbWt4S1VxTHRYZXRIcTAtOElqaUYtMlJNdU1lUy1MTEk1d0t6ZzdzRmdXckJJLTVVUEI2eElNTGVRYzdFZVdDNXlBc05uclE2bVJyWkdsNVNlVm13ZFFRWnJZdDF4ZGp6NU5FZ1pWSGw0RXprQkFTczRuSG1nSkNDYUxfeTJqdS1QcXhR0gHrAUFVX3lxTE4tRHJteDBfM2lkWXVYRUg3OXpuR3MxeldVZk1ObVl3bkdXT19VX0VMUWtPeWw1bXlkdHhMNG4xN0NqTEZPUkpEeHhlYl8tZ3U4OVlWbmJqczZ0ZVY1c2s4S2tJMHM4dWVLcVZsVlhGQkhHNklSYkhsSUZTYllyN1czMXh4clp1RmJjX1p1dWJfYnJKc0tTam1CbVEwUWtqZlZ6STJwMUoxLTZqMGZaUUVfWkJOS2JYLXBzWUx3Q3diWER6VGFNejBfVXc0d2xZa0hhREJERlg4UUJzNVZPZExjR0JiRlZzSmQydlE?oc=5",
+   "date": "2026-11-23T18:20:17.000Z",
+   "source": "HydroNews",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Global",
+   "market": "other",
+   "score": 7
   },
   {
    "title": "Takenaka Corporation Proves Seasonal Hydrogen Storage in Apartment Block",
@@ -12654,456 +12794,18 @@
    "region": "Nordics",
    "market": "eu",
    "score": 4
-  },
-  {
-   "title": "The Hydrogen Stream: Uniper and VNG Produce first green hydrogen at 30 MW facility in Germany",
-   "lang": "en",
-   "summary": "...former natural gas pipeline converted to carry hydrogen , with deliveries to TotalEnergies’ refinery in Leuna scheduled to begin in 2027. The project aims to demonstrate an integrated hydrogen value chain... The post The Hydrogen Stream: Uniper and VNG Produce first green hydrogen at 30 MW facility in Germany appear",
-   "link": "https://www.pv-magazine.com/2026/11/13/the-hydrogen-stream-uniper-and-vng-produce-first-green-hydrogen-at-30-mw-facility-in-germany/",
-   "date": "2026-11-13T15:41:03.000Z",
-   "source": "pv magazine",
-   "origin": "pv magazine",
-   "image": "",
-   "topic": "Infrastructure & Storage",
-   "region": "Germany",
-   "market": "core",
-   "score": 9
-  },
-  {
-   "title": "Brazil’s Energy Regulator Authorises First Green Hydrogen Project to Access National Grid",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/13/h2/brazil-s-energy-regulator-authorises-first-green-hydrogen-project-to-access-national-grid",
-   "date": "2026-11-13T15:33:32.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Latin America",
-   "market": "other",
-   "score": 3
-  },
-  {
-   "title": "Luxembourg Puts Hydrogen Cars on Equal Footing With Battery EVs in Revamped Subsidy Scheme",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/12/h2/luxembourg-puts-hydrogen-cars-on-equal-footing-with-battery-evs-in-revamped-subsidy-scheme",
-   "date": "2026-11-13T14:51:31.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Benelux",
-   "market": "eu",
-   "score": 5
-  },
-  {
-   "title": "Qair inaugurates 20-MW green hydrogen plant in France",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDU0RFdNdzVvQVJraFZjTDhqeHIzb21HTjBzeHE3YnMxbVc2NURsT0ljd0xkR0lqSVdTVnVRMDVuelVGMTFRTDloYTZNUk1nTllwZVdTQVVkUkFGSGFYQlRTcVFhVXBoa3dMUnoxUU5qdnZQbzc4V01qbTFrYVJtQUgzT2FpQThPdGYyRUZ5clhoUHlPVkNVbA?oc=5",
-   "date": "2026-11-13T14:50:43.000Z",
-   "source": "Renewables Now",
-   "origin": "Renewables Now",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 7
-  },
-  {
-   "title": "Mercedes-Benz and HyIron Sign Deal to Scale Up Green Hydrogen-Based Iron Production After Successful Namibia Pilot",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/13/h2/mercedes-benz-and-hyiron-sign-deal-to-scale-up-green-hydrogen-based-iron-production-after-successful-namibia-pilot",
-   "date": "2026-11-13T14:22:37.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Offtake & Supply",
-   "region": "Africa",
-   "market": "other",
-   "score": 5
-  },
-  {
-   "title": "PosHYdon: Pioneering Offshore Hydrogen Production in the North Sea",
-   "lang": "en",
-   "summary": "The PosHYdon project demonstrates the feasibility of integrating hydrogen production with existing offshore energy infrastructures in the North Sea. Key lessons learned highlight the importance of system integration and regulatory engagement.",
-   "link": "http://hydrogenfuelnews.com/poshydon-pioneering-offshore-hydrogen-production-in-the-north-sea/8577055/",
-   "date": "2026-11-13T14:13:43.000Z",
-   "source": "Hydrogen Fuel News",
-   "origin": "Hydrogen Fuel News",
-   "image": "https://media.verna.one/images/resized-1794643822625.jpeg",
-   "topic": "Policy & Auctions",
-   "region": "Global",
-   "market": "other",
-   "score": 4
-  },
-  {
-   "title": "Why Is GE Vernova (GEV) Balancing Hydrogen Turbine Progress With A Nuclear Delay?",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTBKMFlOY0w4RHZ5MXlOQmtDRGJld2hmcjBtdW5YeUJOalQxalNWdVRDZTVJa0FwUlFYVnBoM3RUUHBGMFNIMGtKcEpvLXUyMXZjX3lMMTRpS2xka2pjZ1pFM0lOWk9zSVJCaVBibWhkak52WTZjbXRyaHhzTlM4cVpPYw?oc=5",
-   "date": "2026-11-13T14:11:04.000Z",
-   "source": "Yahoo! Finance Canada",
-   "origin": "Deal search: cancellations and delays",
-   "image": "",
-   "topic": "Other Hydrogen News",
-   "region": "Global",
-   "market": "other",
-   "score": 5
-  },
-  {
-   "title": "One of Europe’s Largest E-SAF Projects Enters Engineering Phase in Sweden",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/13/h2/one-of-europe-s-largest-e-saf-projects-enters-engineering-phase-in-sweden",
-   "date": "2026-11-13T14:01:19.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Nordics",
-   "market": "eu",
-   "score": 4
-  },
-  {
-   "title": "Mercedes-Benz plans to scale up green hydrogen-based steel use in luxury cars following successful Namibian pilot",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc004dnM2Y3ZubUxkbzU2aUJ0a3lmYnVwNG5oOW4yWG9NU1dpNDJ0eEpndjFLNGNUZnRyMExaNW1JVHNlWjhVSGVjMHRwY2dVZDFLczhXQ2VyRV85YU9HeTdRbElNTHNobC02cmxSRVRvTmNNcTBiTVN4dl94SnczWXZEWXRtZGoxWDUxV2tlbXBQLUZ0YmxCcUhaSVlaSDh5Zl9JU01jeWVkVTFxbTdjQXN0NTZjSGx0ZVZQd3hyN1hydEJpdTlEU3YwdHhoMEZQRFBYWXQ1ZE43T0JqckpqMFRxX3Q3Q0VySUdndGd4dXUxc2xMc2t0NTI3Q2Q?oc=5",
-   "date": "2026-11-13T13:43:33.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Steel & Industry",
-   "region": "Africa",
-   "market": "other",
-   "score": 3
-  },
-  {
-   "title": "Hyd’Occ (Qair and Arec Occitanie) Inaugurates the Largest Renewable Hydrogen Production Unit in France",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/13/clean-energy/hyd-occ-qair-and-arec-occitanie-inaugurates-the-largest-renewable-hydrogen-production-unit-in-france",
-   "date": "2026-11-13T13:32:33.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 6
-  },
-  {
-   "title": "Hydrosonic and Maximator Hydrogen strengthen Clean Energy Partnership",
-   "lang": "en",
-   "summary": "The Clean Energy Partnership (CEP) has welcomed two new members: Hydrosonic and Maximator Hydrogen. Both companies bring expertise in hydrogen refueling infrastructure to the network—from measurement technology to modular refueling stations.",
-   "link": "https://www.h2-international.com/mobility/mobility-hydrosonic-and-maximator-hydrogen-strengthen-clean-energy-partnership",
-   "date": "2026-11-13T13:04:19.000Z",
-   "source": "H2 International",
-   "origin": "H2 International",
-   "image": "https://www.h2-international.com/sites/default/files/styles/content__zoomed/public/aurora/2026/11/578665.jpeg?itok=WNm9Z1EV",
-   "topic": "Infrastructure & Storage",
-   "region": "Global",
-   "market": "other",
-   "score": 4
-  },
-  {
-   "title": "Oman green hydrogen auction ties power to data centres",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qSkFTOGxWN0NrYUtVYl9XQ254X0pUc0xxNG1RbUhrX0tGU2JiNmVNcjctb0t6RlBFNlRnLWxYNk01TVBDVHJHVUttTGxiVHBHdURPSGtKR1E4Q0lOdl9saEl5b3htdEdiM0VRWA?oc=5",
-   "date": "2026-11-13T10:56:00.000Z",
-   "source": "Tbreak UAE",
-   "origin": "Deal search: policy and auctions",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Middle East",
-   "market": "other",
-   "score": 5
-  },
-  {
-   "title": "Qair cuts ribbon on first 20MW phase of French green hydrogen facility",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlVOOXppcTZHT2Y3UjJ1X0VWYmlXUFAzdVg1UmJWeXA5LU4xOG9CeGcwLWpYYzN4Y3dOR1U5TlJKQnNDODA4VTN1VXBIalNoQUZ3Qm9nekt0bDNWU0trWWJ3ek5GaGFaTWVrRHpjalF6M05qZ3lqLUoxcnNfU2ZfREliVjhuYmFjRnY2MzI2clpySGJxVXZMT1c4SFNJN2VKWXljaG9SRXJ4MmdJeGlyRm1kdHYtRDlsRnNsNElEWUFGWFU?oc=5",
-   "date": "2026-11-13T10:48:28.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 5
-  },
-  {
-   "title": "SkyNRG, partner advance 130,000-tpa Swedish eSAF project to FEED",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1ZnR2pKLXVqNGIzRWJKM25XbDgxYVRYVkcySUpjM0N4T2ZBQWxBSDNSQzhkZVplNmllLXdORWdGQTlodFRseng2ZllBdFMwLWV6UHFTWU1iLWNzMTlpU3dicThjbExzVW9jeG52bnM3ZFRkV3pMa2tFaEhFMThzbzdacjdzc3J5U0c0T01nNFh3TnNXT1g0Q2QzMG53aXBrUldWd09B?oc=5",
-   "date": "2026-11-13T10:42:24.000Z",
-   "source": "Renewables Now",
-   "origin": "Renewables Now",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Nordics",
-   "market": "eu",
-   "score": 6
-  },
-  {
-   "title": "Oman signs green hydrogen deals at COP31 in Türkiye",
-   "lang": "en",
-   "summary": "Oman has awarded two integrated green hydrogen projects in Duqm with a combined planned annual production capacity of about 121,000t by 2032.",
-   "link": "https://www.energymonitor.ai/news/oman-signs-hydrogen-deals-cop31/",
-   "date": "2026-11-13T10:15:26.000Z",
-   "source": "Energy Monitor",
-   "origin": "Energy Monitor",
-   "image": "",
-   "topic": "Offtake & Supply",
-   "region": "Middle East",
-   "market": "other",
-   "score": 6
-  },
-  {
-   "title": "One of Europe’s largest e-SAF projects kicks off engineering phase",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUllzZDRIbzFtT2dVRTRYYjhMblpkbk9UOWFCSGJpNzJma3NuODFSVkFxaHdHOEp5aDFGN2tSSko0RGM1LUwwUUJHR0pWTnJ6WDRtVzhVa21vdjZNd3BTOENjQV95WU82bW9zekRqbWpVMlcwOWVuX0ltX0g0Y0V3Q0VMWlEyaDFNV19BZWVNRFFWelFFZ19pb21MTDY4SDhHQV9taGpTenBKZ21yM3pVZjFLZ1M5eExIZU5JYllB?oc=5",
-   "date": "2026-11-13T10:13:28.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 4
-  },
-  {
-   "title": "Two green hydrogen projects win Omani tax breaks in third auction",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWRENldab1k4STgzbzd6bnNESVVvSnpVUHA2eWJrN0lleVUyY2Z5MzZEWlRmbV90MUhfMjFPR1pLR1ktNXhJWlk1SzMwLXpkMEhjYmdPTl9meG80dTBmSWR1MHBfNlNMS0JOSGRrdTJILWJYekdIV3VWaGZrOVlpcmRCRXNha21FWDEyZVdjMUxNZHhDcFFXQkNWb0NTREZiSVI0aDBNbmxlMDVYVUtOYUJ0Zw?oc=5",
-   "date": "2026-11-13T09:43:53.000Z",
-   "source": "gasworld",
-   "origin": "Deal search: policy and auctions",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Middle East",
-   "market": "other",
-   "score": 6
-  },
-  {
-   "title": "Repsol neemt investeringsbesluit voor elektrolyser van 150 MW in Tarragona",
-   "titleEn": "Repsol makes investment decision for 150 MW electrolyzer in Tarragona",
-   "lang": "nl",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMEFBTmQ1Yy0ydmhaOW1fWFI0ek1IVWNKbmdXNzRNRzN2eEYwWmZIZnJlbWJNaElUN014a1QxdDBZS1FFS05USlJBRkVMRVBCZWJBTTJQOUUtRm5lNzRfZTFZUDVYWmxpMHJod0VRSHVWdmwyeEJ0cC1ZVl9tZm1qalNnLXJMbTc3TnBXOFMwT1VZWkdDd0kxeE1vbkJwT0ZSRE9mTWhBSm5zUFFjWFdPSEV1aDJOc2dJUkZkTmhvRks?oc=5",
-   "date": "2026-11-13T09:23:28.000Z",
-   "source": "Industrielinqs",
-   "origin": "Deal search: Netherlands (NL)",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Benelux",
-   "market": "core",
-   "score": 10
-  },
-  {
-   "title": "‘Operational green hydrogen projects are easily complying with RFNBO rules’: CertifHy",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV3RRWF85ci1MTC1RODZzZFQ4WkVwcnN5Z3RvQzJsaHdIdkNZT1BVUVhKQkZlbGJlQmdkY2M2OV9EeEcxR0VJM2tyd0xFeWRUc2thMlR0V29aWU1Md05URk1lZWhDZUF1MFNkWktqQmFYV09CWDd2cjdmMEVfczd6UmN2akxwZ2R3c05hek5OZTFTdUtPeEhLVlBCTjUtT0RHdUs0eHotelZrNE1oTG55bTFOekUxUGh4cWdIY3JFR2VZa1hBZDFjd2ZyTlh5dDVTZUR1bA?oc=5",
-   "date": "2026-11-13T08:53:43.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Global",
-   "market": "other",
-   "score": 6
-  },
-  {
-   "title": "SkyNRG brengt eSAF-fabriek van 130.000 ton in Zweden naar FEED-fase",
-   "titleEn": "SkyNRG advances 130,000-ton eSAF plant in Sweden to FEED phase",
-   "lang": "nl",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTkRoaVJxdUZDX2tyWU42dlBmbV81RnBUVW1JRjFnNDFXRzFFZW00MGRiXzF2bzB2VFdsOTBvTVBHdHVhWGozOVNncTM0aThOZ2NWWTRxZ19ENE8yb0o4LXBXenhsVmk0bzdPbnlwRHp6TFFkNUZid1ZOeXNOLTluaVI1NndFT0d4VW14NnhaekZMbGFyMmhqWGFxWEJWWDZ2dkRaWTVNUWNlYThUM25mc1JDVDJEck1fdmFN?oc=5",
-   "date": "2026-11-13T08:29:11.000Z",
-   "source": "Industrielinqs",
-   "origin": "Deal search: Netherlands (NL)",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Benelux",
-   "market": "core",
-   "score": 5
-  },
-  {
-   "title": "Alby PtX kiest technologie Topsoe en Sasol voor e-SAF-fabriek van 66.000 ton in Zweden",
-   "titleEn": "Alby PtX selects Topsoe and Sasol technology for 66,000-ton e-SAF plant in Sweden",
-   "lang": "nl",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnp5OWJwSGROX3ZjOWgtb1ZEOU5ab2R1b3h2VEJieHpBY1B4LW1sbDk4dTFuREJXYmM4LW5WUExJYzBiek11ak5MMGZOdm9LMFZhRExremNhY2JkNm1JTGg3U2h2VVR4Y2Y2M0liUFNXQW9kcXdjd3Y0WGxlaTI2U3p4Y1ZZd203TENkUllXQXhTaXNjaUZrajhtbzJrbkIwaFE1bjhCOWxSNWctRWVRQkR1ai12VG1zb2RQNEdqTUxPc0hWcXhISy1VaG0xVlBfS1lIdA?oc=5",
-   "date": "2026-11-13T08:08:23.000Z",
-   "source": "Industrielinqs",
-   "origin": "Deal search: Netherlands (NL)",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Benelux",
-   "market": "core",
-   "score": 5
-  },
-  {
-   "title": "Sungrow Hydrogen won the largest supply contract for the 320MW green ammonia project in Oman!",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPalV0djVXYjdlWUV5b1Q4djJJMC1TNVFNTFFCVUg5Y09rSnB4aW9lUmZBWW1iQ0ZWNkZXTllyMUtQdndGUXpsOVhsYVFzMDFzbjd2SzkwMmFYUHRla25hSXFja2VET0o5QVlBdDQ5OGN0cWlJU2JPWERjbWdvVDNVUmV0bFZjLTVsYkRyTUJYX1Y0VmpRdWpVREdubEw1VGZBR2dEOS1scWpINlVYbmhWYXMya2tyVS04YmpwblFDV2hUbzhLMGVhOHBHMGVnOWlZazlFLVdYQ0ZTM0toS3cxWk45bDltVmoyQ2dJcnF2eXFsQW5yTV81eXVNMzNHT3F5eHfSAfwBQVVfeXFMUDZNWHRpOWI5SFhKWTJNdUlHODlMWF93c2E0djQ1R2poY3lGaVQzN3l0LUFReVd4bmRSbFNVSDRxMGNwT1BWd1pMZEhJU203amFBejR1Q2NLSENPN3VTOE1VX2lzQ19vOWFDb2pmcThWaThZcmVfeE1VU1paT1VGNG1GTnBCMFFjd3lCdlp4VjBOTmE1d2t3dUpzSXhWU2ppSkVfMDhtUm8tMjFINHc2M3B2NVdYYmZLc3cwblp2Z3ptYnBJVWdHeTZ6V0NwbFp6Tk42dWt6dDRCZFVfbTl3Y2hwVDl1MzJ0OHgzZXdKdFhUQ0h2bGFNRWh1YTBJ?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "source": "ET Manufacturing",
-   "origin": "Deal search: project milestones",
-   "image": "",
-   "topic": "Offtake & Supply",
-   "region": "Middle East",
-   "market": "other",
-   "score": 11
-  },
-  {
-   "title": "India’s green hydrogen offtake commitments exceed 0.55 million MTPA: MNRE",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3pDUTJSS1JMalF3RkE4Z0pxQThjdWRqUWdaaHpacUd4QUk2alQ1Y3pkcHlnVzI3ZTVyencta2FORUZoUUlyakxHdTZKclZPOGJPRmJlOTB4eE1XaUJzbHNacUtlZWczYk0zRnhVR2t4MEdrNlNWUVY4eUxabkxLb2VZRVZuUlpLOTI3U3MtWmhkSkdpU1ktelFnSFdRSldLdi1qdnJvZzFMTFlVX0lJ?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "source": "Renewable Watch",
-   "origin": "Deal search: offtake and supply agreements",
-   "image": "",
-   "topic": "Offtake & Supply",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 9
-  },
-  {
-   "title": "Hyd’Occ has been inaugurated; with a capacity of 20 MW, it is the largest operational renewable hydrogen production plant in France",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMnhMWklqOE9WSVVCb2tFd213T3VjTkdxN1QwQnpUV21UU0dTMlRaZXVyeU9sR0ZRMDJqa0t3cG1jMzlsLVpRSTRTSnlpNDZBMllINjZaQ0hkMUxnYkgxTUcyc0tpT2tCZ0ZIb3Bwc3E5cGFfMS12R25pUWVjR3NqVHdmYUUyek1OVlpqamxqQ2VYTkJaZmJ5RVhFejFtNDUyN19QQmQtY3VTay1tcVVRcm82WWlyT3NVYi1ndjN5dWRWTUd1WHZ0aEoxYkFvckpWNWlJNzdicXRaZjlIT1BNczdvUVVHRFVDdnF2Ynhn?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "source": "HydroNews",
-   "origin": "Deal search: project milestones",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 9
-  },
-  {
-   "title": "Oman unveils winners in 3rd green hydrogen auction, opens new one",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa21ZSUNsVUNPOE1hMndfcHlUTEV1YldjeXlHNTMyMG9odURNd01ISzBMNFI4aG00Y0FvWERWNVlsdGpfTkRSUXZRbGVyNzd3ZFZIdk1ES294NlhUZHd3dENla1Y1RFpmNlVvVHRaaXNOT2RBWnh1X0xOSnpMbVRLczFlNmxjUkl6cW1DM2dSWERkRE4tSGNVaG5YTXRrTmpQaUVGUms4UQ?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "source": "Renewables Now",
-   "origin": "Renewables Now",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Middle East",
-   "market": "other",
-   "score": 5
-  },
-  {
-   "title": "Indian Oil's green hydrogen plant in Panipat will be commissioned within 2 years says Chairman, IOC",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWWMtOXpZNHl3MkJqcjh2Q2R5LUFMb1IyZWg4WE1mSlJ4TnI4WTVPMGVzM1VhMUgzdW5lQ21kWkRMNmp2dThRN1NxRWJTVzY5TnVPM0k0bVNWSmVFc2oxd1pzMXNKNU1mU1EtOWpHNHFfS1luLUwzajVCMHVtU3JudGRYWFBiTFdrYXl2MzVINDZ6Rkk5ZVBjckpKUXpXbnlKeDI3Q0VqSlRBTjhhUTE3U2FvdTZVMW5GTHB3NW5qRzZILXRFZlpzc3NZNC15dV9LTnU2S2p0TGkydUhiQi1aZ1RXUUM5bkNZeDU1VHRIUVloX1FLWFF6YWRtdExGREhLMERMRms4UTTSAYMCQVVfeXFMTkVQeXF3OFJfWURPYUFHVWZ4eGJfQmszX1ZqM3FUNDRPVEo2a2dJNjdYakpJc1RJNUNhNFo3V0pVNmh0NWRpRlpiam12VTEwS0NIWEx4YmhwVTVLbGRzRWlIRy1EXzlGY0xTYk9tcWxwMWt0b1NDTkNCVUFtTTMtc1VRbGtlcFFucFl4SklDUVFNYXByTlFNSDg2X3BjdTR4UHZEME1vb2R3cmNFeWlfeC1LUWQ4YVFwdU9IU2tfYWpQNFhTMUMzRnJOLUdXZFlseGphYWZQZ0hIRVA3ZFFtWWozRTJpUGszdVlCV1d3WWZKcDFCTGg0emNDaU45a3hOenRFOA?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "source": "ET Manufacturing",
-   "origin": "Deal search: project milestones",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 5
-  },
-  {
-   "title": "Making hydrogen work: lessons from early projects",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT1BvdkdCbXlGXzlrbmlCclFsQVM0eUNzVXFuaEkzckJNVXpPWjdCd1ZqbG1DRXFGd21WdDNMMm1kZmM4d2hfSDVhcnhzV3NvSVhQVmtoV0tCRzdlSll1SFJWT1ZDajZoVUFHeTEyTDFKZFpPNkw0YXhlZThxcGZZUURuSXR5eG0yT0dWV3llU3BXd3JGa1ZXWGthbnExcjlBUUVEZjBTSWJKbFFRUjV3N213NnR3ZnY1MU80czVlUGVkS1FOaDBqVmxmUExJMDA2eExGNWVjN3doeHJOcGw0TVhOVXdyR3dXMGJ2TmpaZnVLMkE5RHFyaTZYTVVEdHc?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "source": "Shell",
-   "origin": "Shell",
-   "image": "",
-   "topic": "Other Hydrogen News",
-   "region": "Global",
-   "market": "other",
-   "score": 3
-  },
-  {
-   "title": "Nach vier Jahren Bauzeit: Elektrolyse im Energiepark Bad Lauchstädt läuft an",
-   "titleEn": "After four years of construction: electrolysis is starting up at the Bad Lauchstädt Energy Park",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTVN5WVh1ellIWHpSMDhRQXhLX1FOZUpZMzlZOW42V2dxYmFYSENfb2VtVzhlWU43eFIwaUxlR1J5SVhRTmZ5LUY0Tk1xelJIWEpVY1hiOFF2NDZyaWtmTktyRXJCR3czeVpPaTZleFRkb05HcTY2TnVTT0JkY3ZKSzRLemU3MkxMVW5QSlVPN210M2tFVTVzYXZXQzNQTnR6c3BMbmFjdmN6TXZVZ0U3NUlWQmhwS0h0aW1MUnpB?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "source": "erneuerbareenergien.de",
-   "origin": "erneuerbareenergien.de",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Germany",
-   "market": "core",
-   "score": 3
-  },
-  {
-   "title": "One of Australia’s biggest renewable projects signs up to explore potential for green ammonia bunkering",
-   "lang": "en",
-   "summary": "Developer of up to 26 GW hybrid renewable energy project signs up to explore using it to supply green ammonia for bulk liquid exports and ship-to-ship bunkering. The post One of Australia’s biggest renewable projects signs up to explore potential for green ammonia bunkering appeared first on Renew Economy.",
-   "link": "https://reneweconomy.com.au/one-of-australias-biggest-renewable-projects-signs-up-to-explore-potential-for-green-ammonia-bunkering/?utm_source=rss&utm_medium=rss&utm_campaign=one-of-australias-biggest-renewable-projects-signs-up-to-explore-potential-for-green-ammonia-bunkering",
-   "date": "2026-11-13T03:14:22.000Z",
-   "source": "RenewEconomy",
-   "origin": "RenewEconomy",
-   "image": "https://reneweconomy.com.au/wp-content/uploads/2026/06/20260619-CMB-Tech-1-382x250.jpg",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 12
-  },
-  {
-   "title": "SkyKraft advances to FEED",
-   "lang": "en",
-   "summary": "In Sweden, SkyKraft AB, a joint venture between Dutch sustainable aviation fuel (SAF) capacity developer SkyNRG and municipal energy utility Skellefteå Kraft AB, has announced it has secured shareholder approval to advance its planned 130,000-tonnes-per-annum electro-Sustainable Aviation Fuel (eSAF) facility into the F",
-   "link": "https://bioenergyinternational.com/skykraft-advances-to-feed/",
-   "date": "2026-11-13T00:07:12.000Z",
-   "source": "Bioenergy International",
-   "origin": "Bioenergy International",
-   "image": "https://bioenergyinternational.com/wp-content/uploads/sites/3/2026/05/renderingskykraft.jpg",
-   "topic": "Aviation & e-SAF",
-   "region": "Benelux",
-   "market": "core",
-   "score": 7
-  },
-  {
-   "title": "LCH2 Awarded Additional $1 Million to Advance Lewis County Clean Energy Campus",
-   "lang": "en",
-   "summary": "Total grant support reaches $1.4 million as the \"From Wood to AI\" project advances site, engineering, permitting, commercial and financing work. Supported in part by a grant from TransAlta Centralia Generation LLC. CENTRALIA, Wash., Nov. 12, 2026 /PRNewswire/ -- The Lewis County Hydrogen...",
-   "link": "https://www.prnewswire.com/news-releases/lch2-awarded-additional-1-million-to-advance-lewis-county-clean-energy-campus-302938444.html",
-   "date": "2026-11-13T00:05:00.000Z",
-   "source": "PR Newswire (press releases)",
-   "origin": "PR Newswire (press releases)",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 9
   }
  ],
  "sources": [
   {
    "name": "Hydrogen Fuel News",
-   "shown": 37,
+   "shown": 36,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Fuel Cells Works",
-   "shown": 117,
+   "shown": 112,
    "status": "ok",
    "error": ""
   },
@@ -13139,7 +12841,7 @@
   },
   {
    "name": "H2 International",
-   "shown": 6,
+   "shown": 5,
    "status": "ok",
    "error": ""
   },
@@ -13175,7 +12877,7 @@
   },
   {
    "name": "Energy Monitor",
-   "shown": 3,
+   "shown": 2,
    "status": "ok",
    "error": ""
   },
@@ -13265,7 +12967,7 @@
   },
   {
    "name": "RenewEconomy",
-   "shown": 4,
+   "shown": 3,
    "status": "ok",
    "error": ""
   },
@@ -13367,7 +13069,7 @@
   },
   {
    "name": "Bioenergy International",
-   "shown": 8,
+   "shown": 7,
    "status": "ok",
    "error": ""
   },
@@ -13517,7 +13219,7 @@
   },
   {
    "name": "PR Newswire (press releases)",
-   "shown": 3,
+   "shown": 2,
    "status": "ok",
    "error": ""
   },
@@ -13529,7 +13231,7 @@
   },
   {
    "name": "Hydrogen Insight",
-   "shown": 73,
+   "shown": 69,
    "status": "ok",
    "error": ""
   },
@@ -13571,7 +13273,7 @@
   },
   {
    "name": "Renewables Now",
-   "shown": 42,
+   "shown": 39,
    "status": "ok",
    "error": ""
   },
@@ -13691,7 +13393,7 @@
   },
   {
    "name": "Shell",
-   "shown": 1,
+   "shown": 0,
    "status": "ok",
    "error": ""
   },
@@ -13847,7 +13549,7 @@
   },
   {
    "name": "erneuerbareenergien.de",
-   "shown": 3,
+   "shown": 2,
    "status": "ok",
    "error": ""
   },
@@ -13943,7 +13645,7 @@
   },
   {
    "name": "Upstream",
-   "shown": 3,
+   "shown": 4,
    "status": "ok",
    "error": ""
   },
@@ -14027,13 +13729,13 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 37,
+   "shown": 39,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: offtake and supply agreements",
-   "shown": 9,
+   "shown": 8,
    "status": "ok",
    "error": ""
   },
@@ -14045,25 +13747,25 @@
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 24,
+   "shown": 30,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 87,
+   "shown": 86,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: cancellations and delays",
-   "shown": 40,
+   "shown": 39,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 28,
+   "shown": 26,
    "status": "ok",
    "error": ""
   },
@@ -14087,13 +13789,13 @@
   },
   {
    "name": "Deal search: Netherlands (NL)",
-   "shown": 15,
+   "shown": 12,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 19,
+   "shown": 17,
    "status": "ok",
    "error": ""
   },
