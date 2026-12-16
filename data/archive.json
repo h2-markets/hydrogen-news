@@ -1,6 +1,336 @@
 {
- "generatedAt": "2026-12-16T03:41:50.433Z",
+ "generatedAt": "2026-12-16T15:20:31.086Z",
  "articles": [
+  {
+   "title": "Uruguay approves HIF Global’s redesigned gigawatt-scale green hydrogen project",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWJMa1VWU1FOQnRIMTRiMWZIQ1JRT2ptUGJEeXJfWEVoZHd2VG5UR0Z3ZGJ5UGxYTlBBTjNEdjAtTGpUTmZRWkU3d0N0N2FmNEdYOTNmME5iWlY0LUlfMW1aN09OSVpLaUppTEJ6NDBlMEtYSF95enFVSl9oTnN3Ti1yQ0dSQVFTYWZKeTk3N1N1eEVJRjYtU2x5Zm5fNzlTN1YxSFpUMlFkSUhjNmJnWmZTamJ0NjA3RXBQRFl6dkdUUmF1NGEzZG5EQnduZw?oc=5",
+   "date": "2026-12-16T13:43:27.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Other Hydrogen News",
+   "region": "Latin America",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Waterstofwijk Hoogeveen van de baan, maar gemeente betaalt alsnog 750.000 euro subsidie aan bedrijven",
+   "titleEn": "Hoogeveen hydrogen district off the table, but the municipality will still pay 750,000 euros in subsidies to companies",
+   "lang": "nl",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV2dNMUIzMGNqNFVfcHNwUDFialJIR2l3LUlxYTd1VENTb0llckJXVTZvNXJzSEJlTG1vRnltTTd4SXFNb0RnMGR1Vmo0OS1nbGNRNWFpWlBrQThrUWVFbUZ5aWlEQWxaTmZMOHB3TUM3WEN0REY3N3EyQkg4RkllUTNRNjJQbHFVRzYya2dxajl5eER1MVZMY0k5VUR4ZXItYjRWcEZFeVZFODh4T1lTM18xWURrdUNRWlJ4bVVmX1NueUF1WVV3N1pfb2k2dFBEWjFjSGdLaHBQS3hlWUNZTmR3aXVIbHhjTWI4NEhlYkk?oc=5",
+   "date": "2026-12-16T13:32:12.000Z",
+   "source": "DVHN",
+   "origin": "Deal search: Netherlands (NL)",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Benelux",
+   "market": "core",
+   "score": 5
+  },
+  {
+   "title": "Plug Power sells hydrogen liquefier to industrial gas company - Investing.com UK",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTmZEZ2pRd3NFUVlVUlE1dVpnNEJOQ2VzNnlFanVBamMwcmlSU1hrLUdGZlAwT1htTHUtNkZLdEF6QzZfWkJEcG9jdVA4NHRfeXFyTjJHcVZpcWdJOVZIcjZPUTU3YjhxVV82TTR2a3ZRQWZoQUF0dWdkdVR0cVgwS2FReEM0R0NnNURBQk5aSnllX2hJYWdSandkQ19kVnVYRENVMVIzT0thVklqaHc?oc=5",
+   "date": "2026-12-16T12:24:21.000Z",
+   "source": "Investing.com",
+   "origin": "Investing.com",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "UK & Ireland",
+   "market": "core",
+   "score": 4
+  },
+  {
+   "title": "ANALYSIS | Which green hydrogen projects shortlisted in the UK’s HAR2 auction are most likely to go ahead?",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZERMdVUzdDgteUE4eEw1cWxyQmdUVDFoa01YeWt2M0hzWGVYcG9MUHhJWTJOeDJVbnA0ekxqb3Vob2hKNl94ampQZ0NhenNfVXp4YVBWdlp3YndxUGZ6aXZrWVZnTm12Wkp4amhpa0lFUUhHcUJURVVtRUc3WENtWGxnV1ZsRGVrb0Q3eDNuRDlTdnc0ZVFwc2JRZzhvS20tdVhxQkthaDhaVXIycUdQYS1ScjNPN0VVdzZxMzQ0UjV0XzRTcTdJX0VQOVFoZmt3ZVA1OE4zbjNkVFFHMHhXNVE2UG01UnU4bnQtbnJzT0s?oc=5",
+   "date": "2026-12-16T12:02:19.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "UK & Ireland",
+   "market": "core",
+   "score": 6
+  },
+  {
+   "title": "Thyssenkrupp Nucera posts €146m annual net loss but new hydrogen electrolyser orders increase sevenfold",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWFNOeDhocTQ2d29rSnZmQllkeEhaSnJVNUNCbmtJOG51ZC03blllM0ZGSHpNZUUtaXZ4ZDJwZDg2WGZ2bDhYVnBXdTl4T1BVaGdFdE5vOVpwN0tlMVhweUtoM2k4V0RNZFNWS3Z5RnN2eExVVlJhYWlZYlNTUGJWNTBRdmYyeDFlR3hRRzdNaXJEdEZRMDhSQWRjMUZrNWNHcG9mQUhONm5KdjFJQkhxZVJxVVgzWmh5N0EtWmJjdnhidzlhN25ROWZNV2ZiTTJ6US1obFNPZ2ozOVExMFhJdXVVZS1zbnlmellfQlJfM1p0dw?oc=5",
+   "date": "2026-12-16T11:48:33.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 11
+  },
+  {
+   "title": "Grüner Stahl aus Salzgitter: Dem 2,7-Mrd.-Projekt fehlt der Wasserstoff",
+   "titleEn": "Green steel from Salzgitter: The $2.7 billion project lacks hydrogen",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUDVsX2VURmpwVm42NlktV2ZwQ2l1YlVVb2FVSmJmWmc1dk1hTHFKMHB2VlpoOTE5SWJWRTJ4M1NUQ3FtdEhjTEh1TV84S1kzbWljUWE2dUhya3FzckVpaEQtTU8xSWF2Sk9SWEROOVExdDl4dVR2aWcwWjh1RUpJWFF5NUxGeUdDZks4dVh6S0pOM1FkS2hFZTdBR2JWc3VBeVVkV0RGN2FMVXdlOGdzMXRHdmhLVHlBNWxMWFAwVGN3TGZWQTI0T2FoQQ?oc=5",
+   "date": "2026-12-16T11:34:45.000Z",
+   "source": "ingenieur.de",
+   "origin": "ingenieur.de",
+   "image": "",
+   "topic": "Steel & Industry",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "ABx’s ALCORE secures funding for hydrogen fluoride pilot plant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HcVVQYk45MXRKVV9sblQ1UGI2YzZkcE45WWI0OXlDZG1qdGZGeDBfSHJYQkd1ZzJibHNKSHBDY2F5Q3BMUV85MUtZNnRZZlZjNkQ5QVVYbGNBUHUzekdfSGtlMEloMzlRdUtSWTFab0NYUQ?oc=5",
+   "date": "2026-12-16T11:28:52.000Z",
+   "source": "Mining.com.au",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "27,5 Mio. € für Kraftstoff aus Luft: Baustart der größten E-Fuel-Anlage im Ruhrgebiet",
+   "titleEn": "€27.5 million for fuel from air: Construction begins on the largest e-fuel plant in the Ruhr area",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYllyOTBPUHo4N2s0a2F0bzcyUnYwMnFaOFljOUtuNlBLNjhCa1ZONk9qTnNBWHNNZ1pjSWhGbGFsLXYyZFlEbmZXUjcwNUZxMUgzeV9BZmthelAyci1sdmY3ZlZvVUplQkRuYjY3Z0ZnbE9jbWVadTV2dW5Ub1FOLUNUUUVzajY1b0dmcnRXNk1uUFFWWFZmd080WFJ4NjRIb1g1SGNqeDNNLVdUMEotQjdKTGt5T2hvelc0Y09BdUtzTm93WHFOWFFjdi1GN3VaUi1LMjUwSGl0QTJmSjFpUg?oc=5",
+   "date": "2026-12-16T11:11:54.000Z",
+   "source": "ingenieur.de",
+   "origin": "ingenieur.de",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Germany",
+   "market": "core",
+   "score": 6
+  },
+  {
+   "title": "Brazil’s ANP Tightens hydrogen production rules with new registration and authorization guidance",
+   "lang": "en",
+   "summary": "Brazil’s ANP updated its low-emission hydrogen manual, clarifying which projects need authorization, which must register, and which existing plants have until 13 August 2028 to file.",
+   "link": "https://hydrogenfuelnews.com/brazil-s-anp-tightens-hydrogen-production-rules-with-new-registration-and-author/8577308/",
+   "date": "2026-12-16T10:04:00.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1797415439269.jpeg",
+   "topic": "Production & Technology",
+   "region": "Latin America",
+   "market": "other",
+   "score": 4
+  },
+  {
+   "title": "Insolvenzverfahren über Elektrolyseur-Hersteller HydrogenPro eröffnet",
+   "titleEn": "Insolvency proceedings opened against electrolyzer manufacturer HydrogenPro",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYnJQV1hiOTYwLVY3NDhhS284cUhTSGxGQU9kbE5NNS05UjUycUdJam84VVpjcWp1QmlmMFYyako4dXpXVXRmcWNlM250TDc0R2QwYW5faC1Mb3lpWURmUFJOVm5FSWFUNWJtU1E3VTlRdmhZNnFSa0xHbFBzWFJhcGNMVW9TQUVpMTZCaF9rSUZUWjV1ZHdwRy13bXdTUkJLQ1U3azZFa3lnUU1PVm05LWgxZVA?oc=5",
+   "date": "2026-12-16T09:46:50.000Z",
+   "source": "H2 News Germany",
+   "origin": "H2 News Germany",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 7
+  },
+  {
+   "title": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
+   "lang": "en",
+   "summary": "These resources are designed to enable you to cascade accurate, timely information about the upcoming Carbon Border Adjustment Mechanism (CBAM) to your members, customers and supply chains importing goods to the UK from the following 5 sectors: aluminium, cement, fertiliser, hydrogen ,…",
+   "link": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-communications-resources",
+   "date": "2026-12-16T09:30:01.000Z",
+   "source": "UK Government",
+   "origin": "UK Government",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "UK & Ireland",
+   "market": "core",
+   "score": 6
+  },
+  {
+   "title": "thyssenkrupp nucera Q4/FY 2026 slides: pipeline grows, gH2 losses mount",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0V6RnQyZXFMZE00WHhqU1RYcEtlY1dSYzBmTEIzRzl6M3R5WlJwTXgtbnB5NFlnTURXb2tzd3BheGNoSnFrR01ZaWdFWkFUNU9sVkxOSkNPUjZYZFVYNmRHX2VGMjFKbUltcHZiMzFWaG1RVjJMaF9VUmhhOUJjajRHSF9NMzV2bEo5TEpiai14MzB5bGtiUGRHNXI0M3otb0FnQ3o4cm5NTkZuZXMzdjh6Y1hfYVlDeE9FRkN2MG5QbWNTRWMzYg?oc=5",
+   "date": "2026-12-16T08:12:00.000Z",
+   "source": "Investing.com",
+   "origin": "Investing.com",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Global",
+   "market": "other",
+   "score": 3
+  },
+  {
+   "title": "Johnson Controls unveils ammonia heat pump for industrial waste heat recovery",
+   "lang": "en",
+   "summary": "Johnson Controls has developed a standardized ammonia heat pump for waste heat recovery in the food and beverage industry. The system offers heating capacities ranging from 200 kW to 2 MW and can supply hot water at temperatures of up to 87.8 C. The post Johnson Controls unveils ammonia heat pump for industrial waste h",
+   "link": "https://www.pv-magazine.com/2026/12/16/johnson-controls-unveils-ammonia-heat-pump-for-industrial-waste-heat-recovery/",
+   "date": "2026-12-16T08:01:38.000Z",
+   "source": "pv magazine",
+   "origin": "pv magazine",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Modular 20 kW electrolyzer integrates hydrogen compression up to 200 bar",
+   "lang": "en",
+   "summary": "Spain’s Hydros Power and Latvia’s ProtiumTech are developing a modular hydrogen production and compression system for industrial applications. A six-month pilot will assess energy consumption, pressure and flow stability, hydrogen purity, and equipment performance. The post Modular 20 kW electrolyzer integrates hydroge",
+   "link": "https://www.pv-magazine.com/2026/12/16/modular-20-kw-electrolyzer-integrates-hydrogen-compression-up-to-200-bar/",
+   "date": "2026-12-16T07:33:07.000Z",
+   "source": "pv magazine",
+   "origin": "pv magazine",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 4
+  },
+  {
+   "title": "H2-Markt - Messer steigt bei vier Lhyfe-Elektrolyseanlagen ein",
+   "titleEn": "H2 market – Messer invests in four Lhyfe electrolysis plants",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORlJIN3R6YklaUzJ0cGwxT3dOeVRPbnBIUk90VElWVFRZYmlHTW9yNHhnMjh6eS1yZ2pqdUhMT0l1VE9HVEE4aFlzQ2x5VnV2eHo0RFk2SzNiaTczS1dERDNqMDVJdmNXYUxfVnZWNFhra2xRUHZaWlFkS3ZiWjlLdFNPZG5UMVlQXy1Jd3B0eTFuQUU?oc=5",
+   "date": "2026-12-16T07:30:07.000Z",
+   "source": "HZwei",
+   "origin": "HZwei",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "Sinopec’s planned 1GW green hydrogen plant in China set to cost a third as much as European equivalent",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQR1hHU2lXWEZEYzAtcUV6bmRKUDl1OTZtOEFTQ3VqU3hyT1lVNmZNbEFvMk54MWZ3OW4wYV9lblpSZzRiRDROaGMzbFd4cE9mMW5NTk1zaGFrenN4ZjdnVkctVjgzZktnTE9PTnpTTkZPWGhKUzEwbHVxVXlMR0FkX0xiWFc5eGlnSk1rTlQtRDJ0RnFjZGk5UTV4VUFfSTRzdkRSTGJJSG1aNWExV2Ixcm9WLXhQQjlXZXFyMlRUTEJaMnpTcWcyODFYcnNaSDdyNlpXWkRqdVNEV3VmYU80aEhTQVdnVE10TnNGNFd3?oc=5",
+   "date": "2026-12-16T07:21:20.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 8
+  },
+  {
+   "title": "Co-Elektrolyse und Direktreduktion erstmals erfolgreich gekoppelt",
+   "titleEn": "Co-electrolysis and direct reduction successfully coupled for the first time",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONndfQ1RLSTV1eUhpU2RzTWRQOXVxalY4TVNDeXRicktPekluX3dTYktMeF9FTklvaklubklfZFRJRGdjSWlnYVJxUFVDLTR2aUEyX3pKM1ZocU1lZDFoa2VzMWUyYTdleUw4VEVfVDZDcm1VSFk0NlZGM0lleTZzd1ptMkZYSTZrems5U2FOZVZNLWJ2M2oweUZKWHNyQXQwVmZJcE93N2U?oc=5",
+   "date": "2026-12-16T07:15:57.000Z",
+   "source": "Chemie.de",
+   "origin": "Chemie.de",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "Thyssenkrupp Nucera: Elektrolyse-Spezialist hält weiteren Jahresverlust für möglich",
+   "titleEn": "Thyssenkrupp Nucera: Electrolysis specialist considers a further annual loss to be possible",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdzFqQ1hJNWRUTjB4S1RzNHBhcWNZc3RpeTlLTkhmNW9DcHpXT0d3cjJ0Vkd2U3ZHb3RfazNJY21tbXF1Vm1HeURwdFZxNkNsSDVicklMSFBhaE54UUdOYm1TVFdZR3hCTldYZ0ZFOW1TNHkybDJYSndHaW13RXZfSW1nQWtZc3E2YzlJeWFmaEphQXEtOW5IcWZ4NnBGbDVHSjFjRGZLMUxuOUIteFcwX3QzOXlZemk1TFpYSlBWdURRN1YzZlVpS1Z6b2EyTEhTMjRYekFMaVRpdw?oc=5",
+   "date": "2026-12-16T07:11:08.000Z",
+   "source": "WirtschaftsWoche",
+   "origin": "WirtschaftsWoche",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "Thyssenkrupp nucera FY sales drop as hydrogen business slows By Investing.com",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmxhR0RoRDExbDJrb2gtSUlJdm1TcTdyWWI2bEJWSU1WNHExOFlKd09rU2tDc21qdUFVSFVnZklHNzA3eWNTUUJncjVQOWVDdWxDN1ZheXZ6OWRVY0VRS2lFcUlyazZOaEkxZjRMSWV5ZG55T1k0Y0NTOW10OGFXZ3ptYURhekJGQ2tFSnFtWVFUOTNicThOY2FLOEhVcUhndDJjUDhkNVIxTXBuZFFYVWRFOTFkTE4zaFBXb0xR?oc=5",
+   "date": "2026-12-16T06:58:00.000Z",
+   "source": "Investing.com",
+   "origin": "Investing.com",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 4
+  },
+  {
+   "title": "Messer Invests in Four Lhyfe Electrolysis Plants",
+   "lang": "en",
+   "summary": "The French hydrogen producer Lhyfe and the industrial gases company Messer have completed their partnership announced in July 2026. Messer acquires 30 percent of four production sites in France and Germany and secures minimum purchase quantities over ten years.",
+   "link": "https://www.h2-international.com/market/h2-market-messer-invests-four-lhyfe-electrolysis-plants",
+   "date": "2026-12-16T06:30:07.000Z",
+   "source": "H2 International",
+   "origin": "H2 International",
+   "image": "https://www.h2-international.com/sites/default/files/styles/content__zoomed/public/aurora/2026/12/587163.jpeg?itok=9Fg6KIri",
+   "topic": "Investments & FIDs",
+   "region": "Other Europe",
+   "market": "core",
+   "score": 5
+  },
+  {
+   "title": "hyFuels Energy signs green hydrogen off-take agreement with Gold Plus Glass",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdDBSbEFTVDkwaHNDbzVhQkpBQXdVRGJNSEJiT244VzhhcTVJQjFBNkpMV0x2Rl9HdWNvV3NCSnhCLURxVEJyeV9MV1pZTVVlTGJMRlR5LW13ck1OVHBjVzRXa2NjdHNsOHFrMnJ4Z1h4VWdOX3hfdXhqMHl4eTRjTWtOZXBwaHdXYldwUlgzWXF3c2lpZU5BNnp1LTZ2d29BcHZiSmN5TlVRcTNkd2hkeXcwa2VmS0p4Tm90YVB0TlpGY0HSAcoBQVVfeXFMUC05akhSYXQxZ3NMUG1tNDFrcEtwRWUwQ05MaGwwWHJacy1tUGxmN1U2YTlRZV9RaTlKalViOHJfMEEyLXJMeXdITVh6QVBYd2E1ZERFTVRtOGV6LUdQUmoyYWNmYmIwQ3VzWGlmY1dxSldPUGZkdjZpSkJhSk9ybFNMWnpWTFdEdkhhaVlGRjZJNnRacnZHejVrTWF3ZHBLWkR6eGxQSGd3dV9ELWZVT1djZm9LUUJaNnJWV0IwMEhWWjlaSEphWVhidw?oc=5",
+   "date": "2026-12-16T05:36:45.000Z",
+   "source": "Indian Chemical News",
+   "origin": "Deal search: offtake and supply agreements",
+   "image": "",
+   "topic": "Offtake & Supply",
+   "region": "Global",
+   "market": "other",
+   "score": 8
+  },
+  {
+   "title": "Giant green hydrogen project in Mexico cancelled",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTUZwMFNlOUJXeWFlSlJSTW1WLVUxWHF6YXJoYXkta0k3TDJvSlFBcjBYelViTUF1RENralF6enJicXRSQzVPYXBmWWdSTlhZNEg2S0hJTVQyaHFRc1laclZWYTlvMXMxNDd6UmF4am44WkJLUHZFU0JzRlljeUJCM3QtSVM5SExDYU5YNUgxWmotWndWWWNNaDhJanJvSVlMTFBGRnVR?oc=5",
+   "date": "2026-12-16T05:25:51.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Other Hydrogen News",
+   "region": "Global",
+   "market": "other",
+   "score": 6
+  },
+  {
+   "title": "Essent trekt zich terug uit lokaal waterstofnet Deventer",
+   "titleEn": "Essent withdraws from the local hydrogen network in Deventer",
+   "lang": "nl",
+   "summary": "Essent gaat geen elektrolyser bouwen in Deventer. Het bedrijf stapt uit GROHW, een plan voor een lokaal waterstofnet. Het is vooralsnog niet gelukt om meer dan één afnemer te vinden voor dit project, waardoor een elektrolyser niet rendabel zal zijn, aldus het energiebedrijf. The post Essent trekt zich terug uit lokaal ",
+   "link": "https://energeia.nl/essent-trekt-zich-terug-uit-lokaal-waterstofnet-deventer/",
+   "date": "2026-12-16T05:00:00.000Z",
+   "source": "Energeia",
+   "origin": "Energeia",
+   "image": "https://energeia.nl/wp-content/uploads/sites/2/2026/12/ANP-571382914-scaled-170x170.jpg?image-crop-positioner-ts=1797349941",
+   "topic": "Production & Technology",
+   "region": "Benelux",
+   "market": "core",
+   "score": 4
+  },
   {
    "title": "ABx Group Subsidiary ALCORE Awarded $3.03 Million Australian Government IGP Grant for Hydrogen Fluoride Pilot Plant",
    "lang": "en",
@@ -44,6 +374,20 @@
    "score": 5
   },
   {
+   "title": "Moeve’s Onuba project advances green hydrogen production in Huelva",
+   "lang": "en",
+   "summary": "Moeve is building Onuba in Palos de la Frontera as the first phase of the Andalusian Green Hydrogen Valley, with 300 MW of initial electrolysis capacity, an optional 105 MW expansion, and an estimated 45,000 tonnes of renewable hydrogen a year.",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-moeve-s-onuba-project-advances-green-hydrogen-production-in-huelva/8577301/",
+   "date": "2026-12-15T21:02:36.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1797412524260.jpeg",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 9
+  },
+  {
    "title": "Brazil Plans $3.2 Billion Hydrogen Tax Credit Auctions",
    "lang": "en",
    "summary": "",
@@ -84,6 +428,20 @@
    "region": "Global",
    "market": "other",
    "score": 6
+  },
+  {
+   "title": "California Recommends $4.5 Million for Hyroad Hydrogen Refueling Station in Wilmington",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1JPczZKeEVCclZxSktrenJpMk94MFdreDdwY1V5MUpCU3JfblcxQVZNMm9xOGp6VWc5RE9qYUIyZlJLYXBfU3Z2QnBKLWg3WnhJVEtsU3MyaHF1bkdMMzRUaklYQ3V5YWgybjFPN244LURxUDhibFE5dkRGaGh3em9wNHpRQlZIQTNfOFRyaXE4VXJuZzA3MFlGSkdtYml6T2QxLXlBU2dLc0RIZk1F?oc=5",
+   "date": "2026-12-15T17:46:44.000Z",
+   "source": "energynews.pro",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "North America",
+   "market": "other",
+   "score": 5
   },
   {
    "title": "Germany’s Electrolyser Capacity Expansion Accelerates in 2026, Says Federal Energy Ministry",
@@ -368,21 +726,6 @@
    "score": 6
   },
   {
-   "title": "27,5 Mio. € für Kraftstoff aus Luft: Baustart der größten E-Fuel-Anlage im Ruhrgebiet",
-   "titleEn": "€27.5 million for fuel from air: Construction begins on the largest e-fuel plant in the Ruhr area",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYllyOTBPUHo4N2s0a2F0bzcyUnYwMnFaOFljOUtuNlBLNjhCa1ZONk9qTnNBWHNNZ1pjSWhGbGFsLXYyZFlEbmZXUjcwNUZxMUgzeV9BZmthelAyci1sdmY3ZlZvVUplQkRuYjY3Z0ZnbE9jbWVadTV2dW5Ub1FOLUNUUUVzajY1b0dmcnRXNk1uUFFWWFZmd080WFJ4NjRIb1g1SGNqeDNNLVdUMEotQjdKTGt5T2hvelc0Y09BdUtzTm93WHFOWFFjdi1GN3VaUi1LMjUwSGl0QTJmSjFpUg?oc=5",
-   "date": "2026-12-15T11:33:29.000Z",
-   "source": "ingenieur.de",
-   "origin": "ingenieur.de",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Germany",
-   "market": "core",
-   "score": 6
-  },
-  {
    "title": "UK Scraps Plan for Hydrogen Boilers in Favor of Heat Pumps",
    "lang": "en",
    "summary": "",
@@ -635,6 +978,34 @@
    "region": "Global",
    "market": "other",
    "score": 9
+  },
+  {
+   "title": "Hydrogen fuel cells and Houston plans: EH Energy’s reported $45 million control deal reshapes its data center push",
+   "lang": "en",
+   "summary": "EH Energy, the Swiss fuel-cell company formerly known as EH Group, has reportedly raised nearly USD 45 million in a majority-stake deal led by Smart Society Capital and a U.S.-Swiss investor consortium. The company says the financing will support a restructuring under new CEO Brynne Kennedy, continued leadership from c",
+   "link": "https://hydrogenfuelnews.com/hydrogen-fuel-cells-and-houston-plans-eh-energy-s-reported-45-million-control-de/8577295/",
+   "date": "2026-12-14T20:03:20.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1797278599405.jpeg",
+   "topic": "Investments & FIDs",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 10
+  },
+  {
+   "title": "Meticulous Research forecasts refinery hydrogen supply market at USD 66.5 billion by 2036",
+   "lang": "en",
+   "summary": "Meticulous Research forecasts that the global refinery hydrogen supply market will rise from an estimated USD 47.60 billion in 2026 to USD 66.50 billion by 2036, according to a report distributed by ResearchAndMarkets.com. The study focuses on on-purpose hydrogen supplied to petroleum and renewable-fuel refineries thro",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-meticulous-research-forecasts-refinery-hydrogen-supply-market-at-u/8577292/",
+   "date": "2026-12-14T20:02:26.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1797278545215.jpeg",
+   "topic": "Steel & Industry",
+   "region": "Global",
+   "market": "other",
+   "score": 6
   },
   {
    "title": "Repsol orders 150MW of electrolysers from Thyssenkrupp Nucera for Tarragona green hydrogen project",
@@ -1089,6 +1460,20 @@
    "score": 4
   },
   {
+   "title": "Hydrogen News: GeoKiln and VOLT MDC evaluate up to 100 MW for a Mid-Atlantic data campus",
+   "lang": "en",
+   "summary": "GeoKiln Energy Innovation and VOLT MDC have signed an LOI to evaluate a possible hydrogen-powered supply for a modular data-center campus in the Mid-Atlantic United States, with a proposed ceiling of up to 100 MW. The concept would use GeoKiln’s company-described Manufactured Subsurface Hydrogen process to produce hydr",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-geokiln-and-volt-mdc-evaluate-up-to-100-mw-for-a-mid-atlantic-data/8577285/",
+   "date": "2026-12-14T08:02:38.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1797235357256.jpeg",
+   "topic": "Production & Technology",
+   "region": "North America",
+   "market": "other",
+   "score": 9
+  },
+  {
    "title": "Hydrogen bunkering among UK projects approved for GBP 121 million funding",
    "lang": "en",
    "summary": "",
@@ -1220,9 +1605,9 @@
    "title": "Hazer raises $7.3m to take Kwinana hydrogen and graphite plant towards FID",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnZGOTlPcDFob2lvUlhKTThCQnpyYWxSNjhIaUZtV2NEMk5YZ0hnTVhJQy0yUzY1STR3LUxhX1BLNmtuMWRUOVpFMnc0d0o0VUpDZ2wwT3lTQXJUYmMzbmFoVTdjeFdndlVFcVlDSE1PX2ROVExGZ0FZNFg0VEpfcGFsdTY0OVktNGk3c0h3eU81UFlPRENBZGNFX1hRalYyODg3d01EVUtMOWNqVllEdFBtVzdpdw?oc=5",
-   "date": "2026-12-12T06:42:23.000Z",
-   "source": "OwnedCore",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmN5VVFybkJCS0ZjOVdpejVvcnR5Z1hGS1JVMVdkRWd5NC12eTZhQ3B0Y1BUVUFOVVBBNWpXbW96MWp1T251TFF1Nmhrb1JSSXc3NjRMZ3kzamF4WVNZUVZDYTFOMUN4dHZrTldCQkVESFBCTHl6Wm9nM2hINU5oVFdaNXA0dlJmTlZ6a213cFdod1JJcGFoTjlxcEx1Mmt1WVhnX09ENlZOWlctX2FiX1BCeEthUXNKLXc?oc=5",
+   "date": "2026-12-12T08:00:00.000Z",
+   "source": "Perspectify",
    "origin": "Deal search: final investment decisions",
    "image": "",
    "topic": "Investments & FIDs",
@@ -1772,12 +2157,12 @@
    "title": "H2-Containerkraftwerk soll Diesel-Notstromgeneratoren ersetzen",
    "titleEn": "H2 container power plant is intended to replace diesel backup generators",
    "lang": "de",
-   "summary": "Die H2 Powercell GmbH hat gemeinsam mit einem Konsortium das Pilotprojekt H2Datacenter gestartet. Dabei soll ein Containerkraftwerk entstehen, das ein Elektrolyseur mit einem Speicher Für die Energiewende ist die Speicherung von Wasserstoff entscheidend. Sie ermöglicht einen Ausgleich zwischen Produktion und Verbrauch.",
+   "summary": "Die H2 Powercell GmbH hat gemeinsam mit einem Konsortium das Pilotprojekt H2Datacenter gestartet. Dabei soll ein Containerkraftwerk entstehen, das ein Elektrolyseur mit einem Wasserstoffspeicher, einer Batterie und einer Brennstoffzelle verbindet. Dieser sogenannte H2PowerCube soll die Diesel-Notstromgeneratoren für da",
    "link": "https://h2-news.de/foerderprogramme/h2-containerkraftwerk-soll-diesel-notstromgeneratoren-ersetzen/",
    "date": "2026-12-11T06:30:44.000Z",
    "source": "H2 News Germany",
    "origin": "H2 News Germany",
-   "image": "https://h2-news.de/wp-content/uploads/2024/08/Speicher-1.jpg",
+   "image": "",
    "topic": "Infrastructure & Storage",
    "region": "Germany",
    "market": "core",
@@ -1939,6 +2324,20 @@
    "score": 5
   },
   {
+   "title": "Europe launches fourth renewable hydrogen auction for 500 million euros with a deadline of February 18",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQeTRKcml2R2pKNWRVbGpJRUtzSmZDdWVac1pOVFgzdEpVY1ZZSjFrWHdkZ2lUdkppeDBJRUx6aXRqVGVheXhjQnBWZWJ4R3NrYk0ydjRfZENRdl9YMWZzcGVuakstMExYUlZyRVZjU1JpOVNqbWVsVFNEbkw3TWdHamI0bEFfMzlSYWJrMGd2akpBSjJoZUduSklXM2VNSkphUDhhakpsbGhWUGhTcnlrOXBCcl8wcDBxQ0EzLTlfUGtNZ0dzQld6UXdzdV81cXp3YVdnWWFwTUFlX2gyLU5yaE1BUmptVlVCcW5SOExyNEVNcGl3M2JJNlhKOHVzNFA5UVdJOVpR?oc=5",
+   "date": "2026-12-10T16:11:03.000Z",
+   "source": "Energía Estratégica",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 10
+  },
+  {
    "title": "Ontario Invests More Than $11 Million to Advance Hydrogen Innovation Across the Province",
    "lang": "en",
    "summary": "",
@@ -1951,20 +2350,6 @@
    "region": "Global",
    "market": "other",
    "score": 7
-  },
-  {
-   "title": "Europe launches fourth renewable hydrogen auction for 500 million euros with a deadline of February 18",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQeTRKcml2R2pKNWRVbGpJRUtzSmZDdWVac1pOVFgzdEpVY1ZZSjFrWHdkZ2lUdkppeDBJRUx6aXRqVGVheXhjQnBWZWJ4R3NrYk0ydjRfZENRdl9YMWZzcGVuakstMExYUlZyRVZjU1JpOVNqbWVsVFNEbkw3TWdHamI0bEFfMzlSYWJrMGd2akpBSjJoZUduSklXM2VNSkphUDhhakpsbGhWUGhTcnlrOXBCcl8wcDBxQ0EzLTlfUGtNZ0dzQld6UXdzdV81cXp3YVdnWWFwTUFlX2gyLU5yaE1BUmptVlVCcW5SOExyNEVNcGl3M2JJNlhKOHVzNFA5UVdJOVpR?oc=5",
-   "date": "2026-12-10T16:07:30.000Z",
-   "source": "Energía Estratégica",
-   "origin": "Deal search: large investments and funding",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 10
   },
   {
    "title": "Shell has postponed the start of operations at Holland Hydrogen 1 until 2027",
@@ -3352,6 +3737,20 @@
    "score": 11
   },
   {
+   "title": "Hydrogen Fire Halts Rotterdam Terminals, Cargo Delays Will Linger",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWJkNThLVmp0dEt1TUdzMXAyZzNpeU4xeU5qaTZIbGtVRWxCckEtaGxIempLWHUtTUY4NGtlVk5yaEFJUm9MRzFuVlg1bjNKd2U3Q21qWXNNUU5LcWFTdkl5elo2d0p4Zlo4MFZOS2FjTHlMeURYOS1zeTM3MjdqTDlIbi1raG9PaGhRaE9HX0dMUjBlLTZ3Wg?oc=5",
+   "date": "2026-12-08T08:00:00.000Z",
+   "source": "Yahoo",
+   "origin": "Deal search: cancellations and delays",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Benelux",
+   "market": "core",
+   "score": 6
+  },
+  {
    "title": "Airbus helps fund engineering of RIC Energy's Spanish e-SAF project",
    "lang": "en",
    "summary": "",
@@ -3534,20 +3933,6 @@
    "region": "Global",
    "market": "other",
    "score": 13
-  },
-  {
-   "title": "Hydrogen Fire Halts Rotterdam Terminals, Cargo Delays Will Linger",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcjVVWXVqcTI5Q1lFWFR1OEJXRUt4VHF1aEF5bWZHQXlOM1QzY3hXN0otcy0wY3RtQWF2UGRpUVZZelA0Zlo5ak8tNkpTYlZyekJvLVdRcFkwWjc4UzFDOGU1Qzl3Tjk3REVkSmUtdkd5R1VaSXM3X2hjY0x6WFA2SWZEU0FSNm5OX1ZBbXRvSnNyUW1oTnVsaWtCMHNYX2R0THJZRGdiZ2FLSUJnZm1ndHpPYldtU0I2SXlqdUF6aw?oc=5",
-   "date": "2026-12-07T22:40:35.000Z",
-   "source": "WWD",
-   "origin": "Deal search: cancellations and delays",
-   "image": "",
-   "topic": "Infrastructure & Storage",
-   "region": "Benelux",
-   "market": "core",
-   "score": 6
   },
   {
    "title": "Form 8K NEWHYDROGEN For: 7 December By Investing.com",
@@ -4929,6 +5314,21 @@
    "score": 10
   },
   {
+   "title": "thyssenkrupp Steel startet Wasserstoffausschreibung zur Versorgung der Direktreduktionsanlage am Standort Duisburg",
+   "titleEn": "Thyssenkrupp Steel launches hydrogen tender to supply the direct reduction plant at its Duisburg site",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObDJ6MWk0Mi1oSVFwdGUzalkxb2tDTm5qakZ4RWR0Ym5jMElQMndzejRPdHNNNWd4SEZYZG11RjhXTzJMc2ZvWGJZWG1KSTN5Rk1WYzVlT3h4WS1xejB6SURkV2VvX2tINUd1Sm92VTduNjVvZWJpNXNlOGpBbHBDU0puVVNaNmVZNXY5dVVGS1pSZWhKRnhQZmJZdWFQRmczWEluNUlVRVNSRTZBY0I5alJnUXk3Q0RwSlhERF9aYVplaW00SmQ4ZFE4aXJ3U1I2NnlLWWRWWHc5Y0FPdFJsUEs1bnhwM2VsckNZRnMxbjM?oc=5",
+   "date": "2026-12-04T08:00:00.000Z",
+   "source": "Rundschau Duisburg",
+   "origin": "Deal search: project milestones (DE)",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Germany",
+   "market": "core",
+   "score": 5
+  },
+  {
    "title": "European Commission Approves 2.1 Billion Euros in State Aid for Synthetic Aviation Fuel Production",
    "lang": "en",
    "summary": "",
@@ -4949,7 +5349,7 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUWdLRWxudGo0dWRMQWZUNTB1X3BtQlR0eU9SMi1zMUJvaDJqVmdKdFhzSm54VGVpa1kxVllmejNFR3BFNUNUN005bW1YNV9yTXNueWJIdVVPUTJ0ZnZUaFQ1UGhXUTdCQUZBRFNra1hmdDJ5S0d3X3pNWWVMWEc4MF9hXzlKLW5aWUFMWkdwMFJ3MEVTX04tcGxUUzZ4WXNETy1tQnczZFhpaWt6dEhlNjQ5V3dOU1NHOTJDWHdOQ29yWnhUd3VHTnZUQk5sdnVWVmZwVHFuaWo2bGNV?oc=5",
    "date": "2026-12-04T06:22:29.000Z",
    "source": "Hydrogen Central",
-   "origin": "Deal search: policy and auctions",
+   "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Nordics",
@@ -5025,21 +5425,6 @@
    "region": "Other Europe",
    "market": "eu",
    "score": 7
-  },
-  {
-   "title": "thyssenkrupp Steel startet Wasserstoffausschreibung zur Versorgung der Direktreduktionsanlage am Standort Duisburg",
-   "titleEn": "Thyssenkrupp Steel launches hydrogen tender to supply the direct reduction plant at its Duisburg site",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObDJ6MWk0Mi1oSVFwdGUzalkxb2tDTm5qakZ4RWR0Ym5jMElQMndzejRPdHNNNWd4SEZYZG11RjhXTzJMc2ZvWGJZWG1KSTN5Rk1WYzVlT3h4WS1xejB6SURkV2VvX2tINUd1Sm92VTduNjVvZWJpNXNlOGpBbHBDU0puVVNaNmVZNXY5dVVGS1pSZWhKRnhQZmJZdWFQRmczWEluNUlVRVNSRTZBY0I5alJnUXk3Q0RwSlhERF9aYVplaW00SmQ4ZFE4aXJ3U1I2NnlLWWRWWHc5Y0FPdFJsUEs1bnhwM2VsckNZRnMxbjM?oc=5",
-   "date": "2026-12-03T23:10:33.000Z",
-   "source": "Rundschau Duisburg",
-   "origin": "Deal search: project milestones (DE)",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Germany",
-   "market": "core",
-   "score": 5
   },
   {
    "title": "European Commission approves €300 million in Dutch State aid for hydrogen",
@@ -6485,6 +6870,20 @@
    "score": 5
   },
   {
+   "title": "Successfully commissioned a 20% hydrogen-LPG blending plant: Vikas Thakur, Sr. Manager - Engg. & Compliance, HyChaser Gas Equipments",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNzhsOUFkNnRYQUxUYVdKSTc1S0dzU19WWmpTNmI0bkJCallZSkJ6NGdELV9VU2E2Zy1mSE9rWmtnRTVFX2g5a1BOYmFfU1QzZVVXWnBHMmZwcVRrOFVzMDVyNDR1RkN5WDIzWGZURk5aczVtSFlZNms4b2hyQ2NpcDA1SjRjZDlJWjA0OGs1N0VteEpJYXZhX0J3ek5OX0RMWmFROV8yazF1LTEyTE8weHdtenJDWFRKQUR2UnJlbng1NTdhWnBqTmozM0NaMjFreXpsX2pTMjlqSGFIUGtpWnRJWWk3SXZ0MktOa3BuazB6c2JXRnZxR21yRE82NjFMcXfSAYgCQVVfeXFMUFV3RXlfOUM5QUZmSGtUU015R3lDVWxCMlFSRWF2M2k4Qkk4SXFHb05lOHltUHY5YlpSM0Q4MnQ0cVdjaTUtYkhQNFpSWERNdjJQOUU4eU0wLXBGMnZ6VDNCelZBVktwcWlxVFlnUFNKSEpreVV5amlYVFoxWk9OVjktU1pQb2c4WnZoWWNPODNSYnJVb0diblJNS3h5LUVBUzQ5ejZ3OTlkcWpnRUtmYmFLLVlwUkIwa2p4QUMxYW5GUU5hTVY4ajZjRlZ6VVlCaVpSVkxPM0NRQzNaT0Q1UDRUZVVzN1hYYnRPY2toLWpwYWZSdWZRMVB1X1VJM0V6R0R6M0J4YjQ1?oc=5",
+   "date": "2026-12-01T08:00:00.000Z",
+   "source": "Indian Chemical News",
+   "origin": "Deal search: project milestones",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
    "title": "Plug Power Inc. | Investor Relations",
    "lang": "en",
    "summary": "",
@@ -6497,20 +6896,6 @@
    "region": "Global",
    "market": "other",
    "score": 4
-  },
-  {
-   "title": "Successfully commissioned a 20% hydrogen-LPG blending plant: Vikas Thakur, Sr. Manager - Engg. & Compliance, HyChaser Gas Equipments",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVXdFeV85QzlBRmZIa1RTTXlHeUNVbEIyUVJFYXYzaThCSThJcUdvTmU4eW1QdjliWlIzRDgydDRxV2NpNS1iSFA0WlJYRE12MlA5RTh5TTAtcEYydnpUM0J6VkFWS3BxaXFUWWdQU0pISmt5VXlqaVhUWjFaT05WOS1TWlBvZzhadmhZY084M1JiclVvR2JuUk1LeHktRUFTNDl6Nnc5OWRxamdFS2ZiYUstWXBSQjBranhBQzFhbkZRTmFNVjhqNmNGVnpVWUJpWlJWTE8zQ1FDM1pPRDVQNFRlVXM3WFhidE9ja2gtanBhZlJ1ZlExUHVfVUkzRXpHRHozQnhiNDXSAYgCQVVfeXFMUFV3RXlfOUM5QUZmSGtUU015R3lDVWxCMlFSRWF2M2k4Qkk4SXFHb05lOHltUHY5YlpSM0Q4MnQ0cVdjaTUtYkhQNFpSWERNdjJQOUU4eU0wLXBGMnZ6VDNCelZBVktwcWlxVFlnUFNKSEpreVV5amlYVFoxWk9OVjktU1pQb2c4WnZoWWNPODNSYnJVb0diblJNS3h5LUVBUzQ5ejZ3OTlkcWpnRUtmYmFLLVlwUkIwa2p4QUMxYW5GUU5hTVY4ajZjRlZ6VVlCaVpSVkxPM0NRQzNaT0Q1UDRUZVVzN1hYYnRPY2toLWpwYWZSdWZRMVB1X1VJM0V6R0R6M0J4YjQ1?oc=5",
-   "date": "2026-12-01T06:42:00.000Z",
-   "source": "Indian Chemical News",
-   "origin": "Deal search: project milestones",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Global",
-   "market": "other",
-   "score": 5
   },
   {
    "title": "European Hydrogen Week 2026 - Discover our Projects",
@@ -7772,7 +8157,7 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT2w2ekdqY2xObl9qTldTT1duSVpzMXNDbmZfeHZKOWZHWmxNQmg3a09vQThuWjdYZkx5ank5b281TlRLUjhKRE9lUmpWMmk5NHUyNm8zMjY0Tk51aDk0RDh1VURaNHctc0pjWTZWQXNOZ1dHcjRTTXhQTjQ4aTl1Z3FhaWsycU43M2lzckVONkZXMmZoWWZnV1htbmllWkdCN19abnRraGtLQzllNkh4NzF0a2s1NVpCOF9aeEgzVWc2V3dyT1hr?oc=5",
    "date": "2026-11-27T07:46:34.000Z",
    "source": "GreentechLead",
-   "origin": "Deal search: large investments and funding",
+   "origin": "Deal search: project milestones",
    "image": "",
    "topic": "Production & Technology",
    "region": "Other Europe",
@@ -7806,6 +8191,21 @@
    "region": "Other Europe",
    "market": "eu",
    "score": 11
+  },
+  {
+   "title": "Modulare Anlagen beschleunigen die Produktion von synthetischem Methanol",
+   "titleEn": "Modular plants speed up the production of synthetic methanol",
+   "lang": "de",
+   "summary": "Die DWE GmbH aus Deggendorf und BASF haben am 18. November 2026 ihre Zusammenarbeit für modulare Methanolanlagen bekannt gegeben. Sie kombinieren die Power-to-Liquid-Technologie (PtL) von DWE mit den Synspire-Katalysatoren von BASF. Projektentwickler, Investoren und Industriekunden sollen Projekte für synthetisches Met",
+   "link": "https://h2-news.de/wirtschaft-unternehmen/modulare-anlagen-beschleunigen-die-produktion-von-synthetischem-methanol/",
+   "date": "2026-11-27T06:30:53.000Z",
+   "source": "H2 News Germany",
+   "origin": "H2 News Germany",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Germany",
+   "market": "core",
+   "score": 5
   },
   {
    "title": "Hydrogen rollout in Germany and Czechia slows, storage facilities and pipelines face delays",
@@ -8875,20 +9275,6 @@
    "score": 7
   },
   {
-   "title": "ACME clears final investment for Odisha green ammonia project",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUUpBYTNUZUxFS2ZaRFFLSTZQd0VMVVJwUlBVcUNYRjJreFd0UkU1LW8zVnBNMlRpUExWbGxCQndiTUtnaXBkVHhhSW52NXRNRmY2eWFkdUxFQVZGYXRzSms5RHFROWVtWUNnRjg1YVBjVVIxbFdKbG1JM2lra0d0TF9SaXVfelJBN2oxSEMwd1NJVU9rd2RacXBuZHZBTm85VmpIa0VUTTh0U0FyZUNqcFYzS0VHenFscV9PTjVwSjdvamVZRVVYcEdQRDFDWVYzWmRFaTRUeTM3RFdhenJCejZxcEs?oc=5",
-   "date": "2026-11-25T08:00:00.000Z",
-   "source": "climate.economictimes.indiatimes.com",
-   "origin": "Deal search: final investment decisions",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 5
-  },
-  {
    "title": "Smoltek Hydrogen Secures Vinnova Funding for Innovation",
    "lang": "en",
    "summary": "",
@@ -8898,6 +9284,20 @@
    "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "ACME clears final investment for Odisha green ammonia project",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUUpBYTNUZUxFS2ZaRFFLSTZQd0VMVVJwUlBVcUNYRjJreFd0UkU1LW8zVnBNMlRpUExWbGxCQndiTUtnaXBkVHhhSW52NXRNRmY2eWFkdUxFQVZGYXRzSms5RHFROWVtWUNnRjg1YVBjVVIxbFdKbG1JM2lra0d0TF9SaXVfelJBN2oxSEMwd1NJVU9rd2RacXBuZHZBTm85VmpIa0VUTTh0U0FyZUNqcFYzS0VHenFscV9PTjVwSjdvamVZRVVYcEdQRDFDWVYzWmRFaTRUeTM3RFdhenJCejZxcEs?oc=5",
+   "date": "2026-11-25T08:00:00.000Z",
+   "source": "climate.economictimes.indiatimes.com",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
    "region": "Global",
    "market": "other",
    "score": 5
@@ -9491,6 +9891,21 @@
    "topic": "Investments & FIDs",
    "region": "Global",
    "market": "other",
+   "score": 8
+  },
+  {
+   "title": "E-SAF: Partner wollen Produktion in Europa ausbauen",
+   "titleEn": "E-SAF: Partners want to expand production in Europe",
+   "lang": "de",
+   "summary": "Die Produktion synthetischer Flugkraftstoffe (E-SAF) in Europa voranbringen: Das ist das gemeinsame Ziel des dänischen Projektentwicklers European Energy A/S, der Fluggesellschaft Norwegian und des Schweizer Technologieunternehmens Metafuels. Dazu haben die Partner am 19. November eine Absichtserklärung unterzeichnet. ",
+   "link": "https://h2-news.de/wirtschaft-unternehmen/e-saf-partner-wollen-produktion-in-europa-ausbauen/",
+   "date": "2026-11-24T06:30:55.000Z",
+   "source": "H2 News Germany",
+   "origin": "H2 News Germany",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Germany",
+   "market": "core",
    "score": 8
   },
   {
@@ -13298,7 +13713,7 @@
  "sources": [
   {
    "name": "Hydrogen Fuel News",
-   "shown": 35,
+   "shown": 40,
    "status": "ok",
    "error": ""
   },
@@ -13322,7 +13737,7 @@
   },
   {
    "name": "H2 News Germany",
-   "shown": 20,
+   "shown": 23,
    "status": "ok",
    "error": ""
   },
@@ -13340,7 +13755,7 @@
   },
   {
    "name": "H2 International",
-   "shown": 7,
+   "shown": 8,
    "status": "ok",
    "error": ""
   },
@@ -13388,7 +13803,7 @@
   },
   {
    "name": "Energeia",
-   "shown": 5,
+   "shown": 6,
    "status": "ok",
    "error": ""
   },
@@ -13448,7 +13863,7 @@
   },
   {
    "name": "pv magazine",
-   "shown": 6,
+   "shown": 8,
    "status": "ok",
    "error": ""
   },
@@ -13628,7 +14043,7 @@
   },
   {
    "name": "WirtschaftsWoche",
-   "shown": 0,
+   "shown": 1,
    "status": "ok",
    "error": ""
   },
@@ -13670,7 +14085,7 @@
   },
   {
    "name": "UK Government",
-   "shown": 3,
+   "shown": 4,
    "status": "ok",
    "error": ""
   },
@@ -13730,7 +14145,7 @@
   },
   {
    "name": "Hydrogen Insight",
-   "shown": 68,
+   "shown": 73,
    "status": "ok",
    "error": ""
   },
@@ -14024,13 +14439,13 @@
   },
   {
    "name": "HZwei",
-   "shown": 17,
+   "shown": 18,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Chemie.de",
-   "shown": 4,
+   "shown": 5,
    "status": "ok",
    "error": ""
   },
@@ -14078,7 +14493,7 @@
   },
   {
    "name": "ingenieur.de",
-   "shown": 3,
+   "shown": 4,
    "status": "ok",
    "error": ""
   },
@@ -14132,7 +14547,7 @@
   },
   {
    "name": "Investing.com",
-   "shown": 21,
+   "shown": 24,
    "status": "ok",
    "error": ""
   },
@@ -14228,13 +14643,13 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 44,
+   "shown": 43,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: offtake and supply agreements",
-   "shown": 8,
+   "shown": 9,
    "status": "ok",
    "error": ""
   },
@@ -14252,7 +14667,7 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 94,
+   "shown": 97,
    "status": "ok",
    "error": ""
   },
@@ -14264,7 +14679,7 @@
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 29,
+   "shown": 28,
    "status": "ok",
    "error": ""
   },
@@ -14288,13 +14703,13 @@
   },
   {
    "name": "Deal search: Netherlands (NL)",
-   "shown": 14,
+   "shown": 15,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 18,
+   "shown": 19,
    "status": "ok",
    "error": ""
   },
