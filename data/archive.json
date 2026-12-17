@@ -1,6 +1,49 @@
 {
- "generatedAt": "2026-12-17T15:02:39.418Z",
+ "generatedAt": "2026-12-17T20:32:30.660Z",
  "articles": [
+  {
+   "title": "KSS Line scores $76m charter with Indonesian ammonia producer",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdUhqY0t2OUJYa1lJNXpnSjZ4QkprNVJ3NnJoMndNNWtKcU1HajhCOVRuc0NkY0ZfandlM3dBRkN2bWpIeXRCZVl3b0hUSmk2TjZnZ2ktNmdvZnlQMHo2dC1waGhLd3RJcmRuM1R6LWxlNzdpalM5OG91Q3U3RHlHMmlFZlpvaHc4Mzlj?oc=5",
+   "date": "2026-12-17T19:00:54.000Z",
+   "source": "Splash247 (shipping)",
+   "origin": "Splash247 (shipping)",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "French green hydrogen producer Lhyfe raises an extra €15m as it brings on new Belgian investor",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOazBHeWVKaU1Ib2VoR1ptRGpmVDREOXloZ3RZak5RT1pLYnZNWkxKeWFYMlkySHg4NVpPNWFYTUQ5NkdLTlRuZjBkXzZiTWZaQ0xUUndqdGo2eExwbVl2XzRPRHNKRUtrWXZVLVRxdGZtMEI1ZXlRNnBZXzVpS0Z1NzJJNDVqVUo3OFl2S1lRNFhoTTFvbFhVYlU0MjFzcm96a1h5Z3g3MjJQUDZ3U2w4TTdRakVXVHRqY0tBMVdXbG0xbll2SHFKTFZDT2x3c2hoSU5KY1dvR25Gc0ZneEtweFJB?oc=5",
+   "date": "2026-12-17T18:13:50.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Benelux",
+   "market": "eu",
+   "score": 7
+  },
+  {
+   "title": "Pasewalk: Enertrag stoppt Wasserstoffprojekt",
+   "titleEn": "Pasewalk: Enertrag halts hydrogen project",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUGtXem03SHdNNGNXZlg2bmRKZ2FPN1JhTlZXbUpZa0tLUHRPLWJEUnI1ME8zTHphWlptSFJ0Z2kycjVSSUNiMnQxbEVOTDU1SjdLNm12UnlLZFFjcXc5Ny1wNE54ODVZcnhIQllJeGpkSzBxakQwVFU0NTRvam94aVFFOHdJMlJTdUJiWjJUcDJBUmpSQmgtUEpEWDkwb01yRlpOV1RPOWcyM2czOFp1VTluNllyV1laT2NsX3dPSWpxMW9JVlUwYl96ZExueVNGVHpXRUVn?oc=5",
+   "date": "2026-12-17T15:03:10.000Z",
+   "source": "Tagesschau",
+   "origin": "Tagesschau",
+   "image": "",
+   "topic": "Other Hydrogen News",
+   "region": "Germany",
+   "market": "core",
+   "score": 5
+  },
   {
    "title": "Next Hydrogen pre-selected for Alberta hydrogen hub project",
    "lang": "en",
@@ -175,20 +218,6 @@
    "score": 3
   },
   {
-   "title": "French green hydrogen producer Lhyfe raises an extra €15m as it brings on new Belgian investor",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOazBHeWVKaU1Ib2VoR1ptRGpmVDREOXloZ3RZak5RT1pLYnZNWkxKeWFYMlkySHg4NVpPNWFYTUQ5NkdLTlRuZjBkXzZiTWZaQ0xUUndqdGo2eExwbVl2XzRPRHNKRUtrWXZVLVRxdGZtMEI1ZXlRNnBZXzVpS0Z1NzJJNDVqVUo3OFl2S1lRNFhoTTFvbFhVYlU0MjFzcm96a1h5Z3g3MjJQUDZ3U2w4TTdRakVXVHRqY0tBMVdXbG0xbll2SHFKTFZDT2x3c2hoSU5KY1dvR25Gc0ZneEtweFJB?oc=5",
-   "date": "2026-12-17T09:23:39.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Benelux",
-   "market": "eu",
-   "score": 7
-  },
-  {
    "title": "Dänisch-deutsche Allianz - Northern, SEFE, Gascade und CEI planen H2-Wertschöpfungskette",
    "titleEn": "Danish-German alliance – Northern, SEFE, Gascade and CEI plan H2 value chain",
    "lang": "de",
@@ -202,6 +231,20 @@
    "region": "Germany",
    "market": "core",
    "score": 3
+  },
+  {
+   "title": "Australia opens A$1.1bn grant programme that includes support for green hydrogen-based e-fuels",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUlU3VnJkU0s4M29BQktGM3hQN1VURTVkVUE0NVp6WS1XTjBCTlluVVFtLTVCVTYyaUhfZ0NLNGlXRzg3eDJFU1BjTzFVdzViM1NuNmRDNDJZaFdYbHlaTUxOVWhDTXdsalNseVV0MzZFa3lwc1JmMFRCUFJuUWZtTmppMGtNMmZGM2RTREZJS2l4b0pZT2RJLUdoUHBCc2hINmtqUm82LXZweVlJM3Z6azlqR3VTTVFpZWdtb0FxSnU0bWhiRHFqMFU3RVVGdDBIYlIxM0UtQXdxclBCQXc?oc=5",
+   "date": "2026-12-17T08:53:38.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 10
   },
   {
    "title": "Fraunhofer IEG - Mehrkosten des H2-Hochlaufs betragen bis zu 42 Milliarden Euro pro Jahr",
@@ -305,6 +348,21 @@
    "score": 7
   },
   {
+   "title": "Grüner Wasserstoff am stillgelegten AKW: EWE plant Mega-Elektrolyseur, Anwohner sind skeptisch",
+   "titleEn": "Green hydrogen at the decommissioned nuclear power plant: EWE plans a mega electrolyzer, residents are skeptical",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYU9PdC1NNVFHbGhXQUdMd1BtbXVQNkZmV2VUR2d6OE9GblE0Ml96UE9VdFpjWTlOMWpJVmlJOXQ5OHUzMXgwb0xYWmppRmNPUHdKVjMyREZjb3EtZzF1U0hBcG9JNnVlWTlNUG1qVG0yb2VDT29UQzFCbGN3Y09xVFRoNkszZFVzU0RvYVl5NUItQmlueFZkbkZJa3A3Z29yME9GWDFLV1NvYUNNM0M0bXI5Ml90c3JXQWVhR2JwYkY5ck12MmNBRVdZTks1eHpmaG1xYkRFaUxiM3ZiQ3Y4?oc=5",
+   "date": "2026-12-16T20:26:00.000Z",
+   "source": "Tagesschau",
+   "origin": "Tagesschau",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 4
+  },
+  {
    "title": "ISU Chemical approves KBR ammonia cracking plant in South Korea",
    "lang": "en",
    "summary": "KBR, Inc. (Houston) announced that ISU Chemical Co., Ltd.‘s (Seoul) ammonia cracking hydrogen plant in Ulsan, South Korea – part of the “Suso Project” – has achieved final investment decision (FID) with engineering, procurement and construction (EPC) project execution already underway. The unit will deploy KBR’s propri",
@@ -373,21 +431,6 @@
    "region": "UK & Ireland",
    "market": "core",
    "score": 8
-  },
-  {
-   "title": "Grüner Wasserstoff am stillgelegten AKW: EWE plant Mega-Elektrolyseur, Anwohner sind skeptisch",
-   "titleEn": "Green hydrogen at the decommissioned nuclear power plant: EWE plans a mega electrolyzer, residents are skeptical",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYU9PdC1NNVFHbGhXQUdMd1BtbXVQNkZmV2VUR2d6OE9GblE0Ml96UE9VdFpjWTlOMWpJVmlJOXQ5OHUzMXgwb0xYWmppRmNPUHdKVjMyREZjb3EtZzF1U0hBcG9JNnVlWTlNUG1qVG0yb2VDT29UQzFCbGN3Y09xVFRoNkszZFVzU0RvYVl5NUItQmlueFZkbkZJa3A3Z29yME9GWDFLV1NvYUNNM0M0bXI5Ml90c3JXQWVhR2JwYkY5ck12MmNBRVdZTks1eHpmaG1xYkRFaUxiM3ZiQ3Y4?oc=5",
-   "date": "2026-12-16T17:26:00.000Z",
-   "source": "Tagesschau",
-   "origin": "Tagesschau",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Germany",
-   "market": "core",
-   "score": 4
   },
   {
    "title": "Norway’s Hydrogen Ship Subsidies Have a Commercial Test Still to Pass",
@@ -1862,8 +1905,8 @@
    "title": "ISU Chemical takes FID on Ulsan ammonia cracking plant, deploys KBR tech",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcVZLRjlLaFJXNkVWdUw2T1pTWndDUkJKOXBOcldGVlp6YldLSHBsa05jV25tRDNadmpFTzFUQThDTzBXMVRuSFRzNGZvT1Y2YUpCakdjRURTOEtwYXdnMmlVbDdILVRmc0R2RTZrNGQtMy12M3R5aEVyQm5qczRDRVA3Qk0xZjRkeUhlMkJsazBXd1ppd0JEX1RQcnNHaGNpSTdzUzFUQzA3ZXNYUXNWQjRjM21NVUx2WHBKN1hGVQ?oc=5",
-   "date": "2026-12-14T12:26:35.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2NKUkZsSksteUZGUUM1MjFMZmNvMzcyM1EtNEV2VFNwNDBWdmpHLUVESFFacWVCRGJmdkZGby1LWEFlelFjR09aemJ4VEY3dll2MmRoRVlVQkRUbW9aSmhVT2NrVTdneUFVZGhwSkVBRmUyRU12TU9IZ1VLRVNQRlRDbHo2UDlWSndPRkRUNnpneDRoWnFoZXZfbkNERmdPWTBkU0lYQVFtZWJmMHJsVmhSdUN6OWx5QXdXbV9Tenc?oc=5",
+   "date": "2026-12-14T12:29:18.000Z",
    "source": "Quantum Commodity Intelligence",
    "origin": "Deal search: final investment decisions",
    "image": "",
@@ -5001,6 +5044,20 @@
    "score": 8
   },
   {
+   "title": "IOC Approves $1.8 Billion Green Ammonia and Petrochemical Projects",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmdsSkp1MFF0RXAtS0RsOUtmbV85R1FOUHE5Rk1HSndBc25iNWlraHdQTExkU21SMUhxMlhReW16cGtZYlh2ckxWVTgyRTloTFZEZDB3WDBLRjB0cjJBWmxWcUJpUWJFWGtwY0t0TWota21FQlFNVHdqdnBoQ2lWYjNSeUlYcl9TNUJyTEZFT3ZrN2Y1aXA2TGprdmZiZ2Rfbk9PM1lDX3pIZ2g3N2xVdl9NQnJ1dw?oc=5",
+   "date": "2026-12-07T08:00:00.000Z",
+   "source": "ChemAnalyst",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Global",
+   "market": "other",
+   "score": 8
+  },
+  {
    "title": "Green hydrogen production begins at BP’s Castellón refinery",
    "lang": "en",
    "summary": "",
@@ -5071,20 +5128,6 @@
    "region": "Global",
    "market": "other",
    "score": 7
-  },
-  {
-   "title": "IOC Approves $1.8 Billion Green Ammonia and Petrochemical Projects",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmdsSkp1MFF0RXAtS0RsOUtmbV85R1FOUHE5Rk1HSndBc25iNWlraHdQTExkU21SMUhxMlhReW16cGtZYlh2ckxWVTgyRTloTFZEZDB3WDBLRjB0cjJBWmxWcUJpUWJFWGtwY0t0TWota21FQlFNVHdqdnBoQ2lWYjNSeUlYcl9TNUJyTEZFT3ZrN2Y1aXA2TGprdmZiZ2Rfbk9PM1lDX3pIZ2g3N2xVdl9NQnJ1dw?oc=5",
-   "date": "2026-12-07T07:18:31.000Z",
-   "source": "ChemAnalyst",
-   "origin": "Deal search: refineries and industry",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 8
   },
   {
    "title": "Indian Oil approves $1.8 billion green ammonia, petrochemical projects",
@@ -5212,6 +5255,20 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 8
+  },
+  {
+   "title": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol & diesel prices",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeDhZTVlYdnh6WnlaMVh5bTRXSktjNC1uR1ZtNzRmUDlOcWhmNkk4anRfX2RxZENRZTZqckJmdU53RkVsUFdWcXZVbF9kbEttVGNYTnpoVEo5dmpMZEw2TWp0NXU1dXZ3bW5DelJqeF9KTktNd0RENEJ0bjNkMHp6ZHdaYmRyLWhXYThaTjlqN3VFakdXd0lOMk5oUEF6MlZ0UnA0T0NjZDRXQ0dEc3ZLR1JsRUhIZ0hocDRQVlpkd0hQYUJ3UndIdGs0WUdld1lSdVHSAdcBQVVfeXFMUGR6NFg4MEMxQVc5YmxCczlSeDVlYWJMaXNmdTkxaEk1RUNNcEZDZmZLeUZISXJzR3FOSnFiUENvR3lFbTlhaTNPdGYwZE1NTjJ3S3I1dUFHdHdXQ1ZRb2xIaVZNQ2ttYUx6cmxzSUxWaWlXd0lUdkE1cVkxakNURjJJVEdsOXFqeVFlcXlhRnZIbF9jY0dUOF9Qd0NnaURxLW1SdVZqbEZHOEYxY0ZobXo3UnFYa3hCeS00Z0JUdURFM2ktNmNKNUxockRvRk1QQVE2a2FIR3M?oc=5",
+   "date": "2026-12-06T11:53:36.000Z",
+   "source": "Livemint",
+   "origin": "Deal search: refineries and industry",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 7
   },
   {
    "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
@@ -6324,7 +6381,7 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1YwZmJzc3NWWDhKajE0OVNsdnRST0VxeHIyYXFxSTEyb0lKeERoYXZLWkZPbmhka0F6OUxjcWR4SVhpSGc0a0gzeFNrOFUwcmNfS3V3WTdPN1NKUzhYVm1yVHVlaE9td2Y4MmEtOWlQTldwaTdhbHdqbGZkZTdUS2lIcFhlTFZrbzlfY0J5X3d5Vy1nSHpIc0tmWnM?oc=5",
    "date": "2026-12-03T12:44:13.000Z",
    "source": "Renewables Now",
-   "origin": "Deal search: eSAF and aviation fuel",
+   "origin": "Renewables Now",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Other Europe",
@@ -7480,20 +7537,6 @@
    "score": 5
   },
   {
-   "title": "Successfully commissioned a 20% hydrogen-LPG blending plant: Vikas Thakur, Sr. Manager - Engg. & Compliance, HyChaser Gas Equipments",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNzhsOUFkNnRYQUxUYVdKSTc1S0dzU19WWmpTNmI0bkJCallZSkJ6NGdELV9VU2E2Zy1mSE9rWmtnRTVFX2g5a1BOYmFfU1QzZVVXWnBHMmZwcVRrOFVzMDVyNDR1RkN5WDIzWGZURk5aczVtSFlZNms4b2hyQ2NpcDA1SjRjZDlJWjA0OGs1N0VteEpJYXZhX0J3ek5OX0RMWmFROV8yazF1LTEyTE8weHdtenJDWFRKQUR2UnJlbng1NTdhWnBqTmozM0NaMjFreXpsX2pTMjlqSGFIUGtpWnRJWWk3SXZ0MktOa3BuazB6c2JXRnZxR21yRE82NjFMcXfSAYgCQVVfeXFMUFV3RXlfOUM5QUZmSGtUU015R3lDVWxCMlFSRWF2M2k4Qkk4SXFHb05lOHltUHY5YlpSM0Q4MnQ0cVdjaTUtYkhQNFpSWERNdjJQOUU4eU0wLXBGMnZ6VDNCelZBVktwcWlxVFlnUFNKSEpreVV5amlYVFoxWk9OVjktU1pQb2c4WnZoWWNPODNSYnJVb0diblJNS3h5LUVBUzQ5ejZ3OTlkcWpnRUtmYmFLLVlwUkIwa2p4QUMxYW5GUU5hTVY4ajZjRlZ6VVlCaVpSVkxPM0NRQzNaT0Q1UDRUZVVzN1hYYnRPY2toLWpwYWZSdWZRMVB1X1VJM0V6R0R6M0J4YjQ1?oc=5",
-   "date": "2026-12-01T08:00:00.000Z",
-   "source": "Indian Chemical News",
-   "origin": "Deal search: project milestones",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Global",
-   "market": "other",
-   "score": 5
-  },
-  {
    "title": "HydrogenPro To File For Bankruptcy",
    "lang": "en",
    "summary": "",
@@ -7503,6 +7546,20 @@
    "origin": "Deal search: cancellations and delays",
    "image": "",
    "topic": "Other Hydrogen News",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Successfully commissioned a 20% hydrogen-LPG blending plant: Vikas Thakur, Sr. Manager - Engg. & Compliance, HyChaser Gas Equipments",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNzhsOUFkNnRYQUxUYVdKSTc1S0dzU19WWmpTNmI0bkJCallZSkJ6NGdELV9VU2E2Zy1mSE9rWmtnRTVFX2g5a1BOYmFfU1QzZVVXWnBHMmZwcVRrOFVzMDVyNDR1RkN5WDIzWGZURk5aczVtSFlZNms4b2hyQ2NpcDA1SjRjZDlJWjA0OGs1N0VteEpJYXZhX0J3ek5OX0RMWmFROV8yazF1LTEyTE8weHdtenJDWFRKQUR2UnJlbng1NTdhWnBqTmozM0NaMjFreXpsX2pTMjlqSGFIUGtpWnRJWWk3SXZ0MktOa3BuazB6c2JXRnZxR21yRE82NjFMcXfSAYgCQVVfeXFMUFV3RXlfOUM5QUZmSGtUU015R3lDVWxCMlFSRWF2M2k4Qkk4SXFHb05lOHltUHY5YlpSM0Q4MnQ0cVdjaTUtYkhQNFpSWERNdjJQOUU4eU0wLXBGMnZ6VDNCelZBVktwcWlxVFlnUFNKSEpreVV5amlYVFoxWk9OVjktU1pQb2c4WnZoWWNPODNSYnJVb0diblJNS3h5LUVBUzQ5ejZ3OTlkcWpnRUtmYmFLLVlwUkIwa2p4QUMxYW5GUU5hTVY4ajZjRlZ6VVlCaVpSVkxPM0NRQzNaT0Q1UDRUZVVzN1hYYnRPY2toLWpwYWZSdWZRMVB1X1VJM0V6R0R6M0J4YjQ1?oc=5",
+   "date": "2026-12-01T08:00:00.000Z",
+   "source": "Indian Chemical News",
+   "origin": "Deal search: project milestones",
+   "image": "",
+   "topic": "Production & Technology",
    "region": "Global",
    "market": "other",
    "score": 5
@@ -7822,7 +7879,7 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkk5SDVuT0lrX3RnU0JuUUZmSzA2dk05Yk9lTE1nMFRQZi1EdjZlMXpKd09BV0U0aVdUU3E5NUNkXzYtVjBEVzNKTDd1SjZUNmhLXzU2ek9JSkZvZVpHUFJzeEwxRFRNaUpWNFV6WGJDRnNkUk4wZENnZFdjVkp5bi1ITHlOOGpaejhXeGdLdkxsQUtKM0JxQUsxWlVRUEN6NkRfSXFicXdydmlRTElQMC1JZGk?oc=5",
    "date": "2026-11-30T15:11:29.000Z",
    "source": "Oil & Gas Journal",
-   "origin": "Deal search: refineries and industry",
+   "origin": "Deal search: project milestones",
    "image": "",
    "topic": "Steel & Industry",
    "region": "Global",
@@ -9912,6 +9969,20 @@
    "region": "Global",
    "market": "other",
    "score": 7
+  },
+  {
+   "title": "Mosaic, CF Industries announce sales agreement of Faustina ammonia plant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTU1BUW1GQk5SOW9TLXdlMm90Wkd6XzgyNmczN1V3c2xaTmxZR1d1SjlxcHY0dzNWYXAyOFJqMUNITTk1UzFKejYtVi1jdGg3OS1fQWlsWmhweTF1WTBMcVlDUXlWWFZ0NG4xLUFtTl9CUF9PVkNFM0ZacFdMWWJEYlYzbHVySUdwVG9kWkd4NlRJdWJQVEh0Wng4WWpRdi01TWp3Uk9VRVpTSDU4QjdKZEYteDlKUnJ5R2hn?oc=5",
+   "date": "2026-11-25T08:00:00.000Z",
+   "source": "Michigan Farm News",
+   "origin": "Deal search: refineries and industry",
+   "image": "",
+   "topic": "Offtake & Supply",
+   "region": "Global",
+   "market": "other",
+   "score": 6
   },
   {
    "title": "Smoltek Hydrogen Secures Vinnova Funding for Innovation",
@@ -13358,20 +13429,6 @@
    "score": 9
   },
   {
-   "title": "TotalEnergies Abandons $16 Billion Green Ammonia Project in Chile",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVk4dmluQjFtanZsbFdvUFdrSFJpaDdqZEVKQlREcWR0azl6ckVrNlI3Y3NBWGZRUXVpOGRjTUh4bmRZaVltamstSkZJRFctWS1jSXhVQXlkbFNKYU1YWWtaN2ZBSEVXV1NheTVyazBMM2VDMHhLZ2JVYmlvOFJ1VlowVm1QcWdYdXhWS1VjNFBhVU9KYWx2WjVxOXJxVEtzZk9Ebk16cHc?oc=5",
-   "date": "2026-11-18T08:00:00.000Z",
-   "source": "Ship & Bunker",
-   "origin": "Deal search: cancellations and delays",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Latin America",
-   "market": "other",
-   "score": 11
-  },
-  {
    "title": "ACME Group takes FID on $3.6-B, 760,000-tpy green ammonia in India",
    "lang": "en",
    "summary": "",
@@ -13382,6 +13439,20 @@
    "image": "",
    "topic": "Investments & FIDs",
    "region": "Asia-Pacific",
+   "market": "other",
+   "score": 11
+  },
+  {
+   "title": "TotalEnergies Abandons $16 Billion Green Ammonia Project in Chile",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVk4dmluQjFtanZsbFdvUFdrSFJpaDdqZEVKQlREcWR0azl6ckVrNlI3Y3NBWGZRUXVpOGRjTUh4bmRZaVltamstSkZJRFctWS1jSXhVQXlkbFNKYU1YWWtaN2ZBSEVXV1NheTVyazBMM2VDMHhLZ2JVYmlvOFJ1VlowVm1QcWdYdXhWS1VjNFBhVU9KYWx2WjVxOXJxVEtzZk9Ebk16cHc?oc=5",
+   "date": "2026-11-18T08:00:00.000Z",
+   "source": "Ship & Bunker",
+   "origin": "Deal search: cancellations and delays",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Latin America",
    "market": "other",
    "score": 11
   },
@@ -13906,7 +13977,7 @@
   },
   {
    "name": "Tagesschau",
-   "shown": 6,
+   "shown": 7,
    "status": "ok",
    "error": ""
   },
@@ -14032,7 +14103,7 @@
   },
   {
    "name": "Hydrogen Insight",
-   "shown": 70,
+   "shown": 71,
    "status": "ok",
    "error": ""
   },
@@ -14074,7 +14145,7 @@
   },
   {
    "name": "Renewables Now",
-   "shown": 42,
+   "shown": 43,
    "status": "ok",
    "error": ""
   },
@@ -14494,7 +14565,7 @@
   },
   {
    "name": "Splash247 (shipping)",
-   "shown": 4,
+   "shown": 5,
    "status": "ok",
    "error": ""
   },
@@ -14548,13 +14619,13 @@
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 33,
+   "shown": 32,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 97,
+   "shown": 98,
    "status": "ok",
    "error": ""
   },
@@ -14596,7 +14667,7 @@
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 20,
+   "shown": 21,
    "status": "ok",
    "error": ""
   },
