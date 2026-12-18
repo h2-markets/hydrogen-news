@@ -1,13 +1,69 @@
 {
- "generatedAt": "2026-12-18T14:58:20.474Z",
+ "generatedAt": "2026-12-18T20:29:31.791Z",
  "articles": [
   {
-   "title": "9040 km geplant, 6 % in Betrieb: Wo Deutschlands Wasserstoff-Kernnetz heute steht",
+   "title": "First commercial ethanol-to-hydrogen plant opens in Indiana with 15-MW power capability",
+   "lang": "en",
+   "summary": "The first commercial ethanol-to-hydrogen plant that converts ethanol directly into hydrogen has begun operations in...",
+   "link": "https://interestingengineering.com/energy/first-commercial-ethanol-to-hydrogen-plant",
+   "date": "2026-12-18T19:12:56.000Z",
+   "source": "Interesting Engineering",
+   "origin": "Interesting Engineering",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Evonik signs deal for 5-MW on-site electrolyser in Rheinfelden",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQmFXeGl5b2ZjTnBEb002MTJ3eTE0cTBaN29XM0ZEdWctMUszX3ZHTEsxbkRDeEltRkhVUExXUm1ua1laT195UXIxN0w0QmVCX2M4clVrSWxEZjNoWVpLaklZZUk0VXpnb0dOM0JvVkZ3ZGxIYTRpcUpQellTRFQ1ZEVXaXlwdlVqYW04dDZxSHcwR1RWUTBvUWl5M3BzMHNva1gtdA?oc=5",
+   "date": "2026-12-18T17:42:36.000Z",
+   "source": "Renewables Now",
+   "origin": "Renewables Now",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 9
+  },
+  {
+   "title": "Norway backs six new hydrogen and ammonia vessels with $135m scheme",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMW9ya1FFdXl6a3dTdkpGRGZiQjNYNWc1U0pDRFZRdHFRU3pSbEFMdHFiSHg4VS1wQ1dTejlxUWlpMnM2V0FmWVQ5SnUyMlJCN2RjZTZTTXRxVkJsU2VkUVduLXJ0Q20ycGg1OHg0bWkxV21tdVRCbEQzY2VCMjRINDRNdUsxSm5NcXNxaUE3N3FfMEotZ2dCRFpIWlhBV1RiLUNuM0pQY2tMZTltSjJ3bGFwcEJ3VElEb3hWdQ?oc=5",
+   "date": "2026-12-18T16:09:05.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Nordics",
+   "market": "eu",
+   "score": 7
+  },
+  {
+   "title": "German state allocates EUR 38m to eight green hydrogen projects",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb0R0QnBPakVsX0NXVU5FZC0wcU1tc1FBcnlCTEx4RFIyYzVicmk3Vzg4YnZ3ZE9VX2JKUm5DU3BJb1RLeHFKQ1VoSl9uSDAtcXhwX25xMVJQSktMNWZqd0xQYWtJSVRLNjlhNE5iNnY2NW4zck9hSzJrZEwtSUtvekRwMmNHSkpObzBobGI5N3VNazZZZ1RfMTU0dUp6X3hNMjF1M1dn?oc=5",
+   "date": "2026-12-18T15:37:34.000Z",
+   "source": "Renewables Now",
+   "origin": "Renewables Now",
+   "image": "",
+   "topic": "Other Hydrogen News",
+   "region": "Germany",
+   "market": "core",
+   "score": 6
+  },
+  {
+   "title": "Deutschlands Wasserstoff-Kernnetz: 9040 km geplant, erst 6 % in Betrieb",
    "titleEn": "9,040 km planned, 6% in operation: Where Germany's hydrogen core network stands today",
    "lang": "de",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTmYtUWNlU0N3Qmw3WG9QaHo2ZEZRRk5UdkZzbldxN0IyUkpuY3hONk5EU1ZqMVQtSTBqU1JuNWZCOWF0OGFJWHM4T3gxMDdqU3FtQko3YjI5eUR1OHRueWtYU21VRE82dGQ5UkpudDZJeUlWUm5weU5kemZFUFVkNTFjRXctSngtZkNnSkFaV1Fna0tlTVdGUTV4MXFJTGdQWTNMZHNPbGhxeGVnSXN2X3VSSnFJdnpMQWxoMXdjMEgxelM3dzd0Tk1ZX1FFVDB2U3o3MzEydw?oc=5",
-   "date": "2026-12-18T13:34:11.000Z",
+   "date": "2026-12-18T13:39:22.000Z",
    "source": "ingenieur.de",
    "origin": "ingenieur.de",
    "image": "",
@@ -137,7 +193,7 @@
    "lang": "nl",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMDhsOWpVVmhrVmhMaFFvUHRPelhpRERWNV8zQVZ6WFVURVF5c1ViZklJaFZ4OUtLOHBYTWJxd1o0RjhxLUFGaU9JNEh5VWtuZnhLSEFPdHJaOHhqZzhibVY0eWlUMlRjVnF6c0ZHMUxpVEhMTzVlWUFtMndrWWxfX3g3YXludzJrbklucFBuVjRfRk5Ib1hfcW5nWmJqX2YzQTBzNHQ4OHZEa0hTQVYwSWlYcXI?oc=5",
-   "date": "2026-12-18T08:58:58.000Z",
+   "date": "2026-12-18T09:16:35.000Z",
    "source": "Industrielinqs",
    "origin": "Deal search: Netherlands (NL)",
    "image": "",
@@ -342,6 +398,20 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 4
+  },
+  {
+   "title": "Nitrogen pumped through hydrogen pipeline in race to put out Rotterdam fire",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX21kVDBuNWtOTHM2alJCdlhMYng0ckxub1UzZm9fdU04dWZHYnlDTmRNYXRNdGJHbF9SV2Z2U3d1RzFqaXlIN19hd0Vfc2U3Qm1OY1I0RXFEZzRXR1NIRmFDTXY1Q1Rya2RfR1NKUDF6WWJYdGJqY0JtNG5aaE82NmZ4Sm5weWlfNzdKaWlXZDlpVHdtaDlGU3JJR0dub21zUXJROEV6LUY2SkJ1cy1lWUJGQWRZYzAxc1ByYVZWV3lleWJ3OVJJbnln?oc=5",
+   "date": "2026-12-17T15:25:02.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Benelux",
+   "market": "core",
+   "score": 3
   },
   {
    "title": "Cleaner, quieter construction sites with hydrogen fuel cells",
@@ -601,6 +671,20 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 10
+  },
+  {
+   "title": "India-Japan Green Hydrogen Corridor: Subsidy, Offtake And Certification",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVk5amhpZXRleDNSSnduUVBVSkxSTVFoQ05zakx6ZE9YemtRa0NnM1lYZjNUbTBYVlN4c25HY3NIb1VHWEtOYVhWa1BoR3NERGhBSGsyWEV2VjR2TDFibmpMeFpHeE85N2lUYVpVUTk1eXVObTBVNWduWHlONFlLVEVDb2NiNkcwMGhnX2pDSDNoZE10LVZrZVJuaUhUUzNGcERJNHdVaDlaUkxmM3Z1YmFFckZlS0ZWNk51TUZSanJPMGlPeE9HdGpXQkxSS296aGhnd2YzYnpRNWM?oc=5",
+   "date": "2026-12-17T08:00:00.000Z",
+   "source": "Legal 500",
+   "origin": "Deal search: offtake and supply agreements",
+   "image": "",
+   "topic": "Offtake & Supply",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 9
   },
   {
    "title": "Fraunhofer IEG - Mehrkosten des H2-Hochlaufs betragen bis zu 42 Milliarden Euro pro Jahr",
@@ -1259,13 +1343,13 @@
    "title": "Essent trekt zich terug uit lokaal waterstofnet Deventer",
    "titleEn": "Essent withdraws from the local hydrogen network in Deventer",
    "lang": "nl",
-   "summary": "Essent gaat geen elektrolyser bouwen in Deventer. Het bedrijf stapt uit GROHW, een plan voor een lokaal waterstofnet. Het is vooralsnog niet gelukt om meer dan één afnemer te vinden voor dit project, waardoor een elektrolyser niet rendabel zal zijn, aldus het energiebedrijf. The post Essent trekt zich terug uit lokaal ",
+   "summary": "GROHW staat voor Green Oxygen Hydrogen and Wasteheat en is een initiatief van ingenieursbureau Witteveen+Bos om een lokaal netwerk voor groene waterstof te realiseren. Essent werkte in dit project samen met infrabedrijf Firan en productiebedrijf Nefit. In eerste instantie zou een testlab van Nefit Bosch worden aangeslo",
    "link": "https://energeia.nl/essent-trekt-zich-terug-uit-lokaal-waterstofnet-deventer/",
    "date": "2026-12-16T05:00:00.000Z",
    "source": "Energeia",
    "origin": "Energeia",
    "image": "https://energeia.nl/wp-content/uploads/sites/2/2026/12/ANP-571382914-scaled-170x170.jpg?image-crop-positioner-ts=1797349941",
-   "topic": "Production & Technology",
+   "topic": "Other Hydrogen News",
    "region": "Benelux",
    "market": "core",
    "score": 4
@@ -3630,6 +3714,20 @@
    "score": 7
   },
   {
+   "title": "SpaceX Sees “Line of Sight” to 10GW. Bloom Energy Has 4.3 Gigawatts Riding on It",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWlpUTZrU215WHZLQkxVZWJ3OFp0dUVnZ0p2TFVPRXRvdGFrTmE1azMxZHBVTEJWVkpnV2hudUNyTk83eHFmX2lJTnpvR05SdnpRNXUyUVFURzBKNjctRjFkeFgwN29jMGp3MEtHTzBTXzdvWFRaLTFhOHQwWEpab3ZtQzZDU19MS0IyaUJnblNvM1JiRm1hRURSVnJkMHljeXZkUTRQN0JYQQ?oc=5",
+   "date": "2026-12-10T08:00:00.000Z",
+   "source": "TIKR.com",
+   "origin": "Deal search: fuel cells and e-fuels (DE)",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
    "title": "Siemens digitalisiert 100-MW-Wasserstoffanlage in Portugal",
    "titleEn": "Siemens digitizes 100-MW hydrogen plant in Portugal",
    "lang": "de",
@@ -3645,6 +3743,20 @@
    "score": 7
   },
   {
+   "title": "Sarawak hydrogen project cancellation has no financial impact on govt, says deputy minister",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HUnpxTlRQWlNHRk8tb2RRaDhBZGlJc0RxZ3lXYmVwcU5EYzl4bEhJR3ZxOFd0Vmx5OEhKMVhqSHFsaHRYWjVKcXFWZ0t5dDNP?oc=5",
+   "date": "2026-12-10T08:00:00.000Z",
+   "source": "The Edge Malaysia",
+   "origin": "Deal search: cancellations and delays",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Global",
+   "market": "other",
+   "score": 6
+  },
+  {
    "title": "Airlines face £4.4bn fuel bill as SAF struggles to take off",
    "lang": "en",
    "summary": "Sustainable aviation fuel production is expected to reach 3.2 million tonnes in 2027, meeting just 1% of global jet fuel demand The post Airlines face £4.4bn fuel bill as SAF struggles to take off appeared first on Energy Live News .",
@@ -3654,20 +3766,6 @@
    "origin": "Energy Live News",
    "image": "",
    "topic": "Aviation & e-SAF",
-   "region": "Global",
-   "market": "other",
-   "score": 6
-  },
-  {
-   "title": "Sarawak hydrogen project cancellation has no financial impact on govt, says deputy minister",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HUnpxTlRQWlNHRk8tb2RRaDhBZGlJc0RxZ3lXYmVwcU5EYzl4bEhJR3ZxOFd0Vmx5OEhKMVhqSHFsaHRYWjVKcXFWZ0t5dDNP?oc=5",
-   "date": "2026-12-10T04:14:35.000Z",
-   "source": "The Edge Malaysia",
-   "origin": "Deal search: cancellations and delays",
-   "image": "",
-   "topic": "Policy & Auctions",
    "region": "Global",
    "market": "other",
    "score": 6
@@ -4492,20 +4590,6 @@
    "region": "Germany",
    "market": "core",
    "score": 8
-  },
-  {
-   "title": "Nitrogen pumped through hydrogen pipeline in race to put out Rotterdam fire",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX21kVDBuNWtOTHM2alJCdlhMYng0ckxub1UzZm9fdU04dWZHYnlDTmRNYXRNdGJHbF9SV2Z2U3d1RzFqaXlIN19hd0Vfc2U3Qm1OY1I0RXFEZzRXR1NIRmFDTXY1Q1Rya2RfR1NKUDF6WWJYdGJqY0JtNG5aaE82NmZ4Sm5weWlfNzdKaWlXZDlpVHdtaDlGU3JJR0dub21zUXJROEV6LUY2SkJ1cy1lWUJGQWRZYzAxc1ByYVZWV3lleWJ3OVJJbnln?oc=5",
-   "date": "2026-12-08T13:59:07.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Infrastructure & Storage",
-   "region": "Benelux",
-   "market": "core",
-   "score": 3
   },
   {
    "title": "L&T and Torrent Power Form Joint Venture for 10,000-Tonne Green Hydrogen Plant at Indian Oil Refinery",
@@ -11740,6 +11824,20 @@
    "score": 6
   },
   {
+   "title": "HY2GEN SIGNS €139,8 MILLION EUROPEAN HYDROGEN BANK GRANT AGREEMENT FOR ALBATROS",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa1UyWUdiVGN3b3d3TnlhOW8wUl8yOU1tY3JlNFJ2MFdYXzNNUHkyeEpjX09ObU1vajhnVHNVcnpuSS03MUhFbmJONlRVU0NDV1JGXzZ4aHZUcFNSSFZ1aUtJdE5mZm52MFJ1c2xFRi1QdXFSV1A1eDBTY2wyOU1BTUNCdS1KOENoQXJ6U1hCbkNlTkNLWVBrRVp1SEtPVnZQQnNXbHJycXIxQlJT?oc=5",
+   "date": "2026-11-21T08:00:00.000Z",
+   "source": "Hydrogen Central",
+   "origin": "Deal search: policy and auctions",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 12
+  },
+  {
    "title": "Siemens Energy selected to supply 200 MW electrolyser for Sweden’s e-SAF project",
    "lang": "en",
    "summary": "",
@@ -11822,20 +11920,6 @@
    "region": "Other Europe",
    "market": "eu",
    "score": 11
-  },
-  {
-   "title": "HY2GEN SIGNS €139,8 MILLION EUROPEAN HYDROGEN BANK GRANT AGREEMENT FOR ALBATROS",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa1UyWUdiVGN3b3d3TnlhOW8wUl8yOU1tY3JlNFJ2MFdYXzNNUHkyeEpjX09ObU1vajhnVHNVcnpuSS03MUhFbmJONlRVU0NDV1JGXzZ4aHZUcFNSSFZ1aUtJdE5mZm52MFJ1c2xFRi1QdXFSV1A1eDBTY2wyOU1BTUNCdS1KOENoQXJ6U1hCbkNlTkNLWVBrRVp1SEtPVnZQQnNXbHJycXIxQlJT?oc=5",
-   "date": "2026-11-21T04:48:28.000Z",
-   "source": "Hydrogen Central",
-   "origin": "Deal search: large investments and funding",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 12
   },
   {
    "title": "Plug Power – GenEco™ Electrolyzer Now Operational at Avina’s California Plant, Adding Commercial Hydrogen Capacity in North America",
@@ -12429,21 +12513,6 @@
    "score": 7
   },
   {
-   "title": "Gemeinsam treiben DWE und BASF die nachhaltige Methanolproduktion voran",
-   "titleEn": "DWE and BASF are jointly driving forward sustainable methanol production",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUjE4MU9tMXhwMy1GRl9KTlJCSjNSUlB2WXJOQWJ3LW1Vc1RVOXplZnkzYUpNLXNlSEx5T3lhZWVuSXMzZk1YVVlZbGFEUUtPMVd0VVRWM2Yzd3U0STZBUEEwNF9YU2owbElqOWdZNlFRV2xMbkttRGhDbklvRWtuRkFXUUlHWVItOFhTMmNXeWs1dzFqcWg5dWgtcFhkR2lHOFlxNmtjWlVVYVVtbGtZcg?oc=5",
-   "date": "2026-11-20T08:00:00.000Z",
-   "source": "Chemie.de",
-   "origin": "Chemie.de",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Germany",
-   "market": "core",
-   "score": 5
-  },
-  {
    "title": "Subsidies en regelingen voor waterstof",
    "titleEn": "Hydrogen subsidies and schemes",
    "lang": "nl",
@@ -12455,6 +12524,21 @@
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Benelux",
+   "market": "core",
+   "score": 5
+  },
+  {
+   "title": "Gemeinsam treiben DWE und BASF die nachhaltige Methanolproduktion voran",
+   "titleEn": "DWE and BASF are jointly driving forward sustainable methanol production",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUjE4MU9tMXhwMy1GRl9KTlJCSjNSUlB2WXJOQWJ3LW1Vc1RVOXplZnkzYUpNLXNlSEx5T3lhZWVuSXMzZk1YVVlZbGFEUUtPMVd0VVRWM2Yzd3U0STZBUEEwNF9YU2owbElqOWdZNlFRV2xMbkttRGhDbklvRWtuRkFXUUlHWVItOFhTMmNXeWs1dzFqcWg5dWgtcFhkR2lHOFlxNmtjWlVVYVVtbGtZcg?oc=5",
+   "date": "2026-11-20T08:00:00.000Z",
+   "source": "Chemie.de",
+   "origin": "Chemie.de",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Germany",
    "market": "core",
    "score": 5
   },
@@ -13571,7 +13655,7 @@
   },
   {
    "name": "Interesting Engineering",
-   "shown": 2,
+   "shown": 3,
    "status": "ok",
    "error": ""
   },
@@ -13781,7 +13865,7 @@
   },
   {
    "name": "Hydrogen Insight",
-   "shown": 64,
+   "shown": 65,
    "status": "ok",
    "error": ""
   },
@@ -13823,7 +13907,7 @@
   },
   {
    "name": "Renewables Now",
-   "shown": 41,
+   "shown": 43,
    "status": "ok",
    "error": ""
   },
@@ -14285,7 +14369,7 @@
   },
   {
    "name": "Deal search: offtake and supply agreements",
-   "shown": 10,
+   "shown": 11,
    "status": "ok",
    "error": ""
   },
@@ -14303,7 +14387,7 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 99,
+   "shown": 98,
    "status": "ok",
    "error": ""
   },
@@ -14315,7 +14399,7 @@
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 26,
+   "shown": 27,
    "status": "ok",
    "error": ""
   },
@@ -14333,7 +14417,7 @@
   },
   {
    "name": "Deal search: fuel cells and e-fuels (DE)",
-   "shown": 9,
+   "shown": 10,
    "status": "ok",
    "error": ""
   },
