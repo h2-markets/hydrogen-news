@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T19:48:21.701Z",
+ "generatedAt": "2026-12-19T22:59:04.363Z",
  "articles": [
   {
    "title": "Judge Rita Lin orders Energy Department to reinstate $1.2 billion hydrogen hub grant",
@@ -1349,6 +1349,20 @@
    "region": "Global",
    "market": "other",
    "score": 5
+  },
+  {
+   "title": "Saarland Steel Hydrogen Project Delayed Until After 2035",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNl91VU1WYmZ3WXFNbXpJbUMtS1R1RHdzMzlnSlZNcHoyU1FMaHhCdGNuWmZWZG10TGZySzJ5Rk9KTkFXSDNNY0xYdDNpYWMweW52aTMxTXU2Zmg4QWpyeWZjWV9IYnZ3ZGlLRk50OE1LTHVyVUxhTkk4RkcyM190SnFqbEdMNng2d3pFTmlCbXBGNC0zUl80WDFIZGxnekJuSHJ6TXFfZ2NQN0tLMUc5cDdQcEFDa3oyaDNKUlZTUWdaTFZzM2hLb0dyTmxLZmlzbm5yYg?oc=5",
+   "date": "2026-12-16T08:00:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Deal search: cancellations and delays",
+   "image": "",
+   "topic": "Steel & Industry",
+   "region": "Global",
+   "market": "other",
+   "score": 6
   },
   {
    "title": "Modular 20 kW electrolyzer integrates hydrogen compression up to 200 bar",
@@ -2743,7 +2757,7 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZUjVRWTR2SWJES0JiMGtyME9kMnZRVjh0WnZWUURXaVVneHNZMUdBN0tzN1owcEhoUE1YVWVhNVVsNDdwYWR1OWkybnZQVUZWNk5HSWx6RHpudjJ6Y245ZDl3dFJQd2RKdHhrcUJFXy1UR2s?oc=5",
    "date": "2026-12-13T14:36:44.000Z",
    "source": "Avi-Go",
-   "origin": "Deal search: eSAF and aviation fuel",
+   "origin": "Deal search: final investment decisions",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Other Europe",
@@ -13700,7 +13714,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 30,
+   "shown": 31,
    "status": "ok",
    "error": ""
   },
@@ -13718,7 +13732,7 @@
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 30,
+   "shown": 29,
    "status": "ok",
    "error": ""
   },
@@ -13730,7 +13744,7 @@
   },
   {
    "name": "Deal search: cancellations and delays",
-   "shown": 39,
+   "shown": 40,
    "status": "ok",
    "error": ""
   },
