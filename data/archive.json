@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:05:28.705Z",
+ "generatedAt": "2026-12-19T19:48:21.701Z",
  "articles": [
   {
    "title": "Judge Rita Lin orders Energy Department to reinstate $1.2 billion hydrogen hub grant",
@@ -3912,6 +3912,20 @@
    "score": 6
   },
   {
+   "title": "Syntholene Says eSAF Could Cost About $2 a Gallon at Scale, but Has Not Yet Produced Any Synthetic Jet Fuel",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkSkJaOG9xU1JwQTFGZTE5bHBEMG4zUVk2RXVlTUZDZHY3VGV6T2RtODk3bzJ4dWp2T0J3aTUwMlpsT0JjNGxRdUtldGw5YlJOSl81Mzdma3lSM3FBaHdKbm51YVFkTlEzdUJ0Mm9jQ25maHc?oc=5",
+   "date": "2026-12-10T08:00:00.000Z",
+   "source": "Avi-Go",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
    "title": "Hydrogen infrastructure under scrutiny after Rotterdam Maasvlakte pipeline fire",
    "lang": "en",
    "summary": "Gasunie reported a hydrogen pipeline fire on Rotterdam’s Maasvlakte, with Dutch police later considering whether the damage may have been deliberate. The incident disrupted transport and port operations in the Maasvlakte area, while the cause remains under investigation.",
@@ -3923,20 +3937,6 @@
    "topic": "Infrastructure & Storage",
    "region": "Benelux",
    "market": "core",
-   "score": 5
-  },
-  {
-   "title": "Syntholene Says eSAF Could Cost About $2 a Gallon at Scale, but Has Not Yet Produced Any Synthetic Jet Fuel",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkSkJaOG9xU1JwQTFGZTE5bHBEMG4zUVk2RXVlTUZDZHY3VGV6T2RtODk3bzJ4dWp2T0J3aTUwMlpsT0JjNGxRdUtldGw5YlJOSl81Mzdma3lSM3FBaHdKbm51YVFkTlEzdUJ0Mm9jQ25maHc?oc=5",
-   "date": "2026-12-10T00:48:19.000Z",
-   "source": "Avi-Go",
-   "origin": "Deal search: eSAF and aviation fuel",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Global",
-   "market": "other",
    "score": 5
   },
   {
@@ -7256,7 +7256,7 @@
    "title": "EU approves €300m Dutch plan to bolster industrial shift to clean hydrogen",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzE3WEQ1R0J5NWlOZjVmV2lIb2w0aWpUdV9zcVE4cm1WblFaQ0hUWHphdFRYVWttdHFwcWZObC1LbkY1OHlQSWpMaVAydWVOQlhtUk5ManMzZzJlSXZOekNsZDNvWXJIanNJekxsdnRvdk10RFpFSFVpb0N3RnBtUmJyak1LUjMwYUx3Q0Y0RXRVQ3gzQ1pBOVcxSFNObUstZFJtUmZodFljLXFvekdSeXd3MFZkZ24tcDFTNlpVeTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNclN1OEs0VVBJOTZJc0x1RVA2ZHA4dXNXOHNNbG9zWHNNTXVHZ2JZYnBISTRLT1VjOHNub3BYVlR5d0FkWFQ4azBwbEw0NzRlSkhuaGZwcVJ0WnVjSkRrdS1BaFhmMVhNVEtxZE9fOWlTSTFCeXd0T3pPbDNMYmJ3Z2JKUlphcGFyWDA1azV4SDVfQUtUYUxHcG9zT0dRbkpkRHNOR3I3eDl3Z05WWGJ2QjhR?oc=5",
    "date": "2026-12-03T08:00:00.000Z",
    "source": "The Brussels Times",
    "origin": "Deal search: policy and auctions",
@@ -7871,6 +7871,20 @@
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Asia-Pacific",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "Musk Says Starbase Compute Power “Probably Reaches 8 to 10GW.” Bloom Energy’s 4.3GW Is Only the Start",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcGgwdnJGLUJTR0pMZVNnRG41SHBrOEF3dnc1c3BlOXMwRDB6eWJ4Qm5rU3hEaENIbEROVGlQN1lrQ2gwQXNuRWUzMU5rQ1Q3ZWlkWGtjUnNCQ1BTNy1BVmctbEkycWI5ekNMUjlSNzFEQkhoaHoxV1JpY05wUHo3enFmcGUwUUdpc0N1LVZiSGY1RENkR3BqaDM1U2lnakhQWkR1Z2p6dy1OVV96ZlJCWDNldmkwbU85cU5iZEFWMFFhVzIy?oc=5",
+   "date": "2026-12-02T08:00:00.000Z",
+   "source": "TIKR.com",
+   "origin": "Deal search: fuel cells and e-fuels (DE)",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
    "market": "other",
    "score": 7
   },
@@ -13740,7 +13754,7 @@
   },
   {
    "name": "Deal search: fuel cells and e-fuels (DE)",
-   "shown": 10,
+   "shown": 11,
    "status": "ok",
    "error": ""
   },
