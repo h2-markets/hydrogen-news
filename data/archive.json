@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T19:59:52.567Z",
+ "generatedAt": "2026-12-20T23:28:58.542Z",
  "articles": [
   {
    "title": "Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part",
@@ -4377,6 +4377,21 @@
    "score": 8
   },
   {
+   "title": "Hochlauf von E-SAF: Wie der Auktionsmechanismus funktionieren soll",
+   "titleEn": "Ramping up e-SAF: How the auction mechanism is supposed to work",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3lmMGhBS3hGMXBKY3VQUnpqaVNSMm96ekdBajhmdDFaM3A0M0NXdGVuZVB4NTlKZWFOdGxnZlBwS1ZKZUo1aHhuLUFGYnNzcHQxQmIzdVp2c0Nqa0JtdFdWbzBPc0xra251cmxJLWJiV0dLRjJ5a0daVTV6UVRGWVVmUzdMYWVrUlBmQzZvaGhFdGJtTHNxNUhrd0pGSUo3allMNk45RHBvVjZLVC1QRzBBS212OEMy?oc=5",
+   "date": "2026-12-09T08:00:00.000Z",
+   "source": "Tagesspiegel",
+   "origin": "Tagesspiegel",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Germany",
+   "market": "core",
+   "score": 5
+  },
+  {
    "title": "Synhelion receives $25m for e-SAF pilot plant",
    "lang": "en",
    "summary": "",
@@ -4501,21 +4516,6 @@
    "region": "UK & Ireland",
    "market": "core",
    "score": 9
-  },
-  {
-   "title": "Hochlauf von E-SAF: Wie der Auktionsmechanismus funktionieren soll",
-   "titleEn": "Ramping up e-SAF: How the auction mechanism is supposed to work",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3lmMGhBS3hGMXBKY3VQUnpqaVNSMm96ekdBajhmdDFaM3A0M0NXdGVuZVB4NTlKZWFOdGxnZlBwS1ZKZUo1aHhuLUFGYnNzcHQxQmIzdVp2c0Nqa0JtdFdWbzBPc0xra251cmxJLWJiV0dLRjJ5a0daVTV6UVRGWVVmUzdMYWVrUlBmQzZvaGhFdGJtTHNxNUhrd0pGSUo3allMNk45RHBvVjZLVC1QRzBBS212OEMy?oc=5",
-   "date": "2026-12-08T23:00:00.000Z",
-   "source": "Tagesspiegel",
-   "origin": "Tagesspiegel",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Germany",
-   "market": "core",
-   "score": 5
   },
   {
    "title": "NTPC Green Invites EoI for Green Ammonia and Green Methanol Offtake",
@@ -10845,6 +10845,20 @@
    "score": 5
   },
   {
+   "title": "TEAL Mobility starts construction of its hydrogen refueling station in Antwerp",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMThETmJOZWVIRXpQV2lBa25qOUppazZLTGhBdUgxbGVaMXd2UXVpT2RRUEVtRVBoY3dldFVVNmdkTi1lblR4MXJjb05XTUZFeC1ZbTJVbEdNUVhyYVFYZk1ibjNtTkF5YWJ2UVdYVVZydE5ILTBLSC0xMFNoSlRqYTI3aXdKLU0wLXM4X1BNMkYwRHYwRXFhYk9oWERXNGZhZUg3eVVabm5JV1JT?oc=5",
+   "date": "2026-11-25T08:00:00.000Z",
+   "source": "Hydrogen Central",
+   "origin": "Deal search: project milestones",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Benelux",
+   "market": "eu",
+   "score": 5
+  },
+  {
    "title": "Dunkelflauten: Erneuerbares Energiesystem braucht Wasserstoffspeicher",
    "titleEn": "Periods of low wind and solar energy: Renewable energy systems need hydrogen storage",
    "lang": "de",
@@ -10873,20 +10887,6 @@
    "region": "Germany",
    "market": "core",
    "score": 3
-  },
-  {
-   "title": "TEAL Mobility starts construction of its hydrogen refueling station in Antwerp",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMThETmJOZWVIRXpQV2lBa25qOUppazZLTGhBdUgxbGVaMXd2UXVpT2RRUEVtRVBoY3dldFVVNmdkTi1lblR4MXJjb05XTUZFeC1ZbTJVbEdNUVhyYVFYZk1ibjNtTkF5YWJ2UVdYVVZydE5ILTBLSC0xMFNoSlRqYTI3aXdKLU0wLXM4X1BNMkYwRHYwRXFhYk9oWERXNGZhZUg3eVVabm5JV1JT?oc=5",
-   "date": "2026-11-25T06:59:49.000Z",
-   "source": "Hydrogen Central",
-   "origin": "Deal search: project milestones",
-   "image": "",
-   "topic": "Infrastructure & Storage",
-   "region": "Benelux",
-   "market": "eu",
-   "score": 5
   },
   {
    "title": "HTEC One Step Closer to Putting More Hydrogen Trucks on BC Roads Through Fuel Innovation Fund Support",
@@ -12496,8 +12496,8 @@
   {
    "name": "Rigzone",
    "shown": 1,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "The operation was aborted due to timeout"
   },
   {
    "name": "OilPrice",
