@@ -1,6 +1,316 @@
 {
- "generatedAt": "2026-12-21T05:28:10.656Z",
+ "generatedAt": "2026-12-21T17:52:39.135Z",
  "articles": [
+  {
+   "title": "US judge orders Trump to reinstate $1.2 billion for California green hydrogen hub",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaDdDQk5MTDZoS2otRldHZ3F3cnpBS192UjY2R3ozeF9mWkdFMDJUWTNmaDY2SEJZOW9zdGNNTUdPR3dzRU1iMlZEWUZMM214OGM4VVliMEZINmhTeWxnZjY4RHU4d09jYWRUQlJKblV0Y0NLc0JNdnZ3Y1Q5SWZyZG92Vlg0R0tOVVZVbnJELU9CNE5oQjUxZHZ3NEQxNzFrOFFkZlRuQWE1U21DUWVpaEZZd2trYkUxT3NUNmJYRlFkRzRwRjlseUIzQWtwOUYzbFBTOUlJT1Y?oc=5",
+   "date": "2026-12-21T17:41:07.000Z",
+   "source": "Upstream",
+   "origin": "Upstream",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "North America",
+   "market": "other",
+   "score": 9
+  },
+  {
+   "title": "Norway bankrolls hydrogen and ammonia-powered sextet",
+   "lang": "en",
+   "summary": "Norway has committed a record NOK1.35bn ($135m) in funding to three shipowners pursuing the construction of six hydrogen- and ammonia-powered cargo vessels. State-backed funding agency Enova has awarded grants to Veer Norway, Romy Shipping and Færder Tankers Norway for a pair of bulkers, two containerships and two gas ",
+   "link": "https://splash247.com/norway-bankrolls-hydrogen-and-ammonia-powered-sextet/",
+   "date": "2026-12-21T17:36:17.000Z",
+   "source": "Splash247",
+   "origin": "Splash247",
+   "image": "https://splash247.com/wp-content/uploads/2026/12/Veer-Zero_Emission_Bulk_Carriers.jpg",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Nordics",
+   "market": "eu",
+   "score": 13
+  },
+  {
+   "title": "Evonik to source renewable hydrogen from new 5-MW electrolyzer at Rheinfelden site",
+   "lang": "en",
+   "summary": "Evonik Industries AG (Essen, Germany) is partnering with GH2 Rheinfelden GmbH, a joint venture between German companies Eternal Power GmbH (Hamburg, Germany) and RCT GH GmbH (operating as RCT Hydrogen; Konstanz, Germany), to source renewable hydrogen for Evonik’s production site in Rheinfelden, Germany. The hydrogen wi",
+   "link": "https://www.chemengonline.com/evonik-to-source-renewable-hydrogen-from-new-5-mw-electrolyzer-at-rheinfelden-site/",
+   "date": "2026-12-21T16:25:28.000Z",
+   "source": "Chemical Engineering",
+   "origin": "Chemical Engineering",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 9
+  },
+  {
+   "title": "Mitsubishi Gas Chemical licenses e-methanol technology to ACME Group for India project",
+   "lang": "en",
+   "summary": "Mitsubishi Gas Chemical Company, Inc. (MGC; Tokyo) has entered into and executed a technology licensing agreement and a catalyst supply agreement with ACME Group (ACME; Gurugram, India), India’s leading clean energy solutions business group, for ACME’s e-methanol projects. Under these agreements, MGC will license its p",
+   "link": "https://www.chemengonline.com/mitsubishi-gas-chemical-licenses-e-methanol-technology-to-acme-group-for-india-project/",
+   "date": "2026-12-21T16:21:24.000Z",
+   "source": "Chemical Engineering",
+   "origin": "Chemical Engineering",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 4
+  },
+  {
+   "title": "Oman extends $500m in incentives to support green hydrogen investments",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUFh5a3lnSVpEWWQzOTlZZmdET3hSQ1FpYVhKZTg3Z1l4QmtnYmVSQ1IyOGhuZjRVd29ZVTFINjFuMEFhYUhNQkdETU9KNms5Rl9oclphanZpREZsdFhaVGYyZHZHWnZVWlg5QnpZWGtjdWd4cEtPeXhicGxtWjJkemFvM1FlX181SnNodWxvSmdEWGQzQjYtNE9XN1IyV1RZS2ZOb19oNkdzaXZfNGY5R2RSX3ctaTAwSHpqNU4zRdIBWkFVX3lxTE1CUDFVa0lISWRsY01mYWJBX1ZZVWJZOXpVVENKMkZ5VWg3cnFGZGU2dTRYVW55RjFacjJ0SE8zekMtU0MzOHRyLTJMZFlnVHFmakd0OUJoOWppdw?oc=5",
+   "date": "2026-12-21T15:45:00.000Z",
+   "source": "Oman Observer",
+   "origin": "Deal search: policy and auctions",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Middle East",
+   "market": "other",
+   "score": 9
+  },
+  {
+   "title": "Veer Secures Funding for Two Hydrogen-Powered Bulk Carriers",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYndubk85ZHA1SWdkM3NtSy1EMmVLWE1zTFFkU3JTWnpDYm1tZEhZSlRoeDVYOUFNcGVGb01MVi04cEVXWWxfRHpwYW5FNE5IdjR6b0QtOHJhdWFCQWhQcnNWTGx0UjJQNjBPaGduaWR3WVJuUEh5aXFkLXVSamxLcW9tZmdjclFCbHpGci1FSjVpbmdkZ2RJZERzbFQ2Z25iSHRZMQ?oc=5",
+   "date": "2026-12-21T15:14:00.000Z",
+   "source": "Ship & Bunker",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Japanese construction giant ships green hydrogen from New Zealand to Singapore",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3hja0RMWkE0REZaNVRfX0N1ZUloYzNSbTAtTXU2aHJEQXdrNkVXblQ4RUtMNzBLLTBvVGFlcTJtMlUwaG1pWlV5SFJsblhLMUk0Z2ZYMHhMaU5CNkp1M1hCSDZlMk84MWtMdmRIcXp2UkZsWjhST0hCR0tSQ0hFZGlmUXpnZlVWN3JmQ1ltRWdCdXp4Zzg4NUNjcFp1aTdDQTRxN1VJR1pUWWhhaEU2UkI3M0JyY3dsNkxkTGFxa1lXZkxxbEVZdk5WVlhaUQ?oc=5",
+   "date": "2026-12-21T15:11:49.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 3
+  },
+  {
+   "title": "RealHyFC presents research results on longer-lasting fuel cells",
+   "lang": "en",
+   "summary": "The European research project RealHyFC has presented its findings on advancing fuel cells for heavy-duty transport. The focus is on investigating different bipolar plate technologies, as well as new diagnostic and control methods to improve the lifespan and reliability of fuel cell stacks.",
+   "link": "https://www.electrive.com/2026/12/21/realhyfc-presents-research-results-on-longer-lasting-fuel-cells/",
+   "date": "2026-12-21T15:00:00.000Z",
+   "source": "electrive",
+   "origin": "electrive",
+   "image": "https://www.electrive.com/media/2026/12/202612-realhyfc-open-design-bipolar-plates-400x267.jpg",
+   "topic": "Production & Technology",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 5
+  },
+  {
+   "title": "100-mal schnellere Risse durch Wasserstoff: Wie sicher sind Pipelines und Turbinen?",
+   "titleEn": "Hydrogen causes cracks 100 times faster: How safe are pipelines and turbines?",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYUZJbGVpNDR6ekc1X19IVmJiRUF3MmlfOVdOc3JrNWV0UGpiMkdqYm5vTEc4V3E3QUstelpZWXFBaWlJSHRtTy0xUHdvck9tU25LemFXelZ0eDRfYWhLLVBHS3lidUJteTMyT19RbzgySFJsOTNSNmVGaC1FUVF5aVU5aVdRTk9naEZORV9GN0JfUllsQUd4bUdoR09rcXZfRmdNM1Q5Z1ZkOUt1cTZReklGVmlMVWVlVHNQSnFVb3FNak9RSFdDdHNJNmpCcTdoQWROU0hfS3ZhX05ZclE?oc=5",
+   "date": "2026-12-21T14:46:06.000Z",
+   "source": "ingenieur.de",
+   "origin": "ingenieur.de",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "Pudimadaka green hydrogen project secures €29.97 million German grant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbjlGSE55RHUtZm9aNUdIV1ZRQjFLQlZuZEJ0R29zSEJpekF3QWd4MVBYcEdrQU9Qd0RXbDR6NnR2a3U1bkVWU2lvZS04QzlVRzBXcENpQ0xMZDhNV3VQcDd5ZlFmWWMwalhuT0VxS3hKYktfNU9pSl90VEdib01GSWtwLVdCY3lWVk03N2FTUHZrYVFYS2RQLTY1QzVoQ3lrYWJuV3RmWW9GeWNXZmxqdTJySWtBcU5URXlPZl8zR2FXSnRDaDVCdEZpY2VsZ3hhY0Q4RNIB2wFBVV95cUxNUjhtbWpHNF9YUWRxSm5pYWdRMnkyVG13LVpOR2hCanR2bGNVd0s4Ym9yenZnMUl1Q0dabU9PY3R6RDFUWG52YVZBYmxPUkxuTlcxTGJ3cWFRRGdsaHVjeXJVT1Q5WkZOVmE2MlJ2c0ZLMko5WHdRQllaSlFoNVo3NFhza19yUnBmX3o0b1psVG9EUDhRaXU0UnBkd210eWtMS3VxSHNvd2pEUWdEUTZ3b3JCWHpySnEtWHJFRG5HZElCN2VrSWtJdEd5QnJNSnpCaXhCRWMwaDRYNEE?oc=5",
+   "date": "2026-12-21T14:32:01.000Z",
+   "source": "The Hindu",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Germany",
+   "market": "core",
+   "score": 9
+  },
+  {
+   "title": "Juno Joule Secures Nearly €30 Million German Grant for Pudimadaka Green Hydrogen & Ammonia Hub in Andhra Pradesh",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa1VVOFZjU3VpT0lKNDhGR2Rwa0xuaU0xUHJ4emtOdFRIOHdtNC00QzhlRHNMTGVyNS04TENDYm90UllpUjZyMWFTZnI3YzYybHNVZGRMNmRLcExKcjlEVXVTdmlDbHVnZmtCdWxCcW5fclFQRVVkSWR1ZlF5WG9oR2RMT3o3VVhOTFFwZ1ctTFQtaGVGdnhhSVBzTklQZkhTbnBoRGZYcDdzcjQ2TXdtTTVSR2lfOUh3emFuNWRkbXd4MEFxczh0azhFczBTZXNzNThfZDNOdllxVFVzVmR6MWtrcldBTHhVcHVHcFlvSnc?oc=5",
+   "date": "2026-12-21T14:26:15.000Z",
+   "source": "Telugu Times",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Germany",
+   "market": "core",
+   "score": 8
+  },
+  {
+   "title": "India’s first green ammonia plants reach investment stage as fertiliser subsidy bill swells",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZVBKTVhRLWU4ZjNxcFE0TEg3UjJQZzFxWnB4TXF4aTFtd0lhbDM2ZV80TTdLMjVkN0liaUFYUVMwTXlGd3cwc2xDM3dkanZsSFo0SHBhd0I5dmRaTzVHWVY5N01GNGs1dEZvd0o3aUlYelZNaEpzVWUtOWNpTzhwVE5GMk1FcjRQOE9WWEdIUi13MVoyQXhWS1p6MkRySDQwc3Y3b01jSUV2aVlHWXZZSk5Qa0FneTNybzhQMXU4Z211b2R2TmktbTRjMk5SaWVrN05maGJseDJRaGZGdVpvMWhNOGhWMm5sUmNnbGpFTDkzOWsxU1BEWXh1cWVhd9IB_gFBVV95cUxOZVBKTVhRLWU4ZjNxcFE0TEg3UjJQZzFxWnB4TXF4aTFtd0lhbDM2ZV80TTdLMjVkN0liaUFYUVMwTXlGd3cwc2xDM3dkanZsSFo0SHBhd0I5dmRaTzVHWVY5N01GNGs1dEZvd0o3aUlYelZNaEpzVWUtOWNpTzhwVE5GMk1FcjRQOE9WWEdIUi13MVoyQXhWS1p6MkRySDQwc3Y3b01jSUV2aVlHWXZZSk5Qa0FneTNybzhQMXU4Z211b2R2TmktbTRjMk5SaWVrN05maGJseDJRaGZGdVpvMWhNOGhWMm5sUmNnbGpFTDkzOWsxU1BEWXh1cWVhdw?oc=5",
+   "date": "2026-12-21T14:00:00.000Z",
+   "source": "The Times of India",
+   "origin": "Deal search: final investment decisions",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "Norway ramps up funding for hydrogen and ammonia ships",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFp3SEhhdDFKSE9FaEN2R25CelVmRmlLQ1YweWo0TVpaM3hfSnp0TTh6b0hzQUUzUjlpRVo4Z2JjN01HVzlWUHo4ZlpZZjdzdG11V29NSHFiblFWaGs3clJvc2tPWHY3R0VtaEt2UUNUYmxfQUlYU3RyUE9qcHRjdERXbFN2MWdJcUJxQ0NIWEFsVGVN?oc=5",
+   "date": "2026-12-21T13:19:05.000Z",
+   "source": "https://www.engine.online/",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Nordics",
+   "market": "eu",
+   "score": 5
+  },
+  {
+   "title": "Dritte Auktion der Wasserstoffbank: Fünf Projekte unterzeichnen, andere ziehen sich zurück",
+   "titleEn": "Third Hydrogen Bank auction: Five projects sign, others withdraw",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHg3VHhhRElBcEZyN1VRNjRkd2doMVp5WHhuWnhISC1lRGxMVFZ4SE9fWnNHTUNMYkdvOUhTZmFZbVBWWG9WTUNCOFJNUE1sZEJLbnZfelhydGluVkxGVGNJWGxLb3hEOVlHQ3Nkb3FGRkMzcUwtZ3ZkS2NVeW5Uc01oQmloRjYwNExMUEd6a1JwR3RMMDNmM2xGM2F5YWh3Um9OOTA4RWIwWUtLbGpWQWF1Ulg2VVA2MmU0eXZzVWhoQWVFS3c?oc=5",
+   "date": "2026-12-21T12:38:22.000Z",
+   "source": "H2 News Germany",
+   "origin": "H2 News Germany",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Germany",
+   "market": "core",
+   "score": 8
+  },
+  {
+   "title": "Juno Joule Secures Euro 29.97 Million German Grant for Green Ammonia Project",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObmlkX0dFRkJ3c1liek5pZnZWNml5VzlMTkg4UzFrT2dtZ25XYVN6LWR5ei1EY0NsUUN3TURLWmhPcFUyTUlDR2FaVWprajFNWjRpbUh1cURuMnJsWVJHUURfcUVpdXJYMEltcFFyd3g2T3hOem1kQ0pGN3lwMWliWXZTZFV0cVpMREpYM0owcURudm53Rkpvczh5azhPVTJ1RUc1NldqWUV1M1RaTXBWMElRcw?oc=5",
+   "date": "2026-12-21T12:37:30.000Z",
+   "source": "Energetica India Magazine",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Germany",
+   "market": "core",
+   "score": 9
+  },
+  {
+   "title": "Offtaker MGC to provide technology for ACME e-methanol plant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUnZUaWFPUkJoZU1XdmZ1WWo3T2J0alhQWlQ1TWxUSmgxMDhkNkNYRHdkMXk2eDlMQzRHclNzN3dGX043ZG9OSlpRZlVZYkZrV2lMOFdpMl8zWWp6QnNydlVKUi1yWXlWZU15VDQ0d2pnaGdpVW56OE9GYUJ2STRyQ3F0aThGeHFGVlVfUmxrQlU5dWp6YXdwM2Z0bGs3X3ltZUE?oc=5",
+   "date": "2026-12-21T11:28:42.000Z",
+   "source": "Renewables Now",
+   "origin": "Renewables Now",
+   "image": "",
+   "topic": "Offtake & Supply",
+   "region": "Global",
+   "market": "other",
+   "score": 6
+  },
+  {
+   "title": "Norway's Enova backs hydrogen and ammonia newbuildings with record $140m funding package",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEFvX3ktNU10ZmQ3VjlHbjYtc3BPUkR6UUl5NlNhMEl0VmFub0RJdi02UlJDUlpJYjV3cjNHdFRaNDNxN2x2QWdWRVRHaG5FLVg3T1JrTGE4TmVJWlRmZ3lLZzRuVlZKX1JIOGNmY2JEcWdWdHp4a3JFSm1Ea0x3UklEVXg4dmYxdDNwYXhreHNmQVdGZG1mbHJHcS1uNEZuQWNGTURjZlFXS2xyc0VYVXlZYXpzTTQzUlNsSFQ5MVdua0VvWW03cjVwVUl1VTU2czE0a2pyTV9MQVNL?oc=5",
+   "date": "2026-12-21T08:41:04.000Z",
+   "source": "TradeWinds",
+   "origin": "TradeWinds",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Nordics",
+   "market": "eu",
+   "score": 10
+  },
+  {
+   "title": "Evonik to tap renewable hydrogen for Rheinfelden site",
+   "lang": "en",
+   "summary": "Germany-headed global specialty chemicals major Evonik Industries AG (Evonik) has announced that it is partnering with GH2 Rheinfelden GmbH, a joint venture between German companies Eternal Power and RCT Hydrogen, to source renewable hydrogen for Evonik’s production site in Rheinfelden, Germany. GH2 Rheinfelden will su",
+   "link": "https://bioenergyinternational.com/evonik-to-tap-renewable-hydrogen-for-rheinfelden-site/",
+   "date": "2026-12-21T07:49:13.000Z",
+   "source": "Bioenergy International",
+   "origin": "Bioenergy International",
+   "image": "https://bioenergyinternational.com/wp-content/uploads/sites/3/2026/12/evonikghrheinfelden.jpg",
+   "topic": "Other Hydrogen News",
+   "region": "Germany",
+   "market": "core",
+   "score": 5
+  },
+  {
+   "title": "EnergyPathways gives thumbs up to UK ‘hydrogen-to-power’ plan",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT3dFSVhNVXVyeGVnVFdFY2g2bzgwZlN3WXZPR25lYVp0c3NTaE80cldHYlJ2WEJjczVEa3BmcGkzXy1CTTloOE5HUXVLcEVxYy1hcjF1M1FXbmUzNm54MWRPejZsNXpzNVc1cm1MOW9ETTA4elZpWVhwcHJjTmZaTUg5bEhJU1M5czdKWDJmZ25CRy1DeFZqVU1OT2FDYXZ5NWZqN2VuUQ?oc=5",
+   "date": "2026-12-21T07:42:23.000Z",
+   "source": "Energy Voice",
+   "origin": "Energy Voice",
+   "image": "",
+   "topic": "Other Hydrogen News",
+   "region": "UK & Ireland",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "E5: RM8.5 bil Sarawak hydrogen project scrapped - reports",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAybHNGV1EyRXlvZ05qR3kzU2ZmbFdCYWNubHJHb3plZDdlTnhReTZXOEl3bExnZVFndnVVbjVHOGtRbml0ajlrSXVFdlhWeFUyRmc0QWlfb29JSWFubldSYXVjdkw2cC1mQVZn?oc=5",
+   "date": "2026-12-21T06:50:08.000Z",
+   "source": "The Edge Malaysia",
+   "origin": "Deal search: cancellations and delays",
+   "image": "",
+   "topic": "Other Hydrogen News",
+   "region": "Global",
+   "market": "other",
+   "score": 6
+  },
+  {
+   "title": "BREDA explores electrolyser manufacturing for Bihar’s green hydrogen push",
+   "lang": "en",
+   "summary": "Bihar Renewable Energy Development Agency has issued an exploratory EoI asking companies whether they want to set up electrolyser-manufacturing facilities in Bihar, according to the state’s energy department and the EoI document. The invitation covers stacks, balance-of-plant systems, components, testing, and associate",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-breda-explores-electrolyser-manufacturing-for-bihar-s-green-hydrog/8577344/",
+   "date": "2026-12-21T05:04:52.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1797829491728.jpeg",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 4
+  },
+  {
+   "title": "Reolum selects Electric Hydrogen electrolyser for La Robla Green project",
+   "lang": "en",
+   "summary": "US-based Electric Hydrogen Co. (EH2), a developer of 100 MW to 1 GW hydrogen technology solutions, has announced that it has been selected by Reolum Renovables SL (Reolum), a Spanish developer of renewable energy and power-to-X (PtX) projects, to supply a 200 MW electrolyser for La Robla Green, its renewable fuels comp",
+   "link": "https://bioenergyinternational.com/reolum-selects-electric-hydrogen-electrolyser-for-la-robla-green-project/",
+   "date": "2026-12-21T00:07:10.000Z",
+   "source": "Bioenergy International",
+   "origin": "Bioenergy International",
+   "image": "https://bioenergyinternational.com/wp-content/uploads/sites/3/2026/12/electrichydrogenreolum.jpg",
+   "topic": "Production & Technology",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 11
+  },
   {
    "title": "'Never Surrender to Trump's Insanity': Judge Orders DOE To Reinstate $1.2b California Hydrogen Grant",
    "lang": "en",
@@ -909,6 +1219,20 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 10
+  },
+  {
+   "title": "California Halts $66.9M Hydrogen Funding Shift",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHhlOUp1RWJKb21oeTZ2U251a1Byb1h3cHRMVXBsLVVTZDNzWmdzVVNEZXZRZ083b0UxTjdvZ3IyVmpIMlhiV3hETjdWM2lfRzNVR0RUbkVpYWlOVi1QaWl6TVpGb3lFTF9BclZHY29pd1RldV9peDRxbzF1RXJqdktEREYtdEYxLVJLYkUwb0czcklkU0xha0VzM2tGSmZfOEg2SlVNb0VsQWJ4bGhOY2VVTTFDci14a3c?oc=5",
+   "date": "2026-12-17T08:00:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "North America",
+   "market": "other",
+   "score": 11
   },
   {
    "title": "India-Japan Green Hydrogen Corridor: Subsidy, Offtake And Certification",
@@ -4914,20 +5238,6 @@
    "score": 9
   },
   {
-   "title": "E5: RM8.5 bil Sarawak hydrogen project scrapped - reports",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZWd2MTQ4MlJySXBsSm1wa1JMLS1fQW4wVWM5b2c4dlNiekRTazJBcmJXVTJYLXFHbjcwTUxZdnpubGFOVFp1dmJSU1pleTNlVFNLVjdEMVhIeXlxWmwxdkJ3OS14QV8z?oc=5",
-   "date": "2026-12-08T13:16:12.000Z",
-   "source": "The Edge Malaysia",
-   "origin": "Deal search: cancellations and delays",
-   "image": "",
-   "topic": "Other Hydrogen News",
-   "region": "Global",
-   "market": "other",
-   "score": 6
-  },
-  {
    "title": "Eaton-Led Consortium Secures UK Funding For £14.5 Million Hydrogen Aircraft Fuel Pump Project",
    "lang": "en",
    "summary": "",
@@ -8428,7 +8738,7 @@
    "titleEn": "Hydrogen core network: Emmerich industry examines connection options",
    "lang": "de",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObW9kSnpMZ1Badk5paVVjbWJoOUphTTkxbTRtS2RfYUxBNFVURFdMemZhM3loOXBhWG1oZXRCN0MxUEZnYlFKV3FPczVnN21Ya0ZvNjlLaC05MXBXb1ZQYV92OFdhdUNhVDVZZG5LNXNNclNKSHpFMWtfbFFKeWdrMnFWN0VWejRnclJwWHQxWXJKdUtNN1hRek5nRm5uc1AtSnROSlpjcEU4REh0UFVNREwzam1JZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlloTEtVOXFpTW4zNFlYS2h6Ym9VREVFeHNuYWt5VnJEQ0FkWmU1cVFYaVJiWkJMd0E5T2NmemJJWm5tOG1mSlZ0UTZOSTJ2YVFNRUw1b1hEME51UVBSRnFkV1l4RWgwTHVBelR3X0YtQks1bnJkNHFWTUZWaVNsZUM1dlY5OUp2ZDc1YjFpTDcxTzB1YnpveVNqaWpJdWJfNzdPRFN5WllaeFVnSGlLV3B4ZThrV0hTdHc?oc=5",
    "date": "2026-12-01T08:00:00.000Z",
    "source": "H2 News Germany",
    "origin": "H2 News Germany",
@@ -10873,6 +11183,20 @@
    "score": 7
   },
   {
+   "title": "Envision Energy and Greensteel Australia partner on 400 MW green hydrogen project for low-carbon steelmaking",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQelhQdG1kRWgyTGw0VU1pQ0JYRkFxMjJqZ21VTktiYnJpT09Kb09yNF82Nk1FNmtzQmJtYUxBUjVHeFJtdEFuaGNCN2t4d0ptcy1UT3o5LThQOWJzcDh6ZlFUdmRtcFJFcFJ0VW1SR3RqQTVQZ2drak94alVpc2RmWGc5REYycTF5MlVlRFMxdnRDa2hfMlpaOHFpTTlQY3piNy0ydm9uZVZxS0JtSGtpU2NpbXZMTWdqb1NhRXFscnYzQVYzTDdkeHR2RzVSODZjQWk1VHN2R19teXBrYnRPYV9FREtaS05QcFVjd0I3c3dienByVzdZS1Y4c1dEWG8?oc=5",
+   "date": "2026-11-25T08:00:00.000Z",
+   "source": "SteelOrbis",
+   "origin": "Deal search: refineries and industry",
+   "image": "",
+   "topic": "Steel & Industry",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 8
+  },
+  {
    "title": "Developers push back start-up of green hydrogen project amid delays to delivery of H₂ ferries",
    "lang": "en",
    "summary": "",
@@ -10929,20 +11253,6 @@
    "score": 5
   },
   {
-   "title": "Smoltek Hydrogen Secures Vinnova Funding for Innovation",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjNPazQwZlFSekROTDZOaGNrNTRBUlRqaGJodFNCd1M4SHFkU3hNT0JrcXpRZWxVZUNEZ2JDS0Flbm9CQzl5cHpfay1zNUEwa3ZGWHVhQ2taRlYtS1FHVlhEckJFdFp3VDlFLVNkbTJkQmlXR3ZQTzk0OWtieTQycXA3NEQya215QmtfTmxERU5NRVpCZ25kRG9yVDFMTzRkTEtPaVlXcTQ5Mk1SNDRQVXhISGdhMnIwWGozYw?oc=5",
-   "date": "2026-11-25T08:00:00.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Deal search: large investments and funding",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 5
-  },
-  {
    "title": "TEAL Mobility starts construction of its hydrogen refueling station in Antwerp",
    "lang": "en",
    "summary": "",
@@ -10954,6 +11264,20 @@
    "topic": "Infrastructure & Storage",
    "region": "Benelux",
    "market": "eu",
+   "score": 5
+  },
+  {
+   "title": "Smoltek Hydrogen Secures Vinnova Funding for Innovation",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjNPazQwZlFSekROTDZOaGNrNTRBUlRqaGJodFNCd1M4SHFkU3hNT0JrcXpRZWxVZUNEZ2JDS0Flbm9CQzl5cHpfay1zNUEwa3ZGWHVhQ2taRlYtS1FHVlhEckJFdFp3VDlFLVNkbTJkQmlXR3ZQTzk0OWtieTQycXA3NEQya215QmtfTmxERU5NRVpCZ25kRG9yVDFMTzRkTEtPaVlXcTQ5Mk1SNDRQVXhISGdhMnIwWGozYw?oc=5",
+   "date": "2026-11-25T08:00:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
    "score": 5
   },
   {
@@ -12163,7 +12487,7 @@
  "sources": [
   {
    "name": "Hydrogen Fuel News",
-   "shown": 43,
+   "shown": 44,
    "status": "ok",
    "error": ""
   },
@@ -12187,7 +12511,7 @@
   },
   {
    "name": "H2 News Germany",
-   "shown": 21,
+   "shown": 22,
    "status": "ok",
    "error": ""
   },
@@ -12355,7 +12679,7 @@
   },
   {
    "name": "electrive",
-   "shown": 4,
+   "shown": 5,
    "status": "ok",
    "error": ""
   },
@@ -12421,7 +12745,7 @@
   },
   {
    "name": "Chemical Engineering",
-   "shown": 14,
+   "shown": 16,
    "status": "ok",
    "error": ""
   },
@@ -12433,7 +12757,7 @@
   },
   {
    "name": "Bioenergy International",
-   "shown": 5,
+   "shown": 7,
    "status": "ok",
    "error": ""
   },
@@ -12451,7 +12775,7 @@
   },
   {
    "name": "Splash247",
-   "shown": 2,
+   "shown": 3,
    "status": "ok",
    "error": ""
   },
@@ -12595,7 +12919,7 @@
   },
   {
    "name": "Hydrogen Insight",
-   "shown": 58,
+   "shown": 59,
    "status": "ok",
    "error": ""
   },
@@ -12637,13 +12961,13 @@
   },
   {
    "name": "Renewables Now",
-   "shown": 36,
+   "shown": 37,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Energy Voice",
-   "shown": 3,
+   "shown": 4,
    "status": "ok",
    "error": ""
   },
@@ -12943,7 +13267,7 @@
   },
   {
    "name": "ingenieur.de",
-   "shown": 5,
+   "shown": 6,
    "status": "ok",
    "error": ""
   },
@@ -13003,13 +13327,13 @@
   },
   {
    "name": "TradeWinds",
-   "shown": 3,
+   "shown": 4,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Upstream",
-   "shown": 3,
+   "shown": 4,
    "status": "ok",
    "error": ""
   },
@@ -13093,7 +13417,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 31,
+   "shown": 32,
    "status": "ok",
    "error": ""
   },
@@ -13105,7 +13429,7 @@
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 42,
+   "shown": 43,
    "status": "ok",
    "error": ""
   },
@@ -13117,7 +13441,7 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 91,
+   "shown": 97,
    "status": "ok",
    "error": ""
   },
@@ -13129,7 +13453,7 @@
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 26,
+   "shown": 27,
    "status": "ok",
    "error": ""
   },
