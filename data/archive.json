@@ -1,12 +1,26 @@
 {
- "generatedAt": "2026-12-21T17:52:39.135Z",
+ "generatedAt": "2026-12-22T02:06:32.854Z",
  "articles": [
+  {
+   "title": "ABx secures $1 million government loan for hydrogen fluoride plant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWW5aTVprRVlmSEpBOEZnWWh6S0syREFNLXg3cnZYcENIMG54VUY4SjdTbzI4bmE0REJ5VWtZcXhSN2pLeHBtLTBlV1lmeXZnR0tucDVJV3dKdk1DTDRTTzFsMld2WFFNRmpYb1VGUzY5OHpGeUhGSUxVVDJJRlFBc3A0YU9IaktWRWlmVVJHZG8wQQ?oc=5",
+   "date": "2026-12-22T01:35:02.000Z",
+   "source": "Mining.com.au",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
   {
    "title": "US judge orders Trump to reinstate $1.2 billion for California green hydrogen hub",
    "lang": "en",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaDdDQk5MTDZoS2otRldHZ3F3cnpBS192UjY2R3ozeF9mWkdFMDJUWTNmaDY2SEJZOW9zdGNNTUdPR3dzRU1iMlZEWUZMM214OGM4VVliMEZINmhTeWxnZjY4RHU4d09jYWRUQlJKblV0Y0NLc0JNdnZ3Y1Q5SWZyZG92Vlg0R0tOVVZVbnJELU9CNE5oQjUxZHZ3NEQxNzFrOFFkZlRuQWE1U21DUWVpaEZZd2trYkUxT3NUNmJYRlFkRzRwRjlseUIzQWtwOUYzbFBTOUlJT1Y?oc=5",
-   "date": "2026-12-21T17:41:07.000Z",
+   "date": "2026-12-21T22:44:55.000Z",
    "source": "Upstream",
    "origin": "Upstream",
    "image": "",
@@ -14,6 +28,49 @@
    "region": "North America",
    "market": "other",
    "score": 9
+  },
+  {
+   "title": "100-mal schnellere Risse durch Wasserstoff: Wie sicher sind Pipelines und Turbinen?",
+   "titleEn": "Hydrogen causes cracks 100 times faster: How safe are pipelines and turbines?",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYUZJbGVpNDR6ekc1X19IVmJiRUF3MmlfOVdOc3JrNWV0UGpiMkdqYm5vTEc4V3E3QUstelpZWXFBaWlJSHRtTy0xUHdvck9tU25LemFXelZ0eDRfYWhLLVBHS3lidUJteTMyT19RbzgySFJsOTNSNmVGaC1FUVF5aVU5aVdRTk9naEZORV9GN0JfUllsQUd4bUdoR09rcXZfRmdNM1Q5Z1ZkOUt1cTZReklGVmlMVWVlVHNQSnFVb3FNak9RSFdDdHNJNmpCcTdoQWROU0hfS3ZhX05ZclE?oc=5",
+   "date": "2026-12-21T22:33:29.000Z",
+   "source": "ingenieur.de",
+   "origin": "ingenieur.de",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "German govt grants €30 million for green hydrogen project in AP",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONldUeGY4YVVTZDZicWlObzNTUmhWWlhtdU50R2d5dHlNTzVLN0hTMWVHOGZ1Z1NXd2RLdmdhc2ZZSkd1NXA3cmUzU2RlczRNUk1SN2N0d2hrdjQyRmdnSU9PRWtUWEdwQXpuRUVJNTNRUUp6ZDR0dVJJZnJGNUlnQVBFZGxVNkRJVW05eWFGd2hnNjdIYmprd0ZXTzlyRUxIdGZhOHd3UnFLVDQyekZ6eWt0TzRkM0pyV2VOLWMtdW5aSGVDSFRtWkt2MmtmZGo1cDZUakpWUdIB3AFBVV95cUxNSVVIYmFSUnpkQjhQNTBKQ29wMHdZUlB1WVUxY2FaS3Zvb2RhLVlEVm1CUGlCeGQ0VzZTWFFDdWotUE1fVkpMOUpRT0taX3dFaXphUHJrcXV1dlZSaEs2MW1NcWVSR0NKT0NkNjBJT0ZJcFluQUl2UEd3RnVFZnhIWkh1ZWpscW9MMlRlZDdIcnF6ZTBETzRsWkZFNTdBYk1LM0drc2toWDVKSG1RU1hOVG5SOVJBMnFOekVtOXNHWjM4YVRwM2RkVXpWTWpITUdldWhzQ0doeE8zYWl3?oc=5",
+   "date": "2026-12-21T18:05:00.000Z",
+   "source": "The Times of India",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Germany",
+   "market": "core",
+   "score": 9
+  },
+  {
+   "title": "Linde’s $11 Billion Project Backlog Is Real — But It Is Not a Verified Hydrogen Backlog",
+   "lang": "en",
+   "summary": "Linde has verified an $11 billion total project backlog, but not an $11 billion hydrogen backlog. Its latest disclosure splits the figure into $8.1 billion of sale-of-gas projects and $3.0 billion of sale-of-plant projects, while the company’s hydrogen role remains part of a broader industrial gases and engineering por",
+   "link": "https://hydrogenfuelnews.com/linde-s-11-billion-project-backlog-is-real-but-it-is-not-a-verified-hydrogen-bac/8577345/",
+   "date": "2026-12-21T18:04:08.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1797876247704.jpeg",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 8
   },
   {
    "title": "Norway bankrolls hydrogen and ammonia-powered sextet",
@@ -28,6 +85,34 @@
    "region": "Nordics",
    "market": "eu",
    "score": 13
+  },
+  {
+   "title": "Solar Foods Secures 50MW Grid Deal for Hydrogen-Based Protein Plant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/21/h2/solar-foods-secures-50mw-grid-deal-for-hydrogen-based-protein-plant",
+   "date": "2026-12-21T17:07:43.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "Green Hydrogen From New Zealand Powers a Construction Site in Singapore",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/21/electrolyzer/green-hydrogen-from-new-zealand-powers-a-construction-site-in-singapore",
+   "date": "2026-12-21T16:45:03.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 3
   },
   {
    "title": "Evonik to source renewable hydrogen from new 5-MW electrolyzer at Rheinfelden site",
@@ -58,6 +143,34 @@
    "score": 4
   },
   {
+   "title": "US Judge Orders Trump Administration to Restore Funding for California’s $1.2Bn Hydrogen Hub",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/21/h2/us-judge-orders-trump-administration-to-restore-funding-for-california-s-1-2bn-hydrogen-hub",
+   "date": "2026-12-21T16:17:45.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "North America",
+   "market": "other",
+   "score": 12
+  },
+  {
+   "title": "Yeoncheon Rail Line to Get Hydrogen Trains in 2028, With a ₩9 Billion Fuelling Station Under Way",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/19/fuel-cells/idle-yeoncheon-rail-line-to-get-hydrogen-trains-in-2028-with-a-9-billion-fuelling-station-under-way",
+   "date": "2026-12-21T15:50:48.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
    "title": "Oman extends $500m in incentives to support green hydrogen investments",
    "lang": "en",
    "summary": "",
@@ -68,6 +181,20 @@
    "image": "",
    "topic": "Investments & FIDs",
    "region": "Middle East",
+   "market": "other",
+   "score": 9
+  },
+  {
+   "title": "Canada’s Ayrton Energy Secures $3.46M Federal Grant to Scale up Liquid Hydrogen Storage Technology",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/17/h2/canada-s-ayrton-energy-secures-3-46m-federal-grant-to-scale-up-liquid-hydrogen-storage-technology",
+   "date": "2026-12-21T15:27:34.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "North America",
    "market": "other",
    "score": 9
   },
@@ -114,19 +241,60 @@
    "score": 5
   },
   {
-   "title": "100-mal schnellere Risse durch Wasserstoff: Wie sicher sind Pipelines und Turbinen?",
-   "titleEn": "Hydrogen causes cracks 100 times faster: How safe are pipelines and turbines?",
-   "lang": "de",
+   "title": "Uniper successfully completes sale of its 20% stake in OPAL gas pipeline to Hy24",
+   "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYUZJbGVpNDR6ekc1X19IVmJiRUF3MmlfOVdOc3JrNWV0UGpiMkdqYm5vTEc4V3E3QUstelpZWXFBaWlJSHRtTy0xUHdvck9tU25LemFXelZ0eDRfYWhLLVBHS3lidUJteTMyT19RbzgySFJsOTNSNmVGaC1FUVF5aVU5aVdRTk9naEZORV9GN0JfUllsQUd4bUdoR09rcXZfRmdNM1Q5Z1ZkOUt1cTZReklGVmlMVWVlVHNQSnFVb3FNak9RSFdDdHNJNmpCcTdoQWROU0hfS3ZhX05ZclE?oc=5",
-   "date": "2026-12-21T14:46:06.000Z",
-   "source": "ingenieur.de",
-   "origin": "ingenieur.de",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSUplX2hLRUw5QU1YaXlzOGVCcHM3YUZrcTlRSlp3NGdRR3hCbldRYnEwb09jcTd2MHFXRWdQRVQ4TWdfU2JNTHcxLWpGanpLQmVybm13aWlfVzZkSmpQSXVZbzlUazdnZTBlTjNPQmhmMWFQb24xMHFCN3k3VEFMZzA2b1RvbzJUTjVmcnRmVFRyaHlYR1h1SUduMkdGa042S1A2QmZkUkVoNFFEVnV3?oc=5",
+   "date": "2026-12-21T15:00:00.000Z",
+   "source": "Uniper",
+   "origin": "Uniper",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "US Sen Padilla Statement on Reinstatement of Hydrogen Hub Funding",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSk50ZFh5SmFHOElSU1lvbVZHLXhsX1ZlUXBEUEpfQ3QyX0RYQVRiNU1Lem5OazdSMWZNODByT2hWSkprOUUzNXpBMkxGclFTZmh4V2l5eFJvUlV1b1E4MThUZ2RqS1VUdksyMFhNYU1JSEZjUk1wZGlScEZZYlV0QklxeW42b3gyaERrU05lR0lqQzJDdS1uNC0tcWcxdXhLRlB6LQ?oc=5",
+   "date": "2026-12-21T14:59:28.000Z",
+   "source": "Renewable Energy Magazine",
+   "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Infrastructure & Storage",
-   "region": "Germany",
-   "market": "core",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Hong Kong Gives Approval in Principle to 43 Hydrogen Trial Projects as New Regulations Approach",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/21/electrolyzer/hong-kong-gives-approval-in-principle-to-43-hydrogen-trial-projects-as-new-regulations-approach",
+   "date": "2026-12-21T14:52:34.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Global",
+   "market": "other",
    "score": 3
+  },
+  {
+   "title": "Pasadena Pushback Stalls $66.9 Million Shift Away From California Hydrogen Funds",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/17/h2/california-pulls-proposed-66-9m-hydrogen-funding-shift-after-pasadena-objects",
+   "date": "2026-12-21T14:47:06.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "North America",
+   "market": "other",
+   "score": 5
   },
   {
    "title": "Pudimadaka green hydrogen project secures €29.97 million German grant",
@@ -160,7 +328,7 @@
    "title": "India’s first green ammonia plants reach investment stage as fertiliser subsidy bill swells",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZVBKTVhRLWU4ZjNxcFE0TEg3UjJQZzFxWnB4TXF4aTFtd0lhbDM2ZV80TTdLMjVkN0liaUFYUVMwTXlGd3cwc2xDM3dkanZsSFo0SHBhd0I5dmRaTzVHWVY5N01GNGs1dEZvd0o3aUlYelZNaEpzVWUtOWNpTzhwVE5GMk1FcjRQOE9WWEdIUi13MVoyQXhWS1p6MkRySDQwc3Y3b01jSUV2aVlHWXZZSk5Qa0FneTNybzhQMXU4Z211b2R2TmktbTRjMk5SaWVrN05maGJseDJRaGZGdVpvMWhNOGhWMm5sUmNnbGpFTDkzOWsxU1BEWXh1cWVhd9IB_gFBVV95cUxOZVBKTVhRLWU4ZjNxcFE0TEg3UjJQZzFxWnB4TXF4aTFtd0lhbDM2ZV80TTdLMjVkN0liaUFYUVMwTXlGd3cwc2xDM3dkanZsSFo0SHBhd0I5dmRaTzVHWVY5N01GNGs1dEZvd0o3aUlYelZNaEpzVWUtOWNpTzhwVE5GMk1FcjRQOE9WWEdIUi13MVoyQXhWS1p6MkRySDQwc3Y3b01jSUV2aVlHWXZZSk5Qa0FneTNybzhQMXU4Z211b2R2TmktbTRjMk5SaWVrN05maGJseDJRaGZGdVpvMWhNOGhWMm5sUmNnbGpFTDkzOWsxU1BEWXh1cWVhdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdlZ0SENHZEF2N2dMTkV0bGJZcExUSFhqbFYzQjc2TWZWWklXSVF0d3RQOHFDN3B2WmN1TlZJaU5SOFN3V0Y4VzdyZ3RJNE11UGNWTHdLMUVtOGVER1FPMENnRnhydGV2Y2Znc3p0bGxDWmo5Ymp3SXlvNHB2S29DM1M2X21YcGo4R2ZYOGNfaFFOUUNyek50RExOclRieHdaVjBWWV9mcFNoNGZoYW1GR0k3S3JEbW1uRFhwQUJFNWVPQ2YzTnhoWThDd2h5eTFuOEZDdnh3U0VUMkZudDYzYXFyTWpQUVdmUlRMNThQcG50aXloSF9fRdIB_gFBVV95cUxOZVBKTVhRLWU4ZjNxcFE0TEg3UjJQZzFxWnB4TXF4aTFtd0lhbDM2ZV80TTdLMjVkN0liaUFYUVMwTXlGd3cwc2xDM3dkanZsSFo0SHBhd0I5dmRaTzVHWVY5N01GNGs1dEZvd0o3aUlYelZNaEpzVWUtOWNpTzhwVE5GMk1FcjRQOE9WWEdIUi13MVoyQXhWS1p6MkRySDQwc3Y3b01jSUV2aVlHWXZZSk5Qa0FneTNybzhQMXU4Z211b2R2TmktbTRjMk5SaWVrN05maGJseDJRaGZGdVpvMWhNOGhWMm5sUmNnbGpFTDkzOWsxU1BEWXh1cWVhdw?oc=5",
    "date": "2026-12-21T14:00:00.000Z",
    "source": "The Times of India",
    "origin": "Deal search: final investment decisions",
@@ -296,6 +464,20 @@
    "region": "Global",
    "market": "other",
    "score": 4
+  },
+  {
+   "title": "Hydrogen news from PSI: green hydrogen production, storage and synthetic aviation fuel move into testing",
+   "lang": "en",
+   "summary": "PSI is advancing hydrogen, battery, and synthetic fuel research, with the clearest milestone being the Aerobrew demonstration plant in Villigen. Built with Metafuels, the facility is designed to produce 50 litres of sustainable aviation fuel per day, according to PSI and Swiss government material. The plant converts re",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-from-psi-green-hydrogen-production-storage-and-synthetic-aviation-/8577342/",
+   "date": "2026-12-21T05:03:46.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 5
   },
   {
    "title": "Reolum selects Electric Hydrogen electrolyser for La Robla Green project",
@@ -12380,120 +12562,18 @@
    "region": "Germany",
    "market": "core",
    "score": 4
-  },
-  {
-   "title": "Hydrogen energy company cuts staff two months after $49m federal grant",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjNxVWtaT284clhzTEVGWDlKa3BxUkk0OUFzM2NuSDJvOGlNSEpNTEMxbG5CVGhhRmU2M0tkRWRsYXlRZ0R0VDJRa25QR25SWjRQZEZyTGJiSk5TYzNNajliakFKbHI0MUFUSk5DRTZ2ZVNPQm8zNjdqckV4WHFfNnV0c3BUQnNlVzF5RlQ4SXQ1akcwb2hWTjEwTlg4NVk?oc=5",
-   "date": "2026-11-22T22:43:15.000Z",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "origin": "Deal search: large investments and funding",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 8
-  },
-  {
-   "title": "RMI’s Hydrogen Research Is Getting Better. Its Investment Advice Still Falls Short.",
-   "lang": "en",
-   "summary": "RMI's hydrogen research increasingly favors batteries and narrower demand, but its investment recommendations still promote subsidies and infrastructure. The post RMI’s Hydrogen Research Is Getting Better. Its Investment Advice Still Falls Short. appeared first on CleanTechnica .",
-   "link": "https://cleantechnica.com/2026/11/22/rmis-hydrogen-research-is-getting-better-its-investment-advice-still-falls-short/",
-   "date": "2026-11-22T21:13:20.000Z",
-   "source": "CleanTechnica",
-   "origin": "CleanTechnica",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Global",
-   "market": "other",
-   "score": 7
-  },
-  {
-   "title": "A 30-megawatt hydrogen plant fed by a wind farm in eastern Germany has made its first batch, and instead of trucks it will send the output through a 15-mile pipeline that used to carry natural gas toward a refinery, where a buyer plans to take about 3,300 tons",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOEM4VE9va1pDSnpyRHJhVnRYM2dPZWl5STVGQU9GMEJsZ2hNZE56c0ptdWVWQjV1V0Y2MHZfd2RFaFF3VkJKUDIxN0FldU9YWWFFcVcxWXFjaExMdzRNTWlvZU5tODZsb1U5WXBEaGRKcjNPQXFqM0pESXNTWXphbHBIVQ?oc=5",
-   "date": "2026-11-22T16:00:00.000Z",
-   "source": "Autonocion",
-   "origin": "Deal search: refineries and industry",
-   "image": "",
-   "topic": "Offtake & Supply",
-   "region": "Germany",
-   "market": "core",
-   "score": 9
-  },
-  {
-   "title": "Neun Anträge auf millionenschwere Wasserstoff-Förderung",
-   "titleEn": "Nine applications for multimillion-dollar hydrogen funding",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQW1wZEh5TXNfT09uSl9wbVl5WTAtcXh6WUIwckp4dDVvOEMtY0hVdjdLQjB1aGRHVk02ZTBrTkQxRzIwdmM2YTlZQWVzYUwxN0FHODdfSUZ5WVlGWm14VHd3U3BibWVBd3B2MHpiZUJSeG9waFVCVEc1RUJmUlNhems0RUFHcmx3NjkybDZiTzZpZmI5SEJZNDA1c3hwVkxtT0Y2dnhlNEs2T2lPVndWRnhuUlJaUHBBNUZSYkNoZXUzQm8wa0VYYVZtWkMxUQ?oc=5",
-   "date": "2026-11-22T08:00:00.000Z",
-   "source": "WELT",
-   "origin": "WELT",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Germany",
-   "market": "core",
-   "score": 5
-  },
-  {
-   "title": "Erneuerbare Energie - Neun Anträge auf millionenschwere Wasserstoff-Förderung - Wirtschaft - SZ.de",
-   "titleEn": "Renewable Energy – Nine Applications for Multi-Million Dollar Hydrogen Funding – Economy – SZ.de",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQzZlSDNQM2VqU1NQbkRfMFdkS3ZrVVRReUl4bE5FTV8tdFU4VUdiRlVVVms5dmY1WjBSLXZ6bmhVbFNMcXA5YUYwcDRnSU5KemVFRnU2dl82NVJOSlNkUGdRRlhRaGpBS05QenZMSWp0bkF4eTZQUUt2eVlXbmNXWHRiTEpYdmJHaEthUzY1OFl1MkhaUjRvbHdzWFAyTUtQZkYxV2Vlai1MY1NKN3E3RW9JNk10eUlFT21yS25TNlhYSzVZNGVqeDdVZDJhNHNuNzlsMEMzUkhOOURfb3lpRkhIY2pjd2hfMk9MY2JUZjNqR0lRN3NNdQ?oc=5",
-   "date": "2026-11-22T08:00:00.000Z",
-   "source": "Süddeutsche Zeitung",
-   "origin": "Süddeutsche Zeitung",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Germany",
-   "market": "core",
-   "score": 5
-  },
-  {
-   "title": "Erneuerbare Energie: Neun Anträge auf millionenschwere Wasserstoff-Förderung",
-   "titleEn": "Renewable energy: Nine applications for multimillion-dollar hydrogen funding",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcWdtMmNFang4bVR0NC1aUk9ldE56b3FFbThZQWFPRjhaMGhhUlBjS3ZZdWJERDZuREpVZDVSNmZZQ3FxX2x0bllSbmdYLUVzRWZaQnNrazY2eTRqTWhTMGMwb3pNZDBmUWNSUFFWQmpEeDAzZTl6WDN4aGJfanJSR1FfYVNCTnVqckNwS2RRZUdGOU9TV0dyYg?oc=5",
-   "date": "2026-11-22T08:00:00.000Z",
-   "source": "ZEIT",
-   "origin": "ZEIT",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Germany",
-   "market": "core",
-   "score": 5
-  },
-  {
-   "title": "Hamburg & Schleswig-Holstein: Neun Anträge auf millionenschwere Wasserstoff-Förderung",
-   "titleEn": "Hamburg & Schleswig-Holstein: Nine applications for multimillion-dollar hydrogen funding",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdEdva2JpTlhjeGhtbDhfV3FmVlV5Y1dMcXd2cldSdTN4T1hFQjVTZmVJUEJ1dkNzNEFVbE55M2ZYT18tOVNZRm4xclFtUTVqaE5YbTltUnlteVcxLVAzZmZuLWhTVTFKX0VzamJCOVVHTkJPckRGek5Vc012M0NpX0lSek9jV0h5NUNOWU9SN2tnSXVXdTl2c3puNHE2QTNYNDZ1Ykx2RHczQWNjOTFSZ0JsM19fS0lsbEtyMnBlTjVaX3VYNTFnRnktcVh5WHlj?oc=5",
-   "date": "2026-11-22T08:00:00.000Z",
-   "source": "n-tv",
-   "origin": "n-tv",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Germany",
-   "market": "core",
-   "score": 5
   }
  ],
  "sources": [
   {
    "name": "Hydrogen Fuel News",
-   "shown": 44,
+   "shown": 46,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Fuel Cells Works",
-   "shown": 119,
+   "shown": 126,
    "status": "ok",
    "error": ""
   },
@@ -12661,7 +12741,7 @@
   },
   {
    "name": "CleanTechnica",
-   "shown": 10,
+   "shown": 9,
    "status": "ok",
    "error": ""
   },
@@ -12805,13 +12885,13 @@
   },
   {
    "name": "WELT",
-   "shown": 1,
+   "shown": 0,
    "status": "ok",
    "error": ""
   },
   {
    "name": "n-tv",
-   "shown": 2,
+   "shown": 1,
    "status": "ok",
    "error": ""
   },
@@ -13099,7 +13179,7 @@
   },
   {
    "name": "Uniper",
-   "shown": 0,
+   "shown": 1,
    "status": "ok",
    "error": ""
   },
@@ -13195,7 +13275,7 @@
   },
   {
    "name": "Süddeutsche Zeitung",
-   "shown": 1,
+   "shown": 0,
    "status": "ok",
    "error": ""
   },
@@ -13207,7 +13287,7 @@
   },
   {
    "name": "ZEIT",
-   "shown": 2,
+   "shown": 1,
    "status": "ok",
    "error": ""
   },
@@ -13429,7 +13509,7 @@
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 43,
+   "shown": 42,
    "status": "ok",
    "error": ""
   },
@@ -13441,7 +13521,7 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 97,
+   "shown": 99,
    "status": "ok",
    "error": ""
   },
