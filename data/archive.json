@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T18:58:06.742Z",
+ "generatedAt": "2026-12-24T00:15:35.629Z",
  "articles": [
   {
    "title": "New Solar Panels Leave The Electrolyzer, Take The Green Hydrogen",
@@ -30,6 +30,48 @@
    "score": 6
   },
   {
+   "title": "Hydrogen Afloat Consortium Secures £703,000 [US$900,000] UK Grant for Hydrogen Canal Boat",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/16/clean-energy/hydrogen-afloat-consortium-secures-703-000-us-900-000-uk-grant-for-hydrogen-canal-boat",
+   "date": "2026-12-23T16:21:30.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "UK & Ireland",
+   "market": "core",
+   "score": 8
+  },
+  {
+   "title": "Germany Backs India’s Pudimadaka Green Ammonia Plant With a €29.97 Million Grant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/23/h2/germany-backs-india-s-pudimadaka-green-ammonia-plant-with-a-29-97-million-grant",
+   "date": "2026-12-23T16:17:55.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Germany",
+   "market": "core",
+   "score": 8
+  },
+  {
+   "title": "Uniper Successfully Completes the Sale of Its 20 Percent Stake in the OPAL Gas Pipeline to Hy24",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/21/h2/uniper-successfully-completes-the-sale-of-its-20-percent-stake-in-the-opal-gas-pipeline-to-hy24",
+   "date": "2026-12-23T16:17:03.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 5
+  },
+  {
    "title": "‘The Commission has listened’: Hydrogen Europe welcomes plans to relax EU green H₂ production rules",
    "lang": "en",
    "summary": "",
@@ -44,6 +86,20 @@
    "score": 4
   },
   {
+   "title": "FRV Pecém Green Ammonia Plant Gets Brazil Export Zone Status",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/23/h2/frv-pecem-green-ammonia-plant-gets-brazil-export-zone-status",
+   "date": "2026-12-23T16:00:57.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Latin America",
+   "market": "other",
+   "score": 3
+  },
+  {
    "title": "De Nora gets first electrolyser cell orders for 150-MW Spanish project",
    "lang": "en",
    "summary": "",
@@ -56,6 +112,34 @@
    "region": "Other Europe",
    "market": "eu",
    "score": 11
+  },
+  {
+   "title": "GH Power Secures C$4 Million to Expand Hydrogen Production From Recycled Aluminium in Ontario",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/07/green-investment/gh-power-secures-c-4-million-to-expand-hydrogen-production-from-recycled-aluminium-in-ontario",
+   "date": "2026-12-23T15:19:34.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 6
+  },
+  {
+   "title": "Hydrogen Europe Welcomes EU Plan to Relax Green H2 Rules",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/23/h2/industry-association-hydrogen-europe-has-welcomed-the-european-commission-s-proposals-to-relax-the-eu-s-controversial-rules-on-green-hydrogen-production-following-years-of-lobbying-by-the-sector-while-calling-for-further-measures-to-stimulate-industrial-demand-for-clean-hydrogen",
+   "date": "2026-12-23T15:13:28.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Other Hydrogen News",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 3
   },
   {
    "title": "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
@@ -98,6 +182,20 @@
    "region": "Global",
    "market": "other",
    "score": 4
+  },
+  {
+   "title": "Green Hydrogen Marginal Costs Fall to €9.67/Kg as Wind Generation Rises",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/23/green-hydrogen/green-hydrogen-marginal-costs-fall-to-9-67-kg-as-wind-generation-rises",
+   "date": "2026-12-23T13:55:38.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 5
   },
   {
    "title": "Wasserstoff: Bund fördert Offshore-H2-Erzeugung mit 37,8 Millionen Euro",
@@ -170,6 +268,20 @@
    "score": 6
   },
   {
+   "title": "ANALYSIS | More than 4GW of large-scale green hydrogen projects are due to begin operations in 2027",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTy1YdzRxT2V3LThka1RXaWdCbkd5TG5iWmpENW91UDN0ZExJQndtV29OZUVUX0IwX09XUXd3TlI1Wl94TmZOUlpiOEMyVzl6ZVpPakFWVnBDT0YzTlZybzRIOEE2Rzl1Rm14bFlFWUNEdVZaaUNZZTNISHR5N1BYcmRmMjZpV3lYTml1SmY3YmVabGZBaDNnMjM5Y3dzYjlLSFEtSE40UWVUWkoyekppZHlmT0pZdTBzaURtMXJ0LXJGRWdjM05qWGxEbnJEZGVBbV9KaU9kN3pwQ1NwWVU0TERVUlRuMVE?oc=5",
+   "date": "2026-12-23T11:23:49.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 10
+  },
+  {
    "title": "India Moves Towards Green Ammonia Production with USD 3.6 Billion ACME Project",
    "lang": "en",
    "summary": "",
@@ -182,6 +294,20 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 9
+  },
+  {
+   "title": "Hydrogen news: European Commission proposes delays to key renewable hydrogen rules",
+   "lang": "en",
+   "summary": "The European Commission has proposed changes to the EU’s renewable and low-carbon hydrogen rules, extending the phase-in for additionality and hourly temporal correlation, while opening a six-week feedback period before any final adoption.",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-european-commission-proposes-delays-to-key-renewable-hydrogen-rule/8577356/",
+   "date": "2026-12-23T09:02:40.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798016559344.jpeg",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 6
   },
   {
    "title": "Plug Power Secures 15 MW Trafford Deal, Boosting UK Green Hydrogen Push",
@@ -337,6 +463,20 @@
    "region": "UK & Ireland",
    "market": "core",
    "score": 16
+  },
+  {
+   "title": "Brazil advances low-carbon hydrogen tax-credit auction design with World Bank support",
+   "lang": "en",
+   "summary": "Brazil’s Finance Ministry says it is working with the World Bank on the first auction design under the PHBC low-carbon hydrogen program, backed by a R$18.3 billion statutory tax-credit ceiling for 2030–2034. A public consultation on the draft notice is planned for the first half of 2027, while the minimum selection cri",
+   "link": "https://hydrogenfuelnews.com/brazil-advances-low-carbon-hydrogen-tax-credit-auction-design-with-world-bank-su/8577353/",
+   "date": "2026-12-22T20:03:20.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798055157915.jpeg",
+   "topic": "Policy & Auctions",
+   "region": "Latin America",
+   "market": "other",
+   "score": 11
   },
   {
    "title": "Oman Offers USD 500 Mn Incentives to Boost Green Hydrogen Investments",
@@ -931,6 +1071,48 @@
    "score": 5
   },
   {
+   "title": "H2Global adds sustainability hurdles for Moroccan supply",
+   "lang": "en",
+   "summary": "H2Global’s published tender rules, together with EU renewable-fuel requirements, are setting a tougher sustainability bar for prospective Moroccan green hydrogen suppliers. The framework covers water, desalination, biodiversity and labour safeguards, while Germany’s import strategy keeps Morocco in view as a potential ",
+   "link": "https://hydrogenfuelnews.com/green-hydrogen-news-h2global-adds-sustainability-hurdles-for-moroccan-supply/8577352/",
+   "date": "2026-12-22T07:03:59.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1797923038213.jpeg",
+   "topic": "Policy & Auctions",
+   "region": "Africa",
+   "market": "core",
+   "score": 6
+  },
+  {
+   "title": "Green hydrogen news: Djibouti and Mauritania compare notes as CWP-linked projects advance on separate tracks",
+   "lang": "en",
+   "summary": "Djibouti and Mauritania held talks on green hydrogen policy alignment and technical cooperation, but the reporting reviewed does not show a signed bilateral program. Mauritania’s AMAN project has a development convention and policy framework in place, while Djibouti’s Hayyu hub remains early-stage.",
+   "link": "https://hydrogenfuelnews.com/green-hydrogen-news-djibouti-and-mauritania-compare-notes-as-cwp-linked-projects/8577349/",
+   "date": "2026-12-22T07:02:39.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1797922958751.jpeg",
+   "topic": "Policy & Auctions",
+   "region": "Africa",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Green hydrogen approval moves Creca project at Chapelcross closer to delivery",
+   "lang": "en",
+   "summary": "Dumfries and Galloway Council has approved the proposed Creca Hydrogen Facility near Annan, but only subject to conditions and a legal agreement. The project would use a 50 MWe electrolyser beside the former Chapelcross nuclear site, and Green Cat Hydrogen says it could produce more than 4,000 tonnes of hydrogen a year",
+   "link": "https://hydrogenfuelnews.com/green-hydrogen-approval-moves-creca-project-at-chapelcross-closer-to-delivery/8577348/",
+   "date": "2026-12-22T07:02:28.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798054943114.jpeg",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
    "title": "Ulsan commercial scale ammonia cracking facility achieves FID",
    "lang": "en",
    "summary": "",
@@ -1436,20 +1618,6 @@
    "region": "Nordics",
    "market": "eu",
    "score": 10
-  },
-  {
-   "title": "Uniper Successfully Completes the Sale of Its 20 Percent Stake in the OPAL Gas Pipeline to Hy24",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeVJyOG5mODRFVmUweFEySUUwNV9YMWNlV21FaE12OTlFcmQ0a0dzUXpHRDRsQ2JEM1ZsUTJvc0l6QmpTOVE2bGxudGxpYm9vVjhnZE55UWx0bkdreDhRNXFVSnJVa1JnMzROWG5CaklqZmZUbzdpN2FPVGQtbU13di12ckhVOThGTkVVLW9Bd2dMVFpSWlVYZlo0ZzFRWEhBM2xFTzRoR2pHWS1FY0NsWGlSLXllM0lBcnZub3VwSVhKX3lBbWlHbnNZa3dxa1FFSnc?oc=5",
-   "date": "2026-12-21T08:00:00.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Deal search: policy and auctions",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 5
   },
   {
    "title": "Evonik to tap renewable hydrogen for Rheinfelden site",
@@ -12759,482 +12927,18 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 10
-  },
-  {
-   "title": "Primary Hydrogen agrees to acquire rare earth-niobium claims in BC - Investing.com UK",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUwwVUplQmpoZ0M5MXFIQ21Rc0dENlVMYlNUaENuei1HN2NjYmI2cm5vcHUzYzFCMDI4YWNjbEh0bUM4UnhITE5aTENuN3dzUE9XZUpxMXVoZ3VrcFkwNXM3UkZOWDN0Qm91N05LM0F3a1VQakxfUGFOVGgwUTZDQm1SOXJMd01qZVU4VmN5Wk5ZVWtlSG9zbVRxb0I5MnA3M2dfNVJ6N3RsRHVuUTI0Zkt3UQ?oc=5",
-   "date": "2026-11-24T21:06:42.000Z",
-   "source": "Investing.com",
-   "origin": "Investing.com",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "UK & Ireland",
-   "market": "core",
-   "score": 4
-  },
-  {
-   "title": "Topsoe and Sasol clinch tech deal for 66,000-tonne e-SAF plant in Sweden",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWExWWpxRGdkak5mSmItY01jTUZSY3JpY0JPUVFfRVczNV9MendhRDRlTDdlNk1mNkdsSWZrTW5PbmVLX002b1B5b19pclAtRzM0WHBETzd1VmJKdGF2dDdPdmpXcGo3NUx6NDVhcW1jVUhOLVV6LXNiT3NfdE1VY190blpGcUpLVDl0Z3lOUWZqSUNSbXlZUk41dVlReXY5b1hIc3hnZGk2aXQ2ZkdOaWZ0UHJFU1B5bWhJM1MyelHSAccBQVVfeXFMT05KOHdIQUE0WmhNS0JEU0hCcVpiSUtDS3h6T1I5TGxrVGY5WUZGRGNPOWUwMTJSTDhhc0FncldnWGw5bXg5SkxuOVl4R3BySXFSVTl2enN2Y21BSTJKYXhjU3dsMkZWQVNNZlBZbDE3Q1B3NEhJRWsxcUdCeTl4SVhIZlZTMndKZ3pfak9aTkY5ZFkxRUw1WmVuQXNTS0ZPUDVsNDE2NmpDYXJKbUZETTE5OFRJZzdEWDhOTFBHcTdkRHU4U3YxUQ?oc=5",
-   "date": "2026-11-24T21:01:48.000Z",
-   "source": "Indian Chemical News",
-   "origin": "Deal search: eSAF and aviation fuel",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Nordics",
-   "market": "eu",
-   "score": 7
-  },
-  {
-   "title": "CF Industries to buy Mosaic’s Louisiana ammonia plant in $600 million deal By Reuters",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWUwSnp4VlFQdnF1a0E5TGNsbU5hSVJJa3d2Tnl0eEpvR3B3VjgydHBwRFJjSmxSRThtR1BCS0ljRUhFRW1BUDB3Mld3QjNwb3hPc2VJWGVSdDZJbjR6NFY1djBMcmlFOGpzY3h3ZWtOR0ZhWXBrV1RPMlVYSXczRFlYdDNyTm1CSFdmTGNVeHJwbmgydndHcmFObXU4dTVDb1czcTlKYThYbE0wMThlX2pGMEhmLTNONGJvNk5BN2pfejVxb29ZNw?oc=5",
-   "date": "2026-11-24T20:22:37.000Z",
-   "source": "Investing.com",
-   "origin": "Investing.com",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 9
-  },
-  {
-   "title": "Cranfield Aerospace Drops Project Fresson Hydrogen Passenger Aircraft, Pivots to Hydrogen Drones",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/24/h2/cranfield-aerospace-drops-project-fresson-hydrogen-passenger-aircraft-pivots-to-hydrogen-drones",
-   "date": "2026-11-24T17:05:18.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Global",
-   "market": "other",
-   "score": 3
-  },
-  {
-   "title": "Germany Breaks Ground on 10MW Green Hydrogen Plant With 30-Tonne Underground Storage Capacity",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/19/electrolyzer/germany-breaks-ground-on-10mw-green-hydrogen-plant-with-30-tonne-underground-storage-capacity",
-   "date": "2026-11-24T16:45:53.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Infrastructure & Storage",
-   "region": "Germany",
-   "market": "core",
-   "score": 8
-  },
-  {
-   "title": "German electrolyser maker Enapter sells nearly 25% stake to Chinese firm",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWWRjX2xMYW1jRS1JU2JDa0FQNTBsVUQ3eG1xbm4zcVozSUtpNWFVT1R4dVNjUjFYU1FLcGF2TXIzeVBUY2h4eEl0ZzA2NlZNQ1JMUy13eGE2SnQyOXVxaDFObldhY0tNVmNzbnZEQ2xkYXpWanZYX29wRHdJR1JKTHQySDZUdmJIdFUzd1g0VWtKMXUxSlo2dlhfcVVTTmZXV1BqS3l3NmFLWmMwYkwxUlBMd01LbzZqMlZtLUZLVmRxeHRmN3ZObQ?oc=5",
-   "date": "2026-11-24T16:39:38.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Germany",
-   "market": "core",
-   "score": 6
-  },
-  {
-   "title": "China Starts Work On World’s Largest Methanol-To-Jet Facility",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeWdEN280bXJQZUNBZFEwZllZVG1ydzZRR0Z2SC16SnE2V1pNV29HbGtsSDdwSkVWa0E0Z2loMHc1b3BNRjlWWXFDcHZmVUpuSldJLWZxZGtqdjk2blRyMTYzSFUydndfUjZldUJWZ3BmVzNNZ1JRTUt2V29VTXdCUDlQbjZlQ0h5cFZBaU1vVk9Fd3Q5bFlyWW1XN09zNVNpS2oxRkhjOEp6MlRySlRacDRmVQ?oc=5",
-   "date": "2026-11-24T16:31:45.000Z",
-   "source": "Aviation Week",
-   "origin": "Aviation Week",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 3
-  },
-  {
-   "title": "Sunshine Green Hydrogen Ships First AEM Electrolyser to Singapore in Export Milestone",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/24/clean-energy/sunshine-green-hydrogen-ships-first-aem-electrolyser-to-singapore-in-export-milestone",
-   "date": "2026-11-24T16:25:13.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 4
-  },
-  {
-   "title": "Recycled Steel Impurities Could Help Protect Hydrogen Pipelines From Damage",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/22/h2/recycled-steel-impurities-could-help-protect-hydrogen-pipelines-from-damage",
-   "date": "2026-11-24T15:30:47.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Infrastructure & Storage",
-   "region": "Global",
-   "market": "other",
-   "score": 3
-  },
-  {
-   "title": "CMB.TECH Q3 2026 slides: profit soars on tanker gains, ammonia push By Investing.com",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObDZ1ampGc0p6aF9kLTFJNkpiaFFWRHRKTEJfVkdLb0ZtN2x4cTlWT1RBTWR5dGc4dk5KVmhSYXdySTBmU2pmWnp4S2VYR1FWZHh1bDlFMFVxVGQweFBFQzR3RHNtMDB5bnFwTjhzeFVtempZMzlEc0o0WHlQcTJEMm1GUHQ5S0J4UXc4dE1nMTlJUGh5NGZySmpvdXdVUnYtNjlMR29qZEV2dEJCQlFWT3JiZGgwczRGWDdjLTZwN3ZHbU0?oc=5",
-   "date": "2026-11-24T15:29:54.000Z",
-   "source": "Investing.com",
-   "origin": "Investing.com",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 4
-  },
-  {
-   "title": "Thyssenkrupp Steel Opens Hydrogen Tender for Duisburg DRI Plant - News and Statistics",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbFF6YklUbTJzQnV0M0ozQVRRNklHMjdpYUprSTVPeksteHIySFU3VzVLZ1dBN1hZTXhGWFFnYXNkZXRmRG9RbFBYUlVoWHluZDRIZE9YekZBVm43Q1lDa2Y0MUtuQ0lGaC11SWs0eGFvZ2VZQzgzekZwdEZpQ1FxZi1maXlpU2c2ZVhuYzg5SDZXU1FPN2dHRUkwekRtZkRJc2QyWTRPNmt5TjBtV0IzV1N4SQ?oc=5",
-   "date": "2026-11-24T15:22:44.000Z",
-   "source": "IndexBox",
-   "origin": "Deal search: refineries and industry",
-   "image": "",
-   "topic": "Steel & Industry",
-   "region": "Global",
-   "market": "other",
-   "score": 5
-  },
-  {
-   "title": "CF Industries to buy Mosaic's Louisiana ammonia plant in $600 million deal",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGJ3MXFxempSbUd6U1k0UDBzRU12YVkyVnQ3ckpWS1pETTUtLUFOMlFFWGlPYU8wbm5heUYtQk5sX09OWk1ROWVJd05sQ2N5Y3A3WVNMbUQySXZWVm1MVmZxUlUzdTVCNTB3QTVmSDVkcnhkN3RCMVZSdzg2cE1ZRjJtajRwX1U4eWpkaWZHdUpOWHdTQUtWTjA4VzZwSDI1NWlrSlV1TUZMOE9UZmtja3RzSTQxZXg4T0pZUkdoNA?oc=5",
-   "date": "2026-11-24T15:16:28.000Z",
-   "source": "Reuters",
-   "origin": "Reuters",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 9
-  },
-  {
-   "title": "KETEP and Hyundai Motor Sign MOU to Commercialise 200MW Saemangeum Electrolyser and Build Clean Hydrogen Industry",
-   "lang": "en",
-   "summary": "",
-   "link": "https://fuelcellsworks.com/2026/11/23/h2/ketep-and-hyundai-motor-sign-mou-to-commercialise-200mw-saemangeum-electrolyser-and-build-clean-hydrogen-industry",
-   "date": "2026-11-24T15:03:09.000Z",
-   "source": "Fuel Cells Works",
-   "origin": "Fuel Cells Works",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Global",
-   "market": "other",
-   "score": 15
-  },
-  {
-   "title": "Mosaic to sell Louisiana ammonia plant to CF Industries for $600M By Investing.com",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkY2Mml1ckxDQ01KQmVSYWozSEJjNVdKckFuT1B4aWYtWl8teFlsOGYwTjVGM2JxRE9yTDRwMVJlR2dhZC14eWlibUVwc004cVRuYmZjSUJJc1RfRFowS1VITnNfdHhkM0FIbnlaY2JrakNVQ2ppSlNVM0JwTXgtUFN5a1h6MUU1T2RURDZET09hNTNGbGNjbEpmWUhtMlk0b1NTWUhOdVBEOGpORS1NdW9qc2ZlMGk1QnFnWWV5ZW5WVFk?oc=5",
-   "date": "2026-11-24T14:17:45.000Z",
-   "source": "Investing.com",
-   "origin": "Investing.com",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 9
-  },
-  {
-   "title": "Spain allocates 12.4GW of grid capacity to green hydrogen in 2030 electricity plan",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSkNVcEhLelFwWWpLLTBLbDZnYTN5RktpZDN1RGVueTQ4XzdOdVA2VDFmM3NFOXBrWDYxZl9GU1Yzb1MtSnJQcnJkdXE0Y3V4NXMwN245MHlWV2EtY0FOUmY4Q0t6WUVJeDRUd3F6N1Q0dEJtT3R1eEhTMzRRcldzd05MTjJiR3VmeVhIdHh5Qi1VQmdpWmdzRktPR1lsU0x0OUkyTDhHcjJtcWN0Rjk0ZWRZRkpTTW1qVDhZYTZxb3dPNGJFZXNxSTE4cDI4dw?oc=5",
-   "date": "2026-11-24T14:06:55.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 9
-  },
-  {
-   "title": "CF Industries to acquire Mosaic ammonia facility for $600M By Investing.com",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa3R0amJRVk82Z2s3OTRlTmh6aUR4b1BIRDYzMkZ5ZFlEcGNfQTl1QWVOM3V0SXhsbklRQWZPR21ydk54QTQ0S3pFLXJKOVpqX1U4R2t3dWx4Z0V1NkJya3hROXNTT1BYbHltVGNYbmF3ZjB6ek8zSV91QXUtOEpHSUJXVk5IVUdtajgtMGpTRVhYWkxSSWpnWEYtRC0tcU5WZTdJWnh5UEZRbkxRc2owYS1lOVk5RDdJV1E?oc=5",
-   "date": "2026-11-24T14:05:44.000Z",
-   "source": "Investing.com",
-   "origin": "Investing.com",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 9
-  },
-  {
-   "title": "Primo Chemicals signs five-year hydrogen supply agreement with National Fertilizers",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNVZBVVgweUxWVFFpN2RKaVBaM3FoYjFHUDNJMG5kbVhxRGFsekQ3ZzR6VFhNWDhWNDBuQldsSkdmZVVSQl9leHoyUmhnYUtnRVo0TmZtMTl3S2FwTThlSGJjTW8yMU9nWDdFdlJCMkRLN0R6R0huRkM3blEzZGV1N1NKQnpzcDNjOGZVN1hHc3RaOHRYUlFOOGdvR1duX0JOM1A3bmplT3dzT0V0QVdaTlpTSWVCaUJZblF2cGxFRmpuY0k4Z0w0bi0yVHFGZ9IB1AFBVV95cUxQOHJrQVpxM0RMT3JMbF9JTzdEOWdVTkRFUElnS2l3a25DZUpOMHVmalE1QUxKMUhyQzhtVmdyTXBuTmxxWVk2ekNkNlV3VjR6Z29tck1kRU12aDYyaXlJOHVfTG5Fa0lhNzM2NkpLbWdfNWFfaWZuWGlkSktGRHZyU0I4S1VwY3V1cmFXYjl0WmpvSFJLYkFtWV9JMWlnN3lBU3JWMWlVeUNQLTBkbzNTVFRkcm85c1AzS1cxLXdfbkpOaHZNWVRWMFVTMFRpWTFFRWVVYg?oc=5",
-   "date": "2026-11-24T14:04:22.000Z",
-   "source": "Indian Chemical News",
-   "origin": "Deal search: offtake and supply agreements",
-   "image": "",
-   "topic": "Offtake & Supply",
-   "region": "Global",
-   "market": "other",
-   "score": 8
-  },
-  {
-   "title": "Mosaic to sell Louisiana ammonia plant to CF Industries for $600M",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX19DVFZkOFNubDRSSWJQaEpZX0NrdldqanViYzdTX0hYYTJqZzVwM1AyWnJPeGs1aVE3TUFWT0JNeWNVbERsWkVxZEdqWXRkemUtSGFKd3EwSl81ZnY3S2xGX3hsTWQ5UE13ZHBYX0NDNmM5d1ZnbE5SQzhxcGpvTFJnMnhaSXdEUVhWaGNvZDdQWkRWRm1LRVkwMkh0RTF3R2VVLW16TklCTXZRVGZzTnJrMWhrV0pYQ3JNUkF0NHpjS1E?oc=5",
-   "date": "2026-11-24T13:55:16.000Z",
-   "source": "Investing.com",
-   "origin": "Investing.com",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 7
-  },
-  {
-   "title": "CF Industries to acquire Mosaic ammonia facility for $600M",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFVRV2s4aGthbDFsLW1XMjFOOGtMaGxZYjBRYTBldVFNWE1kQ1ZiU2dtcEN2V3VlTDZaS25jcEozVnpZaGVzZFFEOERyVklZZE44YThYdGN5Um9Qajc4QTNjZVlfdzRfZ2JQUW92dklMVW55Y2RCOWFsMWh5b3dlVVJkSUlvVTkyNkZTbFdUa2tyenZ4RTlIRkNVZjZ2aGkwajJLZ1VINDM5eVZlTU9uMEZ1aDM?oc=5",
-   "date": "2026-11-24T13:40:43.000Z",
-   "source": "Investing.com",
-   "origin": "Investing.com",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 9
-  },
-  {
-   "title": "CF Industries Holdings, Inc. Announces Agreement to Acquire Faustina Ammonia Production Facility from The Mosaic Company – Company Announcement",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVZLZURNNFdnbmYxcm5zYU1acENCRm1URWRPa3JRcXRsdnpOMWwzakRDZkRieHp4d085LXF2S09ReE5fa3E1NEM4TzZRY18tUXJwd3U5RF9GeVJuVVRZcE9tRWI5RW95Qm52Yi1RcGI2cGp6SHpENWFIUW5yTmZvOEt5WjB0RzBIdmZjb29tTUxDZjdzUDhQd2RMTEFUUzZacG9zWG5B?oc=5",
-   "date": "2026-11-24T13:30:00.000Z",
-   "source": "Financial Times",
-   "origin": "Financial Times",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 5
-  },
-  {
-   "title": "Goldman upgrades ITM Power as share slump improves risk-reward balance By Investing.com",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbjNnWFVLMWJQZEZyMzc0aVJUSWRwSk03WUZpNEdndDdPMmxfa3VRMlVtQ1JXVTAwMUhERHhsWk53dGhuX2ZIc1RFU196VjRQenFMY0hON1FSeW1UdGlPYVU4WnZJa3RCNEdmRWR0QjBRU0RoSGpUdkVJTjJmWU1KVzhNcHZEU016R1FXSDdJN2JYZFFCa3EtMHBNUk1laXpCd0Q2ZW5nbnhFXzZyY0YzQnhYcnZvR21MYXNwa25tdm84THM?oc=5",
-   "date": "2026-11-24T12:16:50.000Z",
-   "source": "Investing.com",
-   "origin": "Investing.com",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 4
-  },
-  {
-   "title": "Plug Power's Turnaround: Focus on Green Hydrogen Demand Recovery",
-   "lang": "en",
-   "summary": "Plug Power Inc. is pivoting towards green hydrogen recovery through improved execution and partnerships, despite facing financial challenges.",
-   "link": "http://hydrogenfuelnews.com/plug-power-s-turnaround-focus-on-green-hydrogen-demand-recovery/8577150/",
-   "date": "2026-11-24T11:08:19.000Z",
-   "source": "Hydrogen Fuel News",
-   "origin": "Hydrogen Fuel News",
-   "image": "https://media.verna.one/images/resized-1795520162016.jpeg",
-   "topic": "Other Hydrogen News",
-   "region": "Global",
-   "market": "other",
-   "score": 4
-  },
-  {
-   "title": "ONE SCIENTIFIC and AMBARtec Launch Pilot Project for Integrated Hydrogen Production and Storage in Germany",
-   "lang": "en",
-   "summary": "ONE SCIENTIFIC and AMBARtec AG launch a pilot project for integrated hydrogen production and storage, leveraging innovative technologies in Germany.",
-   "link": "http://hydrogenfuelnews.com/one-scientific-and-ambartec-launch-pilot-project-for-integrated-hydrogen-product/8577148/",
-   "date": "2026-11-24T11:05:54.000Z",
-   "source": "Hydrogen Fuel News",
-   "origin": "Hydrogen Fuel News",
-   "image": "https://media.verna.one/images/resized-1795520215649.jpeg",
-   "topic": "Infrastructure & Storage",
-   "region": "Germany",
-   "market": "core",
-   "score": 4
-  },
-  {
-   "title": "thyssenkrupp start aanbesteding voor waterstoflevering aan staalfabriek Duisburg",
-   "titleEn": "Thyssenkrupp launches tender for hydrogen supply to Duisburg steel plant",
-   "lang": "nl",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQendhS216aGMyalJULW53MC1fWlM5UG1sS2lDWWZncFJhZlJvV1I1cEZuS19WdXhjcFUwbkNKN3ZoQjJnbm5mOE82YzV0MG95eF8xSUJfX0ozR09maXVZZm4zemlQYjhtNERHaWljU0N5VU1lX25xUzAteUhEbllJOVFUOHhGaXE4X24tRzdDU2lQNk9PaFRLVjNOaVBmakh3SDUxM09FYTJJM2cyS0lIRmlsaFh3RVZrdmRGb3Zha0tUYW5mQjBhUw?oc=5",
-   "date": "2026-11-24T09:16:34.000Z",
-   "source": "Industrielinqs",
-   "origin": "Deal search: Netherlands (NL)",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Benelux",
-   "market": "core",
-   "score": 5
-  },
-  {
-   "title": "ACME’s $3.6 billion green ammonia project to boost India’s chemical sector",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeTNERXV2WUlqNEFLNzZxQ1d2enVSNDlqMkdiWWY1MzhCZV85d05MUjN2cDczMFlPUHJTTnBFNk9iTzZnNVVXeGhOSVhMN05KMDBoSHNCX19ELUJtek9QT2p3TTg1SGhYUGo2X2k0MXM5OWxUN28wX0QwOTRrSmZFYlBKam9sMG1yOEh6VWZBdGR4R0dIN2cyTXdqZmptS2QwV2hkdUdKVXVmTDc3eUxIbC1yTmsxRXRncGo5b0JLUmRIRlQySEE2TmpBa0hXbmtpSl9vTFhPdjdvQ3pxMFJhQkdpWDhBcVNkU3RqZzMwbFQ5NWNqSzl4d2xPQTLSAYICQVVfeXFMTy1ZVkZUM2hCZDUyZlAyNlNURDFwalNaZFJmY2pmcGpWY2V0dVh6cktENm9CN3lHVW1yaGk4OERnS0JjOUFiNHBYX0Q3QzFPLWdmQm9HTlIxd0pzMURsTWhFOHdrMFpSMDlaeWk1ZWdWX1pWX0NwbDVwaTdKeTBxYUxpOC1Fbk1CXzZnLXZzOTNjVDFBMUZ1eHN0Z1VtREZITGdrU01mTjk0NG0wNXV1Y2c5RUcxcXRlbEdZNTFFNW5KbFk1WUJJNC15Y2ctNTFmR1BDNjRzYVFYaW1TMkI2UkVKWllFOFBZTHJqZEJIb2lNM2RRTDZ1XzB6MFlMSzl0SDZ3?oc=5",
-   "date": "2026-11-24T08:00:00.000Z",
-   "source": "ET Chemicals",
-   "origin": "Deal search: final investment decisions",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 8
-  },
-  {
-   "title": "Envision Energy and IATA Sign MoU to Collaborate on Power-to-Liquid eSAF",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zblRCcjdMVDlSeGsxNlZ1QktQbldZb2IybnQxeFBmNU0zMWVzaUZacVZkUHpCV0t6eTFod2NlOUd3STYzVG55Y3VwNFh6aklLQ0w4eW55RUMzU2kxTnBRQUI0SlpCTlc2cDBTeDBiMnVoN2c?oc=5",
-   "date": "2026-11-24T08:00:00.000Z",
-   "source": "Avi-Go",
-   "origin": "Deal search: eSAF and aviation fuel",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Global",
-   "market": "other",
-   "score": 8
-  },
-  {
-   "title": "U.K. Slashes Hydrogen and Carbon Capture Funding",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWcwRW5GTG5ValBaRzV4QWJ2d3BtMlB2Z2NNRUgydWQ1S2xITU1TTC1wc3BGdFI3N0Znby1CVXo4ZkQxUUJVQnhYQ2w4OVNtNS12dW0ycnZrM1k0clJaQzRvWUhrb21IRUo4UU9yMUcyWlpWT3hmV21WR2k0WUpDRTJHeXJBR1pHbVBVUEVtVDY2QmpHdnZNZUlJY2FvUk0?oc=5",
-   "date": "2026-11-24T08:00:00.000Z",
-   "source": "Industrial Info Resources",
-   "origin": "Deal search: large investments and funding",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "UK & Ireland",
-   "market": "core",
-   "score": 5
-  },
-  {
-   "title": "Q&A: Oman eyes local boost for export-led H2 sector",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPelJoaUY3cUlmdVM4aXdSNGwyTEtsbXBFQlU5TG9DNl85anNoRjExcFlFTk1ORnUyWTNmdGtpWDZiOHlnRG1FQlNIREpaZ2U1Wnp5WnI5Q3pMb0htcVpZZHRVQXhxZFl1Ql9kUFExZGJvUmlKNEZSYTk0ckZuLXROQ3NTMm1XVUM4UXNwV191ZEd0cnNseW5vXzlHZjV2U3E0NjV5U3NObmp5T2JZUHBUc1dMTlBuRlRJMngxZGpkbXFiN0k?oc=5",
-   "date": "2026-11-24T08:00:00.000Z",
-   "source": "Argus Media",
-   "origin": "Argus Media",
-   "image": "",
-   "topic": "Other Hydrogen News",
-   "region": "Middle East",
-   "market": "other",
-   "score": 3
-  },
-  {
-   "title": "Global low-emissions hydrogen production and COP-aligned pathway, 2030",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEtxRldEZHR3QmlUeG5FZE53MWJTUDRZRHFGTXFKT2RqbzhrVE12TnljSHhjYUlVZXdsWkZsc1FhQzlKQWV6Y2lyWTRDR1NiMnVaLW9QcDFua3NySUxkMS0tU3l5NkpOZDRWV3U1NFdTRWQxM1o0V0k0dmo4bW8xN0I1cEh6M3kwYzNiSE8wT0M4Z0dTOWZZYU5xTDFnaVZLUC1TQVpZN1RzSGRXSGN4WDMwTlhmX0k?oc=5",
-   "date": "2026-11-24T08:00:00.000Z",
-   "source": "IEA",
-   "origin": "IEA",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Global",
-   "market": "other",
-   "score": 3
-  },
-  {
-   "title": "PowerCell receives order for utility-scale green hydrogen power-gen installation",
-   "lang": "en",
-   "summary": "Swedish fuel cell technology developer PowerCell Group (PowerCell) has announced that it, through its US subsidiary PowerCell Inc., has signed an agreement worth SEK 440 million (c. US$42.6 million) with an established undisclosed US-based electric cooperative for a utility-scale fuel cell installation in the southern ",
-   "link": "https://bioenergyinternational.com/powercell-receives-order-for-utility-scale-green-hydrogen-power-gen-installation/",
-   "date": "2026-11-24T06:50:59.000Z",
-   "source": "Bioenergy International",
-   "origin": "Bioenergy International",
-   "image": "https://bioenergyinternational.com/wp-content/uploads/sites/3/2025/11/powerpod.jpg",
-   "topic": "Policy & Auctions",
-   "region": "Nordics",
-   "market": "eu",
-   "score": 12
-  },
-  {
-   "title": "Técnicas Reunidas Advances €1.5 Billion Hydrogen-Ready Power Plant Projects for RWE",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0EtOUdoUDRBTE9GUlJJeWsxblRoQkJKcW9qTXl2Vms5SWQ4WVdKR3VvLW1PekN6X2wzYjZVNU5rQnBKQjJENTF2S0FGeC02R0hXTWRXSUJlcHNaZTZWSVRuQXBUT3Y2c2d4MllMU3FXYjVqM05xdmowcDRudjUzNTNKRjdfamFNNS1nLWFCSkozaFZRQ0FGb2l4ZE9lMEFHWE5DLTFsWHVvSWNOdDFvRUt3?oc=5",
-   "date": "2026-11-24T06:44:12.000Z",
-   "source": "ChemAnalyst",
-   "origin": "Deal search: large investments and funding",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Global",
-   "market": "other",
-   "score": 8
-  },
-  {
-   "title": "E-SAF: Partner wollen Produktion in Europa ausbauen",
-   "titleEn": "E-SAF: Partners want to expand production in Europe",
-   "lang": "de",
-   "summary": "Die Produktion synthetischer Flugkraftstoffe (E-SAF) in Europa voranbringen: Das ist das gemeinsame Ziel des dänischen Projektentwicklers European Energy A/S, der Fluggesellschaft Norwegian und des Schweizer Technologieunternehmens Metafuels. Dazu haben die Partner am 19. November eine Absichtserklärung unterzeichnet. ",
-   "link": "https://h2-news.de/wirtschaft-unternehmen/e-saf-partner-wollen-produktion-in-europa-ausbauen/",
-   "date": "2026-11-24T06:30:55.000Z",
-   "source": "H2 News Germany",
-   "origin": "H2 News Germany",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Germany",
-   "market": "core",
-   "score": 8
-  },
-  {
-   "title": "Thyssenkrupp relaunches hydrogen tender for 3.2 billion USD green steel plant",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVpKTkRSWjQwb2Rwb2hLektJaU9lVVo3MXFETmdIQ3hlemRKcmhvRmtGUnpmWVotMFJXTXFHd0hwX1FVeFBuVUJXTV83eGRlZktGMTZreEZ6UWx2cFphTXZOUW9jYTc3dXdDN2puQkJrQjRzYXlrMURyRUVZOVUwblVRM2JjcXczVUFzSG1DdGxySXpkQ0tNUEZZR1VQRTU2RUxLdTdJY1ZSWWlEaDV5MExmdmMzeWRvTk00Zzh3S19TMG5zU0xLN3ViamhpbFJ4WjA1Uk5ka3hKdG9vQjBYSnVLSm9UZw?oc=5",
-   "date": "2026-11-24T02:11:00.000Z",
-   "source": "Shanghai Metals Market",
-   "origin": "Deal search: refineries and industry",
-   "image": "",
-   "topic": "Steel & Industry",
-   "region": "Global",
-   "market": "other",
-   "score": 10
   }
  ],
  "sources": [
   {
    "name": "Hydrogen Fuel News",
-   "shown": 44,
+   "shown": 47,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Fuel Cells Works",
-   "shown": 123,
+   "shown": 125,
    "status": "ok",
    "error": ""
   },
@@ -13252,15 +12956,15 @@
   },
   {
    "name": "H2 News Germany",
-   "shown": 23,
+   "shown": 22,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Hydrogen Central",
    "shown": 17,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Hydrogen Europe",
@@ -13295,8 +12999,8 @@
   {
    "name": "European Hydrogen Observatory",
    "shown": 0,
-   "status": "unreachable",
-   "error": "ECONNRESET"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Clean Energy Wire",
@@ -13498,15 +13202,15 @@
   },
   {
    "name": "Bioenergy International",
-   "shown": 7,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "shown": 6,
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Green Air News",
    "shown": 0,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "gCaptain",
@@ -13517,8 +13221,8 @@
   {
    "name": "Splash247",
    "shown": 3,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Euractiv",
@@ -13660,7 +13364,7 @@
   },
   {
    "name": "Hydrogen Insight",
-   "shown": 59,
+   "shown": 58,
    "status": "ok",
    "error": ""
   },
@@ -13672,7 +13376,7 @@
   },
   {
    "name": "Reuters",
-   "shown": 1,
+   "shown": 0,
    "status": "ok",
    "error": ""
   },
@@ -13684,13 +13388,13 @@
   },
   {
    "name": "Financial Times",
-   "shown": 4,
+   "shown": 3,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Argus Media",
-   "shown": 3,
+   "shown": 2,
    "status": "ok",
    "error": ""
   },
@@ -13768,7 +13472,7 @@
   },
   {
    "name": "IEA",
-   "shown": 1,
+   "shown": 0,
    "status": "ok",
    "error": ""
   },
@@ -14062,7 +13766,7 @@
   },
   {
    "name": "Investing.com",
-   "shown": 22,
+   "shown": 14,
    "status": "ok",
    "error": ""
   },
@@ -14128,7 +13832,7 @@
   },
   {
    "name": "Aviation Week",
-   "shown": 2,
+   "shown": 1,
    "status": "ok",
    "error": ""
   },
@@ -14158,31 +13862,31 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 41,
+   "shown": 40,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: offtake and supply agreements",
-   "shown": 8,
+   "shown": 7,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 43,
+   "shown": 41,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 28,
+   "shown": 26,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 107,
+   "shown": 105,
    "status": "ok",
    "error": ""
   },
@@ -14194,7 +13898,7 @@
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 31,
+   "shown": 30,
    "status": "ok",
    "error": ""
   },
@@ -14218,7 +13922,7 @@
   },
   {
    "name": "Deal search: Netherlands (NL)",
-   "shown": 14,
+   "shown": 13,
    "status": "ok",
    "error": ""
   },
