@@ -1,6 +1,48 @@
 {
- "generatedAt": "2026-12-24T00:15:35.629Z",
+ "generatedAt": "2026-12-24T06:05:02.710Z",
  "articles": [
+  {
+   "title": "ACME withdraws ₹52,474 crore green hydrogen project at Thoothukudi, returns land to VOC Port",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS3JRaWttNnBHTUZXdnBjMXJNOVhKcTQxNHA0RWRXUUxQT1gwR21mZ21xZWZhSE91N1dFUXFnb0RkdkJpTmVibGlGeXB0bzlHR1ZZMWJGd0RYckJwRHRuMTRsWk5oaVNuYjNpQmp5bWFuRlhmOV9HMGVMdVlPQm9tWXhlaXduSHlSM0l3S2w0XzF5ZDFaWHVCdmx1dWpiUFZHREtiYTBRMl9XSGZwa3A0b3R1ZmpDT25HY1dFZmNsOC1hLUM1dFFMSlF0QQ?oc=5",
+   "date": "2026-12-24T03:34:41.000Z",
+   "source": "Maritime Gateway",
+   "origin": "Deal search: cancellations and delays",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Global",
+   "market": "other",
+   "score": 6
+  },
+  {
+   "title": "SpaceX’s $50 Billion Arizona Supercomputer Will Use “No Temporary Turbines or On-Site Power Plants.” Is Bloom Energy Shut Out?",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzk3RVFxQU5waDRlYTltQy1Id0o2WlJSWEcxV19RVVpKR2dXSkNCWDY4cncxU09JR3ROdHpjYVNmaW1mM3h2eTRESUd5cFlxNFJRQ0NRMk0wMDhUZG02QUlhbV8zU1hWalpyenRaV2NqSnpqeGkwWXNsMW9RQTVySjlJVFhxdEFVblBzWTFLLWtnS2Fyc0gzVGM4cWc2dTBZTEkxb0lObEZfVTdfRFlwMjVnMjZPTFFORlpjZF9oV0tHV0pNWktFS2NWZ05VSUtvM19LM0JZRzNDY0dpY3JKenV2OA?oc=5",
+   "date": "2026-12-24T01:59:37.000Z",
+   "source": "TIKR.com",
+   "origin": "Deal search: fuel cells and e-fuels (DE)",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
+   "title": "ANALYSIS | More than 4GW of large-scale green hydrogen projects are due to begin operations in 2027",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTy1YdzRxT2V3LThka1RXaWdCbkd5TG5iWmpENW91UDN0ZExJQndtV29OZUVUX0IwX09XUXd3TlI1Wl94TmZOUlpiOEMyVzl6ZVpPakFWVnBDT0YzTlZybzRIOEE2Rzl1Rm14bFlFWUNEdVZaaUNZZTNISHR5N1BYcmRmMjZpV3lYTml1SmY3YmVabGZBaDNnMjM5Y3dzYjlLSFEtSE40UWVUWkoyekppZHlmT0pZdTBzaURtMXJ0LXJGRWdjM05qWGxEbnJEZGVBbV9KaU9kN3pwQ1NwWVU0TERVUlRuMVE?oc=5",
+   "date": "2026-12-23T23:15:00.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 10
+  },
   {
    "title": "New Solar Panels Leave The Electrolyzer, Take The Green Hydrogen",
    "lang": "en",
@@ -143,6 +185,7 @@
   },
   {
    "title": "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
+   "titleEn": "The EU wants to ban PFAS – what does this mean for electrolyzers, batteries and chips?",
    "lang": "de",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM18zemlkTjVTb0xlNTJUOXVFR0o5V19ZRncyUnNKZXYxYlJFeVZDR2JyZzRlSTU0MEl2bld4S3dYV1laeExlamxGZE50YnZWS0pkN0xEZ1NsT0cxdlBhQ2Q0TzJXbFlRUVlsZnZXZ2RSd2ZzSVN5dDlSU0NKSUtNMVo1MC1BZTdvcTE3QVJCNER5NVFNcU5tTjA5NTJYR05mSXJzdkRzYy1NRVdUc2F6MzM2c3R5clZoSUtURUJISUVXUHBxWDQ0?oc=5",
@@ -199,6 +242,7 @@
   },
   {
    "title": "Wasserstoff: Bund fördert Offshore-H2-Erzeugung mit 37,8 Millionen Euro",
+   "titleEn": "Hydrogen: Federal government to fund offshore H2 production with €37.8 million",
    "lang": "de",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFlTSjM4UXkwZjQ1TV93aWlQS3ZqbWdyVnNJT2dJTzNjV1dPNzlOekZ2ekg4T0xKdkVmc2s4aGlaNlRyc1NHVVJnc2lScndpcVJzQUo0N2xvMUdEOUJuWmJqSzBYd3o4LU5JSTQ0cElpcFgwZTBNWXhUbzZtTnB3UkdueXlQRXhpaGlmd3ZwS25kXzRZQlFHaXo0ODUzYWlNaTA5VldTZWJCUVYwNGE4UVdJNjJ5aWk1XzRoQnB5eW40Rm9BU09J?oc=5",
@@ -213,6 +257,7 @@
   },
   {
    "title": "Wasserstoff: Thüga Energie erhält Förderzusagen für zwei Elektrolyseure",
+   "titleEn": "Hydrogen: Thüga Energie receives funding commitments for two electrolyzers",
    "lang": "de",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdllacUdrODJ1SWFNSkpiWE5tN3UyREpHRmRXQUFoSUNDWjh1NVRjNng4TjE4cHlXVEJ1WnJBN25mRzlrM1lsT1NaVmxlVnU1dEpWUFdMaFBfUl80Ull5amZyTWR1N1paaFUyVEtlaDg5Q0xuZHdnWmRVS0c1WkFWX1dCZ09Wa3NGV0Z0ZjhhcGxxMVpBa0hRVE1GNE5ITWlxTDVrQ09yWHdPRk90RXMwNzlVN096d1BCaXlIdnJsNVVJaVdaR0d3ekg0Yw?oc=5",
@@ -266,20 +311,6 @@
    "region": "Global",
    "market": "other",
    "score": 6
-  },
-  {
-   "title": "ANALYSIS | More than 4GW of large-scale green hydrogen projects are due to begin operations in 2027",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTy1YdzRxT2V3LThka1RXaWdCbkd5TG5iWmpENW91UDN0ZExJQndtV29OZUVUX0IwX09XUXd3TlI1Wl94TmZOUlpiOEMyVzl6ZVpPakFWVnBDT0YzTlZybzRIOEE2Rzl1Rm14bFlFWUNEdVZaaUNZZTNISHR5N1BYcmRmMjZpV3lYTml1SmY3YmVabGZBaDNnMjM5Y3dzYjlLSFEtSE40UWVUWkoyekppZHlmT0pZdTBzaURtMXJ0LXJGRWdjM05qWGxEbnJEZGVBbV9KaU9kN3pwQ1NwWVU0TERVUlRuMVE?oc=5",
-   "date": "2026-12-23T11:23:49.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Global",
-   "market": "other",
-   "score": 10
   },
   {
    "title": "India Moves Towards Green Ammonia Production with USD 3.6 Billion ACME Project",
@@ -849,7 +880,7 @@
    "title": "Plug Power Secures 15 MW Electrolyzer Agreement for First",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNV1JvQ1k0M2ZEUm14WVp5ekViUEY3VFVobF9yWFhuWkhKbzNLU1gtWkFjaHlfZVJoUHdDMnVXTGxkbWFZWnJIdXpVTVhnYXBNcjA1QVBSSl9SR1pOVGFFR2s4eF9zdVZqUEFKS05CSXVkTWRnZTRfLTFYOUhGdVRXVlNCdXptd1hFQkNMbWRpbXN6Q1l4a3h2NW4yYzMzSVBJZHI4TG9NLUVlTm9yWWlOTGJneXJhcWVwUWx0cGQtdEptaWl3Y0RmVGtlU2otU3psdmhpNGlXalphUGhXUTNxZFJfamliY3B4UDVnYjZ6VUdZeGE3c1FVN3RxR2xoZ2dsNFF2UmdvclY4b2VtRHR0YlVQMWFHQnZ6WWYzSFRn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONVg2c0NBVnk5akNER3BPV2VMRmx1SjNsUUswNXZweVQ3Y1l4THJHcmZqUEhrcU9EbjBoUjRDMlJvelVvYTdFOXA0LTdjUThiOUxDSHZ5Y0lKMUkxYXE1aUt3cWg0Z3JMZXBPY1R4T2ptQjY3NlZveDdzWldRYTg1Uzk2cDVwSGNwaEpyT196eV94QVRHQmhCZVJIMEIwUDZDblN5SUI3S1ZCU29rMGtVelc5bFpzaEF5SUFCM1FBNWFZNzVhNHh1c1EwLUE1VFdhMjlKREdtSmxJekNfVE5abUdFcXh6eUZiYWdHNUc4NWdiazdwYmlnRC1jX2N3Q2Utem5HNFluQlAyMWktN0pWSVNoNlRlR2hlRGk1QU8yRzNxdw?oc=5",
    "date": "2026-12-22T12:00:00.000Z",
    "source": "GlobeNewswire",
    "origin": "Deal search: final investment decisions",
@@ -1181,6 +1212,20 @@
    "topic": "Investments & FIDs",
    "region": "Global",
    "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Veer Norway Secures Enova Funding for Two Hydrogen-Powered Bulk Carriers",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmh5ZFpJa2p4VXhNUmVZdllKWFMzamk4YktrVUxBUTQ5UEwzUDRkaW9FMENjU1BxU256bjFfY2JSNmVkcjdydS1TUm4wMGlUakczejRUaW14ZUt2SHdjRU84YU5DUTlpUTRkbFBmVDZuVjlSQW5rdkVnZUVZUEs1dWV3bmRfTGNEMjNhZklaOF85ZjlZQ3U3enoxOEVqeDVQay1HZHF1blJ6QVlYZmdsSXBrY0NObG9MY01B?oc=5",
+   "date": "2026-12-22T02:05:20.000Z",
+   "source": "Data Portuaria",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Nordics",
+   "market": "eu",
    "score": 5
   },
   {
@@ -8401,6 +8446,20 @@
    "score": 11
   },
   {
+   "title": "Hy2gen lands €140M EU grant for Danish green hydrogen plant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVDk1REJaVFQ0YnBSM3BtQjkwcmpOdE5Salc4SzlIcl9IRXh6U3lDV1k4V2Q5YXB2NXlLSUNyMC0yM1dYN2J4c0QwUkJhbkNaOUNXc2dlYnpvcXZaLUEyUlc2amZNNzN3cVJpU1pzOHVPdWo0WVFBQ2VnWFpPOS1vVnpUeG11ME9yTm9qNlpfWHk4WnBSQmk0?oc=5",
+   "date": "2026-12-04T13:08:30.000Z",
+   "source": "Dealroom",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Nordics",
+   "market": "core",
+   "score": 10
+  },
+  {
    "title": "Millionenförderung in den Sand gesetzt: Alle 14 Berliner Wasserstoff-Müllwagen außer Betrieb",
    "titleEn": "Millions in funding wasted: All 14 Berlin hydrogen garbage trucks out of service",
    "lang": "de",
@@ -8741,20 +8800,6 @@
    "region": "Benelux",
    "market": "core",
    "score": 11
-  },
-  {
-   "title": "Hy2gen lands €140M EU grant for Danish green hydrogen plant",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVDk1REJaVFQ0YnBSM3BtQjkwcmpOdE5Salc4SzlIcl9IRXh6U3lDV1k4V2Q5YXB2NXlLSUNyMC0yM1dYN2J4c0QwUkJhbkNaOUNXc2dlYnpvcXZaLUEyUlc2amZNNzN3cVJpU1pzOHVPdWo0WVFBQ2VnWFpPOS1vVnpUeG11ME9yTm9qNlpfWHk4WnBSQmk0?oc=5",
-   "date": "2026-12-03T20:43:49.000Z",
-   "source": "Dealroom",
-   "origin": "Deal search: large investments and funding",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Nordics",
-   "market": "core",
-   "score": 10
   },
   {
    "title": "HIF Global and Idemitsu Kosan sign deal to bring Chilean e-gasoline to Japan",
@@ -10242,6 +10287,7 @@
   },
   {
    "title": "Wasserstoff-Kernnetz: Emmericher Industrie prüft Anschlussmöglichkeiten",
+   "titleEn": "Hydrogen core network: Emmerich industry examines connection options",
    "lang": "de",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObW9kSnpMZ1Badk5paVVjbWJoOUphTTkxbTRtS2RfYUxBNFVURFdMemZhM3loOXBhWG1oZXRCN0MxUEZnYlFKV3FPczVnN21Ya0ZvNjlLaC05MXBXb1ZQYV92OFdhdUNhVDVZZG5LNXNNclNKSHpFMWtfbFFKeWdrMnFWN0VWejRnclJwWHQxWXJKdUtNN1hRek5nRm5uc1AtSnROSlpjcEU4REh0UFVNREwzam1JZw?oc=5",
@@ -12945,8 +12991,8 @@
   {
    "name": "Industrylinqs",
    "shown": 20,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 403"
   },
   {
    "name": "Hydrogen Tech World",
@@ -12993,8 +13039,8 @@
   {
    "name": "Gasworld",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 403"
   },
   {
    "name": "European Hydrogen Observatory",
@@ -13335,14 +13381,14 @@
   {
    "name": "Gas Infrastructure Europe",
    "shown": 0,
-   "status": "unreachable",
-   "error": "UND_ERR_SOCKET"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Gas for Climate",
    "shown": 0,
-   "status": "unreachable",
-   "error": "UND_ERR_SOCKET"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "GlobeNewswire (press releases)",
@@ -13886,13 +13932,13 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 105,
+   "shown": 106,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: cancellations and delays",
-   "shown": 40,
+   "shown": 41,
    "status": "ok",
    "error": ""
   },
@@ -13916,7 +13962,7 @@
   },
   {
    "name": "Deal search: fuel cells and e-fuels (DE)",
-   "shown": 12,
+   "shown": 13,
    "status": "ok",
    "error": ""
   },
