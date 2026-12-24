@@ -1,6 +1,34 @@
 {
- "generatedAt": "2026-12-24T15:40:11.207Z",
+ "generatedAt": "2026-12-24T21:15:55.603Z",
  "articles": [
+  {
+   "title": "Germany’s CHP Reform Is a Warning for Its Hydrogen Plans",
+   "lang": "en",
+   "summary": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules that make that market look much smaller. The government describes its December 16 proposal as supporting new CHP when renewables cannot meet electricity and ...",
+   "link": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/",
+   "date": "2026-12-24T16:31:37.000Z",
+   "source": "CleanTechnica",
+   "origin": "CleanTechnica",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Germany",
+   "market": "core",
+   "score": 6
+  },
+  {
+   "title": "Plug Power signs 15 MW electrolyzer deal for UK’s 200 MW Trafford green hydrogen project",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbGxKVDBCUGpBSk50MEZ1TVBMaDZManN5NVBJWDN1TjV5dmRMZVMyQmhvUmF1Y002LXdiMHZBWXdHdGJWMXRSOEU0bTlOLVVRb1lBcjVmWFdOR3RpWnpJYjRCazFtS2wxektWdkY4WjAzNmJKMTN4TDJjTDhFVnY5dEZfVDJPT1AyWXhrdGpxTHAyUDNzOWdscnZNeElFcWdFNVhLZkJSeXJwQTlOM3dJZ2hEbkl2b0xsbDB2Xy1TbEtGTGUyY0tma1BseGpvN1RxNTlZ0gHaAUFVX3lxTE9VaVhhczNrU1BvTmJkSmRiS05fQm4zRlpSYlp3S0R1VDRRWDVUeFYtT0VWbjBrS0lIRHNYTGdhSDNUTE80bFpIRXNUc1YyQVFzdkEwSldoV0duTEJhQU5VOUJCVDE1WElPVWkyUHpDRGRwZVdWeXdCYVB5Snh4S2hpQV91Vmk5R2FlQ3BUXzBrZ1pCTXhDd2VDNEhPNGs3Yy0tLUVBUXpjbmJPTHlOb1NNdWg4R2NYOHlpWFBuS1JweTBzbVR4UHJlSE9BeFlGS1hKd1FSZE54Ny1n?oc=5",
+   "date": "2026-12-24T13:34:53.000Z",
+   "source": "Indian Chemical News",
+   "origin": "Deal search: final investment decisions",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "UK & Ireland",
+   "market": "core",
+   "score": 11
+  },
   {
    "title": "Hy24 Exits ATOME Green Hydrogen and Ammonia Project Deal",
    "lang": "en",
@@ -7820,6 +7848,20 @@
    "score": 8
   },
   {
+   "title": "Indian Oil approves $1.8bn green ammonia, petrochemical projects",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGZnVjN3U1l6S2g2bTNqMG10X3hYZHpJemNyWG1sa3dDM1g0N2tiMHE1TFlYWnczLWlINnphbGR5d2dxUk5YTjBnTHc1TTE1X3ozU0dyMFRkbXpKemhxOEh2M2g2UzZXQm5nRjFMREJGZnFrZ3o4S3ItMDE1NUlJTTlQM0xXcjI4TWpYUUlkWkJxX3M2X1p0ajFzOVQzcVBRejVqbFFsd3BnSnh2QmlF?oc=5",
+   "date": "2026-12-07T08:00:00.000Z",
+   "source": "gasworld",
+   "origin": "Deal search: final investment decisions",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 8
+  },
+  {
    "title": "IOC Approves $1.8 Billion Green Ammonia and Petrochemical Projects",
    "lang": "en",
    "summary": "",
@@ -7830,20 +7872,6 @@
    "image": "",
    "topic": "Ammonia & e-Fuels",
    "region": "Global",
-   "market": "other",
-   "score": 8
-  },
-  {
-   "title": "Indian Oil approves $1.8bn green ammonia, petrochemical projects",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGZnVjN3U1l6S2g2bTNqMG10X3hYZHpJemNyWG1sa3dDM1g0N2tiMHE1TFlYWnczLWlINnphbGR5d2dxUk5YTjBnTHc1TTE1X3ozU0dyMFRkbXpKemhxOEh2M2g2UzZXQm5nRjFMREJGZnFrZ3o4S3ItMDE1NUlJTTlQM0xXcjI4TWpYUUlkWkJxX3M2X1p0ajFzOVQzcVBRejVqbFFsd3BnSnh2QmlF?oc=5",
-   "date": "2026-12-07T08:00:00.000Z",
-   "source": "gasworld",
-   "origin": "Deal search: refineries and industry",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Asia-Pacific",
    "market": "other",
    "score": 8
   },
@@ -9479,20 +9507,6 @@
    "score": 5
   },
   {
-   "title": "Australia adds loan backing to Orica’s 50MW NSW green hydrogen hub",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkpNNHpYVExjbUJiVU54TkVUWFBjU3RnZnBVWVl0ZGE3SWJuTzhhWW0wYTU2SjB1dEZFaFBXRXJ5S216NTJzZ0xYUjQ4UXlBUE9QMjI2cXktNTctRW1hbFdEcmFpXzB2Zk1GNmYzU2hJM01fLUdJWFdsdnVpOXNXRWdJdXFnWWRJM1lReDRFaDVMaHNvaUpoc1g0QncyVmgyNUhhVVNlcjh2cE5KUzlsaE0xSQ?oc=5",
-   "date": "2026-12-03T08:00:00.000Z",
-   "source": "gasworld",
-   "origin": "Deal search: final investment decisions",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 5
-  },
-  {
    "title": "Nel: Wettbewerber schlittert in die Pleite – drohen jetzt weitere Insolvenzen im Wasserstoff-Sektor?",
    "titleEn": "Nel: Competitor slides into bankruptcy – are further insolvencies now looming in the hydrogen sector?",
    "lang": "de",
@@ -9505,6 +9519,20 @@
    "topic": "Other Hydrogen News",
    "region": "Germany",
    "market": "core",
+   "score": 5
+  },
+  {
+   "title": "Australia adds loan backing to Orica’s 50MW NSW green hydrogen hub",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkpNNHpYVExjbUJiVU54TkVUWFBjU3RnZnBVWVl0ZGE3SWJuTzhhWW0wYTU2SjB1dEZFaFBXRXJ5S216NTJzZ0xYUjQ4UXlBUE9QMjI2cXktNTctRW1hbFdEcmFpXzB2Zk1GNmYzU2hJM01fLUdJWFdsdnVpOXNXRWdJdXFnWWRJM1lReDRFaDVMaHNvaUpoc1g0QncyVmgyNUhhVVNlcjh2cE5KUzlsaE0xSQ?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "source": "gasworld",
+   "origin": "Deal search: final investment decisions",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Asia-Pacific",
+   "market": "other",
    "score": 5
   },
   {
@@ -13117,8 +13145,8 @@
   {
    "name": "Industrylinqs",
    "shown": 22,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 403"
   },
   {
    "name": "Hydrogen Tech World",
@@ -13135,8 +13163,8 @@
   {
    "name": "Hydrogen Central",
    "shown": 17,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Hydrogen Europe",
@@ -13165,14 +13193,14 @@
   {
    "name": "Gasworld",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 403"
   },
   {
    "name": "European Hydrogen Observatory",
    "shown": 0,
-   "status": "unreachable",
-   "error": "ECONNRESET"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Clean Energy Wire",
@@ -13278,7 +13306,7 @@
   },
   {
    "name": "CleanTechnica",
-   "shown": 9,
+   "shown": 10,
    "status": "ok",
    "error": ""
   },
@@ -13375,14 +13403,14 @@
   {
    "name": "Bioenergy International",
    "shown": 6,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Green Air News",
    "shown": 0,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "gCaptain",
@@ -13393,8 +13421,8 @@
   {
    "name": "Splash247",
    "shown": 3,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Euractiv",
@@ -13507,14 +13535,14 @@
   {
    "name": "Gas Infrastructure Europe",
    "shown": 0,
-   "status": "unreachable",
-   "error": "UND_ERR_SOCKET"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Gas for Climate",
    "shown": 0,
-   "status": "unreachable",
-   "error": "UND_ERR_SOCKET"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "GlobeNewswire (press releases)",
@@ -14034,7 +14062,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 41,
+   "shown": 43,
    "status": "ok",
    "error": ""
   },
@@ -14046,7 +14074,7 @@
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 41,
+   "shown": 40,
    "status": "ok",
    "error": ""
   },
@@ -14089,8 +14117,8 @@
   {
    "name": "Deal search: fuel cells and e-fuels (DE)",
    "shown": 13,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 429"
   },
   {
    "name": "Deal search: Netherlands (NL)",
