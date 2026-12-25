@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-25T15:41:00.982Z",
+ "generatedAt": "2026-12-25T21:17:44.726Z",
  "articles": [
   {
    "title": "ACME green ammonia project shift: Anbumani flays TN govt over loss of investment",
    "lang": "en",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTmZ0YURCdzVodkwtdjRITFo3alBNSjJ3UW1aNGt5Zkg5eEJHNkJLd3BWRElwOXItaVc0SnZxYXVGdENsRXJlWFVDZWFYdFdfcU1hR1MtN0Eyb3ptTkw4NWhvTDJISXRxeWN5YldwcEVYblE5NXpFNGVoRVJac053Qk8taWQxSHN5b0NPdmJ4a3RBUHZXZ1BpMWVOOWU2ZktQY3ZFTHkzUU9CVFkwTVBnMjBrZzJCa3M5T0NVMnNJOUxfNmV4RllFMHgzMGdXNlZnV1pWOGdJYzBYWGZULTdYWVZXZ0VVS3o0MVc00gHwAUFVX3lxTE10bDZMdDVFZTJTSEFfNGwwTWMySWplVXJQY0NveEprWDlQVFNCTmxLU25fMk0zeVZqQ1FndUZDaFFWekx6eWlWVkU0UEJWTXNxNnJuTUFOVlF2YlVGempWUk1YTHNJZF90YW9GSTdNRzVkQzJ4bmdsWjN4RHRVRDRfZkZ2LUdIQkpNZklmODZ3TzRCdTJlNzBjM1BKVjZ2djZYWUxHMmJBWllPQ1pMOXRPcUVOeHFsbGE3YzQyNHA5aTV0dTRsQWlvN19USnZSUW5nMTZ1WlBTa2UwNFlLMmZPdldmS2xJbUtvTU1YS0pScQ?oc=5",
-   "date": "2026-12-25T13:30:00.000Z",
+   "date": "2026-12-25T13:31:55.000Z",
    "source": "ET Manufacturing",
    "origin": "Deal search: refineries and industry",
    "image": "",
@@ -599,7 +599,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdG5CaWw1ZXRyay1qWjdfSGlKdHVtdGFyN3dlY2E1Q2FUTlItVDhsM1FzRXpFQk9oR1hGQjZQTGFUUW9rM1V2bDV6TmtvcWVfMlZqRUFTMzRBWE52cmtSenRMb1RUaWVRVTZNOGxUS3dJZzNpYm1NYlV3QjU5aWpmQ2VPbnFtZnAyMmZLbEROQWRERmJ6a2ZwRnVhYXRlRkZrZzZIN2VZeVVheGJ1cTdTRi1uU0ljU2FaaktWMTAyYXNIWGRxMHctLTAtUmZtNGREWEY2SHQzcUxSQ1BUVmp4bUFZd0c1R2VmVGJhbDJuczlvNm40M1RiMGI5Y1NBRnhqbk13LXg3aXNNQmPSAZICQVVfeXFMTmlQXzBpZk1vS1FNOGVkeFFYd3ZaVUIxR2ZXalZOZWRKWGM4SFhqbUtxSmJ4SWtBT3c1OGVZUFZGVTNCMW14TUJqWGdzeldYczl0dTlnbGJqcHQ1TGR1ZWMzUktOSDEtTmFtaDJSVHBTR25keEJ4YVF3TElSNEd1Y1N5LXVYOFU2clRRSDVLbm1STUQxa3g4eGhCbnR3aEMwNUZ6UXlqN1FNRGdneHZ1TGJMV203dlNnVFExekRsdEZrN3JXaEhJcmlXYkU3Ni1XTXYwZnNGc1NRMk9KLXpFbE02QnBDRng2T2dXLWlyUWlRRTBxcjNCb3lpRFJvTzNVdGE1WGVLMzNlZjJnN1p3LWFmUQ?oc=5",
    "date": "2026-12-23T11:44:49.000Z",
    "source": "BusinessLine",
-   "origin": "Deal search: cancellations and delays",
+   "origin": "Deal search: refineries and industry",
    "image": "",
    "topic": "Infrastructure & Storage",
    "region": "Global",
@@ -5099,6 +5099,20 @@
    "region": "Global",
    "market": "other",
    "score": 7
+  },
+  {
+   "title": "South Korea's SGC Engineering to Sell Sclontech for approximately $38.4 Million, Refocusing on Semiconductor and Hydrogen EPC",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XUU5pbURUWnRnZzdMWVJCYXN1WGxWR1M0NWU3TjdPQ0pjQncwNW1Cdzc1V2xpZkFYTkJ5ejBKcm9DeTZHd3JxejFRYnhSeHRsN2FSYXhYZU1CaHVrdE1JU3BjSlh2dzRhc2pPTUFLZWFpTkY4clE?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "source": "BigGo Finance",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 5
   },
   {
    "title": "SpaceX-Brennstoffzellenauftrag: Bloom Energy winkt bis zu 14 Milliarden Dollar",
@@ -10594,20 +10608,6 @@
    "score": 5
   },
   {
-   "title": "EU approves €5.5bn Finnish state aid scheme to subsidise industrial decarbonisation, including the use of hydrogen",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaWVTQjU1eGR5V2FnVjJWTnJwRTJiVTBCTHkySnlyXzNhWDFJQXViS0g2N3V5bW5MQ3M2QXhiT2RwVGFuOEVhdllybjA5djJFQVdpZldCS0xFVkY1R1Nzb1FzSFFRRWEwdGNKaFdaeUR6MGlxQzNVWHJmUEctV25VRXI2N0UyREdsMFF0UnhnaFRkZXJHTGg0YW82dkhLNU9fUnVNcXhaQ2IxVTQ4dkg4Rk9tTWM0RzVUOGsyeXFEZTI5eXlySjJ0aFNWTEhGZDV5Y3RyY25KRHVhV0JHRU1KSFpDZ0dqRTNjVm9zVC1WVzY1bk9ia3c?oc=5",
-   "date": "2026-12-01T08:00:00.000Z",
-   "source": "Hydrogen Insight",
-   "origin": "Hydrogen Insight",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Nordics",
-   "market": "eu",
-   "score": 10
-  },
-  {
    "title": "EU Approves 5.5 Billion Euro Finnish Hydrogen Tax Credit",
    "lang": "en",
    "summary": "",
@@ -10615,6 +10615,20 @@
    "date": "2026-12-01T08:00:00.000Z",
    "source": "Fuel Cells Works",
    "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Nordics",
+   "market": "eu",
+   "score": 10
+  },
+  {
+   "title": "EU approves €5.5bn Finnish state aid scheme to subsidise industrial decarbonisation, including the use of hydrogen",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaWVTQjU1eGR5V2FnVjJWTnJwRTJiVTBCTHkySnlyXzNhWDFJQXViS0g2N3V5bW5MQ3M2QXhiT2RwVGFuOEVhdllybjA5djJFQVdpZldCS0xFVkY1R1Nzb1FzSFFRRWEwdGNKaFdaeUR6MGlxQzNVWHJmUEctV25VRXI2N0UyREdsMFF0UnhnaFRkZXJHTGg0YW82dkhLNU9fUnVNcXhaQ2IxVTQ4dkg4Rk9tTWM0RzVUOGsyeXFEZTI5eXlySjJ0aFNWTEhGZDV5Y3RyY25KRHVhV0JHRU1KSFpDZ0dqRTNjVm9zVC1WVzY1bk9ia3c?oc=5",
+   "date": "2026-12-01T08:00:00.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Nordics",
@@ -11682,7 +11696,7 @@
   {
    "title": "The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant",
    "lang": "en",
-   "summary": "BP and Iberdrola have started operations at their 25 MW green hydrogen plant at BP’s Castellón refinery, which supplies fuels to customers in Spain and across Europe. The facility, currently... The post The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant appeared first on pv maga",
+   "summary": "In other news, Australia and Germany are exploring hydrogen-based aviation, while Envision Energy and Greensteel Australia are considering a 400 MW green hydrogen system for low-carbon steelmaking. The post The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant appeared first on pv ",
    "link": "https://www.pv-magazine.com/2026/11/27/the-hydrogen-stream-bp-iberdrola-start-operations-at-spains-largest-green-hydrogen-plant/",
    "date": "2026-11-27T13:38:42.000Z",
    "source": "pv magazine",
@@ -11690,7 +11704,7 @@
    "image": "",
    "topic": "Steel & Industry",
    "region": "Other Europe",
-   "market": "eu",
+   "market": "core",
    "score": 8
   },
   {
@@ -13701,7 +13715,7 @@
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 39,
+   "shown": 40,
    "status": "ok",
    "error": ""
   },
@@ -13713,13 +13727,13 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 108,
+   "shown": 109,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: cancellations and delays",
-   "shown": 42,
+   "shown": 41,
    "status": "ok",
    "error": ""
   },
