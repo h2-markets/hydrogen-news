@@ -1,6 +1,62 @@
 {
- "generatedAt": "2026-12-26T14:52:45.160Z",
+ "generatedAt": "2026-12-26T20:06:09.910Z",
  "articles": [
+  {
+   "title": "Plug Power wins 15 MW electrolyzer deal for UK Trafford hydrogen project",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGltQ3Zqcm1fQTVRWVFHS3lXeTdNdi1JclY3NWRKVXMyekU1UWprWmN3SWtvWERSZ2F1YWc3d3NVRURCaTdnZC1CT0JPc25XNWp0SWNzWExLTXhBQWhlWDFqMmhWc2w0eWNzTzdUNnFGV09pbDVELW5BU3hVelcxeW9KZXY5eXlCTzJUSVBBZFlKUTIxNjFNWmczQVduSHZSdDROb1p6cjZSWnB1cERYUGUwekYxUmJuR28xVmtiY2dhSXM?oc=5",
+   "date": "2026-12-26T16:28:54.000Z",
+   "source": "Investing.com",
+   "origin": "Investing.com",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "UK & Ireland",
+   "market": "core",
+   "score": 9
+  },
+  {
+   "title": "Bloom Energy’s Fremont plant expansion could lift capacity toward 5 GW",
+   "lang": "en",
+   "summary": "Bloom Energy is expanding its Fremont, California manufacturing site, with its filing confirming a plan to increase annual capacity from about 1 GW to 2 GW by the end of 2026. Industrial Info Resources separately reports a three-stage program that could take the site to about 5 GW and cost roughly $250 million, but tho",
+   "link": "https://hydrogenfuelnews.com/hydrogen-fuel-cell-news-bloom-energy-s-fremont-plant-expansion-could-lift-capaci/8577375/",
+   "date": "2026-12-26T02:04:32.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798297356595.jpeg",
+   "topic": "Production & Technology",
+   "region": "North America",
+   "market": "other",
+   "score": 12
+  },
+  {
+   "title": "hydrogen storage pilot in Bavaria tests solar power, batteries and fuel cells at zerokWh",
+   "lang": "en",
+   "summary": "Valentin Maier Bauingenieure AG, Solariance GmbH and Malum GmbH have built the zerokWh pilot in Höchstadt an der Aisch, where a three-storey residential and business building is testing solar-to-hydrogen storage. The Bavarian state government says the system combines photovoltaics, a battery, an electrolyser, hydrogen ",
+   "link": "https://hydrogenfuelnews.com/hydrogen-storage-pilot-in-bavaria-tests-solar-power-batteries-and-fuel-cells-at-/8577374/",
+   "date": "2026-12-26T02:02:51.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798297577056.jpeg",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 4
+  },
+  {
+   "title": "Hydrogen infrastructure takes shape as OGE advances North Sea–Ruhr Link III",
+   "lang": "en",
+   "summary": "OGE is advancing North Sea–Ruhr Link III, a planned 122-kilometre hydrogen pipeline from Bunde to Wettringen. The company says construction has begun on the Lower Saxony section, with first pipes already lowered into place. The project sits within Germany’s approved hydrogen core network and is intended to connect supp",
+   "link": "https://hydrogenfuelnews.com/hydrogen-infrastructure-takes-shape-as-oge-advances-north-sea-ruhr-link-iii/8577372/",
+   "date": "2026-12-26T02:02:20.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798297453375.jpeg",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 4
+  },
   {
    "title": "ACME green ammonia project shift: Anbumani flays TN govt over loss of investment",
    "lang": "en",
@@ -13,6 +69,34 @@
    "topic": "Ammonia & e-Fuels",
    "region": "Global",
    "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Evonik signs renewable hydrogen supply deal for Rheinfelden site as 5 MW electrolyzer is planned",
+   "lang": "en",
+   "summary": "Evonik has signed a ten-year renewable hydrogen supply agreement with GH2 Rheinfelden for its Rheinfelden production site, with a planned 5 MW electrolyzer expected to begin supplying about 220 metric tons of hydrogen a year from late 2027. The project, supported by about EUR 1.3 million from Baden-Württemberg, is stru",
+   "link": "https://hydrogenfuelnews.com/evonik-signs-renewable-hydrogen-supply-deal-for-rheinfelden-site-as-5-mw-electro/8577370/",
+   "date": "2026-12-25T13:02:31.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798203750990.jpeg",
+   "topic": "Offtake & Supply",
+   "region": "Global",
+   "market": "other",
+   "score": 16
+  },
+  {
+   "title": "Hydrogen News from Norway: Enova Keeps Maritime Vessel Support Active as Road Refuelling Aid Ends",
+   "lang": "en",
+   "summary": "Norway’s Enova SF is keeping its hydrogen vessel support programme active, offering competitive grants for new hydrogen-fuelled ships and conversions even as a separate heavy-duty road refuelling scheme has been discontinued.",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-from-norway-enova-keeps-maritime-vessel-support-active-as-road-ref/8577369/",
+   "date": "2026-12-25T13:02:17.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798203736426.jpeg",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Nordics",
+   "market": "eu",
    "score": 5
   },
   {
@@ -58,19 +142,32 @@
    "score": 9
   },
   {
-   "title": "De Nora liefert Zellen für Repsols 150-MW-Elektrolyseur in Tarragona",
-   "titleEn": "De Nora supplies cells for Repsol's 150 MW electrolyzer in Tarragona",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEw5RGtieXdjZktnVHNYVWpPR1hQX2FHTmxTUEU3LWxKaUotajZFQkVQVWRiTm9sb2Q2bW9ET0IwNWd5bGJhU2lDS1ZQQjhuQnF4bHhpT3Q5Q20ydE93V0tIMDU0d0ZzZDhhUnFkX0RncXBWZ05GcGNIMlA2OUdfNl8wUUliUWs3cXc3N0FGVXpETS0ycVlNTi05cw?oc=5",
-   "date": "2026-12-24T19:05:27.000Z",
-   "source": "energynews.pro",
-   "origin": "Deal search: fuel cells and e-fuels (DE)",
-   "image": "",
+   "title": "thyssenkrupp nucera’s green hydrogen orders jump, but losses deepen",
+   "lang": "en",
+   "summary": "thyssenkrupp nucera reported a €146 million net loss and €139 million group EBIT loss in its latest full-year results, even as Green Hydrogen order intake rose from €26 million to €196 million, largely on the back of Moeve’s 300 MW Onuba electrolyzer order.",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-thyssenkrupp-nucera-s-green-hydrogen-orders-jump-but-losses-deepen/8577368/",
+   "date": "2026-12-25T00:04:38.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798157077811.jpeg",
    "topic": "Production & Technology",
-   "region": "Germany",
-   "market": "core",
-   "score": 9
+   "region": "Global",
+   "market": "other",
+   "score": 14
+  },
+  {
+   "title": "Chbika stays in study mode as TE H2, TotalEnergies and partners advance Morocco green hydrogen news",
+   "lang": "en",
+   "summary": "TE H2, TotalEnergies, CIP and A.P. Møller Capital are still developing the proposed Chbika green hydrogen and ammonia project in Morocco, with the government saying the preliminary phase of Chbika 1 is complete and advanced studies are next. The announced concept targets 1 GW of solar and wind power and 200,000 tonnes ",
+   "link": "https://hydrogenfuelnews.com/chbika-stays-in-study-mode-as-te-h2-totalenergies-and-partners-advance-morocco-g/8577366/",
+   "date": "2026-12-25T00:04:10.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798298052955.jpeg",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Africa",
+   "market": "other",
+   "score": 5
   },
   {
    "title": "De Nora to supply cells for Repsol's 150 MW Tarragona electrolyzer",
@@ -84,6 +181,21 @@
    "topic": "Production & Technology",
    "region": "Global",
    "market": "other",
+   "score": 9
+  },
+  {
+   "title": "De Nora liefert Zellen für Repsols 150-MW-Elektrolyseur in Tarragona",
+   "titleEn": "De Nora supplies cells for Repsol's 150 MW electrolyzer in Tarragona",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEw5RGtieXdjZktnVHNYVWpPR1hQX2FHTmxTUEU3LWxKaUotajZFQkVQVWRiTm9sb2Q2bW9ET0IwNWd5bGJhU2lDS1ZQQjhuQnF4bHhpT3Q5Q20ydE93V0tIMDU0d0ZzZDhhUnFkX0RncXBWZ05GcGNIMlA2OUdfNl8wUUliUWs3cXc3N0FGVXpETS0ycVlNTi05cw?oc=5",
+   "date": "2026-12-24T19:05:27.000Z",
+   "source": "energynews.pro",
+   "origin": "Deal search: fuel cells and e-fuels (DE)",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
    "score": 9
   },
   {
@@ -239,6 +351,34 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 6
+  },
+  {
+   "title": "Next Hydrogen and IEPS map out Brooks Newell electrolyzer project in Alberta",
+   "lang": "en",
+   "summary": "Next Hydrogen Solutions and IEPS have signed a three-year MOU to co-develop green hydrogen projects in Alberta, starting with the Brooks Newell Hydrogen Hub, where IEPS has pre-selected Next Hydrogen’s containerized modular electrolyzers. The plan calls for phased 3–6 MW electrolysis capacity and a late-2027 final inve",
+   "link": "https://hydrogenfuelnews.com/hydrogen-news-next-hydrogen-and-ieps-map-out-brooks-newell-electrolyzer-project-/8577363/",
+   "date": "2026-12-24T11:02:40.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798298196616.jpeg",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 13
+  },
+  {
+   "title": "Hydrogen fuel cells and data centers: FuelCell Energy reports weaker fiscal 2026 results while Fit Energy deliveries begin",
+   "lang": "en",
+   "summary": "FuelCell Energy reported fiscal-year revenue of $151.8 million and a wider operating loss of $202.0 million, while saying it has begun deliveries to Fit Energy for a phased data-center fuel-cell project.",
+   "link": "https://hydrogenfuelnews.com/hydrogen-fuel-cells-and-data-centers-fuelcell-energy-reports-weaker-fiscal-2026-/8577362/",
+   "date": "2026-12-24T11:02:28.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Hydrogen Fuel News",
+   "image": "https://media.verna.one/images/resized-1798110147606.jpeg",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 8
   },
   {
    "title": "Uniper Completes Sale of OPAL Pipeline Stake to Hy24",
@@ -775,20 +915,6 @@
    "region": "UK & Ireland",
    "market": "core",
    "score": 11
-  },
-  {
-   "title": "Plug Power wins 15 MW electrolyzer deal for UK Trafford hydrogen project",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGltQ3Zqcm1fQTVRWVFHS3lXeTdNdi1JclY3NWRKVXMyekU1UWprWmN3SWtvWERSZ2F1YWc3d3NVRURCaTdnZC1CT0JPc25XNWp0SWNzWExLTXhBQWhlWDFqMmhWc2w0eWNzTzdUNnFGV09pbDVELW5BU3hVelcxeW9KZXY5eXlCTzJUSVBBZFlKUTIxNjFNWmczQVduSHZSdDROb1p6cjZSWnB1cERYUGUwekYxUmJuR28xVmtiY2dhSXM?oc=5",
-   "date": "2026-12-23T00:12:21.000Z",
-   "source": "Investing.com",
-   "origin": "Investing.com",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "UK & Ireland",
-   "market": "core",
-   "score": 9
   },
   {
    "title": "ALCORE secures fresh $1 million government loan for aluminium waste-to-hydrogen fluoride project",
@@ -3084,7 +3210,7 @@
    "lang": "en",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQzVRSWIwdmREQkNMTS1NdGpmYWZVX0pWNG41VUtYOGpVc09iT0lEa0dXWUlIU3k1ck1zbE15Sm9IZWpKTnpsMW83T3BlWlF5SWhrVWxQNEUzV0EtaHNUTFd2ZXhtOTlpdXJNWm5rMGVSNE4wNjN1RVMyZE1tQ0Y5Z3ptM2F2WVFDVWZGUTgzNGNFcXA5d2U0VDJudW1WT2tCeG42RGN2ZXJPcHN2QjdVT1VsTHUyMThla29TVTZBWkJMUUlmT1BhVy1TbGY4OXh1TzB1Nzd2dEtSVWNPZXcwdFN6RQ?oc=5",
-   "date": "2026-12-17T07:55:00.000Z",
+   "date": "2026-12-17T08:00:00.000Z",
    "source": "Idéal Investisseur",
    "origin": "Deal search: project milestones",
    "image": "",
@@ -8130,20 +8256,6 @@
    "score": 4
   },
   {
-   "title": "ADNOC reaches financial close for mega-scale ammonia production plant",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVVaMTNiMFNfdjlsQ1F3dE0wdEhMVzlnaWlmSUZ2Wm83YnRacnZyZFpQeHI0MTNfZmh2ZmpGVVl2X3Y3STZEQTJaYl9OU0N0YVdDQS1TblBuaDRJMzhoRFI5T25xaUFrV0p3dlc1TEJITW80TUI2ZXRyRF9tdUlYcGtabDFJUjM3RkpiOUZIcDFPZV9DTzZHYnB4eVNOb1NLUG0wbW9EOS0?oc=5",
-   "date": "2026-12-07T08:00:00.000Z",
-   "source": "Ammonia Energy Association",
-   "origin": "Ammonia Energy Association",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 3
-  },
-  {
    "title": "Deel 4: LBC bouwt voort op bestaande ammoniakketens voor de import van groene waterstof",
    "titleEn": "Part 4: LBC builds on existing ammonia chains for the import of green hydrogen",
    "lang": "nl",
@@ -8156,6 +8268,20 @@
    "topic": "Ammonia & e-Fuels",
    "region": "Benelux",
    "market": "core",
+   "score": 3
+  },
+  {
+   "title": "ADNOC reaches financial close for mega-scale ammonia production plant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVVaMTNiMFNfdjlsQ1F3dE0wdEhMVzlnaWlmSUZ2Wm83YnRacnZyZFpQeHI0MTNfZmh2ZmpGVVl2X3Y3STZEQTJaYl9OU0N0YVdDQS1TblBuaDRJMzhoRFI5T25xaUFrV0p3dlc1TEJITW80TUI2ZXRyRF9tdUlYcGtabDFJUjM3RkpiOUZIcDFPZV9DTzZHYnB4eVNOb1NLUG0wbW9EOS0?oc=5",
+   "date": "2026-12-07T08:00:00.000Z",
+   "source": "Ammonia Energy Association",
+   "origin": "Ammonia Energy Association",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Global",
+   "market": "other",
    "score": 3
   },
   {
@@ -12190,7 +12316,7 @@
  "sources": [
   {
    "name": "Hydrogen Fuel News",
-   "shown": 42,
+   "shown": 51,
    "status": "ok",
    "error": ""
   },
