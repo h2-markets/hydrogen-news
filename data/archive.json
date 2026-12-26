@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-26T20:06:09.910Z",
+ "generatedAt": "2026-12-26T23:38:16.543Z",
  "articles": [
   {
    "title": "Plug Power wins 15 MW electrolyzer deal for UK Trafford hydrogen project",
    "lang": "en",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGltQ3Zqcm1fQTVRWVFHS3lXeTdNdi1JclY3NWRKVXMyekU1UWprWmN3SWtvWERSZ2F1YWc3d3NVRURCaTdnZC1CT0JPc25XNWp0SWNzWExLTXhBQWhlWDFqMmhWc2w0eWNzTzdUNnFGV09pbDVELW5BU3hVelcxeW9KZXY5eXlCTzJUSVBBZFlKUTIxNjFNWmczQVduSHZSdDROb1p6cjZSWnB1cERYUGUwekYxUmJuR28xVmtiY2dhSXM?oc=5",
-   "date": "2026-12-26T16:28:54.000Z",
+   "date": "2026-12-26T18:19:03.000Z",
    "source": "Investing.com",
    "origin": "Investing.com",
    "image": "",
@@ -6819,7 +6819,7 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXBIUjZ3NEFGd1BFekEyVHB4X3JOS29ZRXZXby1XWWJJd2dReUNPajd4WHRKdmpSa1pwb0ZFLTFPel8yMTEyLWE3WFAtenNfa2NDRkZhenpMUUlzRGVoay1nMXRGVDl3STkwa2dfTnJqTHRYT2UxUm5kVi0wUk5GVW80RUxHLTc1RVY2ZUFfaVUwRmtYcmllTHdfS2w?oc=5",
    "date": "2026-12-09T08:00:00.000Z",
    "source": "Quantum Commodity Intelligence",
-   "origin": "Deal search: eSAF and aviation fuel",
+   "origin": "Deal search: final investment decisions",
    "image": "",
    "topic": "Aviation & e-SAF",
    "region": "Global",
@@ -13246,7 +13246,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 42,
+   "shown": 43,
    "status": "ok",
    "error": ""
   },
@@ -13264,7 +13264,7 @@
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 26,
+   "shown": 25,
    "status": "ok",
    "error": ""
   },
