@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:17:17.921Z",
+ "generatedAt": "2026-12-27T20:38:13.342Z",
  "articles": [
   {
    "title": "Plug Power wins 15 MW electrolyzer deal for UK Trafford hydrogen project",
@@ -64,7 +64,7 @@
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTmZ0YURCdzVodkwtdjRITFo3alBNSjJ3UW1aNGt5Zkg5eEJHNkJLd3BWRElwOXItaVc0SnZxYXVGdENsRXJlWFVDZWFYdFdfcU1hR1MtN0Eyb3ptTkw4NWhvTDJISXRxeWN5YldwcEVYblE5NXpFNGVoRVJac053Qk8taWQxSHN5b0NPdmJ4a3RBUHZXZ1BpMWVOOWU2ZktQY3ZFTHkzUU9CVFkwTVBnMjBrZzJCa3M5T0NVMnNJOUxfNmV4RllFMHgzMGdXNlZnV1pWOGdJYzBYWGZULTdYWVZXZ0VVS3o0MVc00gHwAUFVX3lxTE10bDZMdDVFZTJTSEFfNGwwTWMySWplVXJQY0NveEprWDlQVFNCTmxLU25fMk0zeVZqQ1FndUZDaFFWekx6eWlWVkU0UEJWTXNxNnJuTUFOVlF2YlVGempWUk1YTHNJZF90YW9GSTdNRzVkQzJ4bmdsWjN4RHRVRDRfZkZ2LUdIQkpNZklmODZ3TzRCdTJlNzBjM1BKVjZ2djZYWUxHMmJBWllPQ1pMOXRPcUVOeHFsbGE3YzQyNHA5aTV0dTRsQWlvN19USnZSUW5nMTZ1WlBTa2UwNFlLMmZPdldmS2xJbUtvTU1YS0pScQ?oc=5",
    "date": "2026-12-25T13:31:55.000Z",
    "source": "ET Manufacturing",
-   "origin": "Deal search: refineries and industry",
+   "origin": "Deal search: project milestones",
    "image": "",
    "topic": "Ammonia & e-Fuels",
    "region": "Global",
@@ -1120,7 +1120,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVRSQnpJOTMwcTQ4S3JqeEs0ZWtyNkRDOE13SHJ6eHE3dDhOanhYUkprZm56QmMzN2RMT3kxcmZ0T3d5dFpjMXJKVmpvSkxmQ0xFSEJDYjRaQjZwaUZYdWlQS2R4RHNOTXZaTDJTcnYtVUMxQTdhU1hZdVVGOTV6NTNiS05fLUo0UzdKbzVJODVQdkNNc1dJWmx3Vkd4cFpOYTZhNg?oc=5",
    "date": "2026-12-22T15:52:05.000Z",
-   "source": "Energynews.pro",
+   "source": "energynews.pro",
    "origin": "Deal search: fuel cells and e-fuels (DE)",
    "image": "",
    "topic": "Investments & FIDs",
@@ -5357,7 +5357,7 @@
   {
    "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
    "lang": "en",
-   "summary": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. The post The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain appeared first on pv magazine Global .",
+   "summary": "...joint press release the US producer and the Spanish company specialising in the development and operation of industrial synthetic fuel projects. Germany’s Thyssenkrupp Nucera and Spain’s Repsol, in partnership with... The post The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain appeared first on",
    "link": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
    "date": "2026-12-12T10:00:00.000Z",
    "source": "pv magazine",
@@ -5366,7 +5366,7 @@
    "topic": "Production & Technology",
    "region": "Other Europe",
    "market": "core",
-   "score": 9
+   "score": 11
   },
   {
    "title": "Hazer raises $7.3m to take Kwinana hydrogen and graphite plant towards FID",
@@ -11727,8 +11727,8 @@
   {
    "name": "Hydrogen Central",
    "shown": 7,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Hydrogen Europe",
@@ -11967,14 +11967,14 @@
   {
    "name": "Bioenergy International",
    "shown": 5,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Green Air News",
    "shown": 0,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "gCaptain",
@@ -11985,8 +11985,8 @@
   {
    "name": "Splash247",
    "shown": 2,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Euractiv",
@@ -12638,7 +12638,7 @@
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 33,
+   "shown": 32,
    "status": "ok",
    "error": ""
   },
@@ -12692,7 +12692,7 @@
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 14,
+   "shown": 15,
    "status": "ok",
    "error": ""
   },
