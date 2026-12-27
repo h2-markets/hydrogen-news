@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:36:39.053Z",
+ "generatedAt": "2026-12-27T15:17:17.921Z",
  "articles": [
   {
    "title": "Plug Power wins 15 MW electrolyzer deal for UK Trafford hydrogen project",
@@ -734,10 +734,10 @@
   },
   {
    "title": "Wasserstoff: Bund fördert Offshore-H2-Erzeugung mit 37,8 Millionen Euro",
-   "titleEn": "Hydrogen: Federal government to fund offshore H₂ production with €37.8 million",
+   "titleEn": "Hydrogen: Federal government to fund offshore H2 production with €37.8 million",
    "lang": "de",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWDNnTkIwaVZha2dCeDk5cUpScnlUamhYaVZ1STg1TkhkQjE3NzdOaGZ6QnNpSTN0U1dUZ2hzT2VOalhURll3RWI3bUxTSmQ1Uk83YjFuMVM5cnUyR2k2WUo2aDZ0WnpCVE5LWUtpc1IzR3F1eTk4RnVGZnRQXzRFN1VpZW5IOUtSNHltUkpiOUtXN2FpU0hlRFlucWZuZy1ETExKSmZaR0kzdXVRbTJRYkh2LThMbmhEN29pZjFlWEV0QXprR0pRYUNXcw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONWpZbzVCTWJoYnVCUzAxVG1KcUFSMENmMExfYlFYLVNRU0M4Y21FUGZkOE5ua0ZCVWFHNU02ZjA2NFJFTllyOXNFY18xbEdCcWpKVThKSkxqTmwxR0N6Q2xMV3BiNnk0SHo0TG1Wa1dqbmF4UGJOaUJYc0V3SFMtd3lmQ1l6dGp0eHhrUHdZV0dybGUyVElGenBZWlY3TVFYRFNHZ0F2VlZmOEF2Rmg1d2NnMnBwaWE4YmdxclNQRlJ5QjA1SzlCWHEyT1c3TWM?oc=5",
    "date": "2026-12-23T13:39:00.000Z",
    "source": "Energie & Management",
    "origin": "Energie & Management",
@@ -1120,7 +1120,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVRSQnpJOTMwcTQ4S3JqeEs0ZWtyNkRDOE13SHJ6eHE3dDhOanhYUkprZm56QmMzN2RMT3kxcmZ0T3d5dFpjMXJKVmpvSkxmQ0xFSEJDYjRaQjZwaUZYdWlQS2R4RHNOTXZaTDJTcnYtVUMxQTdhU1hZdVVGOTV6NTNiS05fLUo0UzdKbzVJODVQdkNNc1dJWmx3Vkd4cFpOYTZhNg?oc=5",
    "date": "2026-12-22T15:52:05.000Z",
-   "source": "energynews.pro",
+   "source": "Energynews.pro",
    "origin": "Deal search: fuel cells and e-fuels (DE)",
    "image": "",
    "topic": "Investments & FIDs",
@@ -1234,7 +1234,7 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMVNZVDhpS0tUXzQxRXpjRUMwRG40R2E2eVNJdUNsRUVFUnQ4bm1EcFpSODNyWVRqemhYN281S0hPM3RUT1l4UjhnQ2pQeFdsMllBalNmeVJiek85dVYtTnZCVWVndWthTERmNWluUHhJeTBIbDZWM0hjQ0FQZ012LUxfZElQLVN0QTM1STJETmFDQ2pzSi03bWl1b2lFY0NuQ2ZwcVM5cGYwY0VZUjdUaHJlZ0h6aTNwUDAxMDF3?oc=5",
    "date": "2026-12-22T13:22:41.000Z",
    "source": "Investing.com",
-   "origin": "Investing.com",
+   "origin": "Deal search: final investment decisions",
    "image": "",
    "topic": "Production & Technology",
    "region": "UK & Ireland",
@@ -1762,6 +1762,20 @@
    "region": "Global",
    "market": "other",
    "score": 8
+  },
+  {
+   "title": "Plug Power signs 1 GW electrolyzer partnership with Arcadia eFuels",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmR2NzBWMkxuSmw4UnA2TGNESF9TWVNRTEdDSlVJNVlDaGRQR3NfT1FhTWhWTkg2UWF0Y2Fac2JITmpsZklsdmltQjQ4ZmozZElvSUpiVFZyWlU4cUtEYmVVeXd5RllOR205Nk9mRVJac0hhZGpJRXZRWmNXNmtydW02cTRLMkJTZFVCYnB1bG50SXVJMHdOVE5lRzQ5OC1vMV9ZM2NnMG5zTVdkNjc4Qm45V1NveUhPa3c?oc=5",
+   "date": "2026-12-21T17:41:27.000Z",
+   "source": "scanx.trade",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Global",
+   "market": "other",
+   "score": 13
   },
   {
    "title": "Norway bankrolls hydrogen and ammonia-powered sextet",
@@ -6847,7 +6861,7 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXBIUjZ3NEFGd1BFekEyVHB4X3JOS29ZRXZXby1XWWJJd2dReUNPajd4WHRKdmpSa1pwb0ZFLTFPel8yMTEyLWE3WFAtenNfa2NDRkZhenpMUUlzRGVoay1nMXRGVDl3STkwa2dfTnJqTHRYT2UxUm5kVi0wUk5GVW80RUxHLTc1RVY2ZUFfaVUwRmtYcmllTHdfS2w?oc=5",
    "date": "2026-12-09T08:00:00.000Z",
    "source": "Quantum Commodity Intelligence",
-   "origin": "Deal search: eSAF and aviation fuel",
+   "origin": "Deal search: final investment decisions",
    "image": "",
    "topic": "Aviation & e-SAF",
    "region": "Global",
@@ -8694,20 +8708,6 @@
    "region": "Global",
    "market": "other",
    "score": 4
-  },
-  {
-   "title": "Plug Power signs 1 GW electrolyzer partnership with Arcadia eFuels",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmR2NzBWMkxuSmw4UnA2TGNESF9TWVNRTEdDSlVJNVlDaGRQR3NfT1FhTWhWTkg2UWF0Y2Fac2JITmpsZklsdmltQjQ4ZmozZElvSUpiVFZyWlU4cUtEYmVVeXd5RllOR205Nk9mRVJac0hhZGpJRXZRWmNXNmtydW02cTRLMkJTZFVCYnB1bG50SXVJMHdOVE5lRzQ5OC1vMV9ZM2NnMG5zTVdkNjc4Qm45V1NveUhPa3c?oc=5",
-   "date": "2026-12-05T01:35:17.000Z",
-   "source": "scanx.trade",
-   "origin": "Deal search: eSAF and aviation fuel",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Global",
-   "market": "other",
-   "score": 13
   },
   {
    "title": "Sarnia low-carbon hydrogen project granted $2.3 million by province",
@@ -11727,8 +11727,8 @@
   {
    "name": "Hydrogen Central",
    "shown": 7,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "Hydrogen Europe",
@@ -11967,14 +11967,14 @@
   {
    "name": "Bioenergy International",
    "shown": 5,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "Green Air News",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "gCaptain",
@@ -11985,8 +11985,8 @@
   {
    "name": "Splash247",
    "shown": 2,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "Euractiv",
@@ -12530,7 +12530,7 @@
   },
   {
    "name": "Investing.com",
-   "shown": 14,
+   "shown": 13,
    "status": "ok",
    "error": ""
   },
@@ -12626,7 +12626,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 41,
+   "shown": 43,
    "status": "ok",
    "error": ""
   },
@@ -12644,7 +12644,7 @@
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 25,
+   "shown": 24,
    "status": "ok",
    "error": ""
   },
