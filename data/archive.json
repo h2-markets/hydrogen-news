@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T18:57:45.786Z",
+ "generatedAt": "2026-12-29T02:55:52.426Z",
  "articles": [
   {
    "title": "Green Hydrogen Rules: EU Plans Delay to 2035",
@@ -16,6 +16,20 @@
    "score": 6
   },
   {
+   "title": "India’s first pure green hydrogen plant commissioned in Jorhat",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TeUlHQU1RQjAtLUJDNmpYMVJpZXBLY0k0N3NjaUl3MkVyY0VQM21HeDdTZk9xR2pEaFFCb0FLLUM4VENZQ19scWVWYlRBZVZCVF8yRW1ETmZDMlFPV0dQQVZIR0k0ckhvSnZaRXN1VVNtMVhjOW5LR29TV2ozUQ?oc=5",
+   "date": "2026-12-28T17:08:00.000Z",
+   "source": "Press Information Bureau",
+   "origin": "Deal search: project milestones",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 5
+  },
+  {
    "title": "Namibia Pilot Opens on Path to 20,000 Tons of Green Ammonia",
    "lang": "en",
    "summary": "",
@@ -28,6 +42,76 @@
    "region": "Africa",
    "market": "other",
    "score": 5
+  },
+  {
+   "title": "China Energy Establishes $52M Hydrogen Subsidiary in Inner Mongolia",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/28/h2/china-energy-establishes-52m-hydrogen-subsidiary-in-inner-mongolia",
+   "date": "2026-12-28T15:55:59.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 8
+  },
+  {
+   "title": "Japan’s AIST Develops Hydrogen Storage Alloy Resistant to CO₂ Contamination",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/28/h2/japan-s-aist-develops-hydrogen-storage-alloy-resistant-to-co-contamination",
+   "date": "2026-12-28T15:39:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Asia-Pacific",
+   "market": "other",
+   "score": 3
+  },
+  {
+   "title": "Greece’s DESFA Targets 2028 Opening of €321M Hydrogen-Ready Gas Pipeline",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/26/h2/greece-s-desfa-targets-2028-opening-of-321m-hydrogen-ready-gas-pipeline",
+   "date": "2026-12-28T14:49:27.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 8
+  },
+  {
+   "title": "Aurelia to Trial Onboard Hydrogen Production From Ammonia and Methanol",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/28/fuel-cells/aurelia-to-trial-onboard-hydrogen-production-from-ammonia-and-methanol",
+   "date": "2026-12-28T14:09:30.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Global",
+   "market": "other",
+   "score": 3
+  },
+  {
+   "title": "EU Moves Closer to PFAS Ban as Exemptions for Electrolysers and Fuel Cells Remain Unresolved",
+   "lang": "en",
+   "summary": "",
+   "link": "https://fuelcellsworks.com/2026/12/26/electrolyzer/eu-moves-closer-to-pfas-ban-as-exemptions-for-electrolysers-and-fuel-cells-remain-unresolved",
+   "date": "2026-12-28T14:04:47.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Fuel Cells Works",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 4
   },
   {
    "title": "Kapitalrecycling: Wasserstoff-Produzent verkauft Anteile und treibt Projekte voran",
@@ -148,7 +232,7 @@
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTmZ0YURCdzVodkwtdjRITFo3alBNSjJ3UW1aNGt5Zkg5eEJHNkJLd3BWRElwOXItaVc0SnZxYXVGdENsRXJlWFVDZWFYdFdfcU1hR1MtN0Eyb3ptTkw4NWhvTDJISXRxeWN5YldwcEVYblE5NXpFNGVoRVJac053Qk8taWQxSHN5b0NPdmJ4a3RBUHZXZ1BpMWVOOWU2ZktQY3ZFTHkzUU9CVFkwTVBnMjBrZzJCa3M5T0NVMnNJOUxfNmV4RllFMHgzMGdXNlZnV1pWOGdJYzBYWGZULTdYWVZXZ0VVS3o0MVc00gHwAUFVX3lxTE10bDZMdDVFZTJTSEFfNGwwTWMySWplVXJQY0NveEprWDlQVFNCTmxLU25fMk0zeVZqQ1FndUZDaFFWekx6eWlWVkU0UEJWTXNxNnJuTUFOVlF2YlVGempWUk1YTHNJZF90YW9GSTdNRzVkQzJ4bmdsWjN4RHRVRDRfZkZ2LUdIQkpNZklmODZ3TzRCdTJlNzBjM1BKVjZ2djZYWUxHMmJBWllPQ1pMOXRPcUVOeHFsbGE3YzQyNHA5aTV0dTRsQWlvN19USnZSUW5nMTZ1WlBTa2UwNFlLMmZPdldmS2xJbUtvTU1YS0pScQ?oc=5",
    "date": "2026-12-25T13:31:55.000Z",
    "source": "ET Manufacturing",
-   "origin": "Deal search: refineries and industry",
+   "origin": "Deal search: project milestones",
    "image": "",
    "topic": "Ammonia & e-Fuels",
    "region": "Global",
@@ -1203,7 +1287,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVRSQnpJOTMwcTQ4S3JqeEs0ZWtyNkRDOE13SHJ6eHE3dDhOanhYUkprZm56QmMzN2RMT3kxcmZ0T3d5dFpjMXJKVmpvSkxmQ0xFSEJDYjRaQjZwaUZYdWlQS2R4RHNOTXZaTDJTcnYtVUMxQTdhU1hZdVVGOTV6NTNiS05fLUo0UzdKbzVJODVQdkNNc1dJWmx3Vkd4cFpOYTZhNg?oc=5",
    "date": "2026-12-22T15:52:05.000Z",
-   "source": "Energynews.pro",
+   "source": "energynews.pro",
    "origin": "Deal search: fuel cells and e-fuels (DE)",
    "image": "",
    "topic": "Investments & FIDs",
@@ -8706,6 +8790,20 @@
    "score": 8
   },
   {
+   "title": "EU Commission Approves €2.1 Billion German, Luxembourg and Austrian State Aid Scheme for Synthetic Aviation Fuel",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VempQX2t5NXQ0UXVnMTc5alJxbGxiT0hSdEttUktmUnotQWtqZHcyREZJSXFkTnBpX2poSHZsMUF0TmpLTGNSQXphYTV6eW1KTlUyM202UFRGMmVJWE94RWZreUdma0lQWFhGeklKUTFXd1k?oc=5",
+   "date": "2026-12-05T08:00:00.000Z",
+   "source": "Avi-Go",
+   "origin": "Deal search: eSAF and aviation fuel",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Other Europe",
+   "market": "core",
+   "score": 11
+  },
+  {
    "title": "FCHEA meldet 579 Wasserstoffprojekte mit finaler Investitionsentscheidung weltweit",
    "titleEn": "FCHEA reports 579 hydrogen projects with final investment decisions worldwide",
    "lang": "de",
@@ -8749,20 +8847,6 @@
    "region": "Germany",
    "market": "core",
    "score": 5
-  },
-  {
-   "title": "EU Commission Approves €2.1 Billion German, Luxembourg and Austrian State Aid Scheme for Synthetic Aviation Fuel",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VempQX2t5NXQ0UXVnMTc5alJxbGxiT0hSdEttUktmUnotQWtqZHcyREZJSXFkTnBpX2poSHZsMUF0TmpLTGNSQXphYTV6eW1KTlUyM202UFRGMmVJWE94RWZreUdma0lQWFhGeklKUTFXd1k?oc=5",
-   "date": "2026-12-05T04:40:51.000Z",
-   "source": "Avi-Go",
-   "origin": "Deal search: eSAF and aviation fuel",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Other Europe",
-   "market": "core",
-   "score": 11
   },
   {
    "title": "bp and Iberdrola start operation of green hydrogen plant at Castellón refinery",
@@ -11676,62 +11760,6 @@
    "region": "Global",
    "market": "other",
    "score": 5
-  },
-  {
-   "title": "Resato Hydrogen Bankruptcy Leads to ITM Power Deal",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkRpT09wUmExNHNrTVNoSEg5Y0t2QVdYN1YzMGJPY1ZCeTZmNXp1dXZEUE5RZzZ2Z0sxY0d2c3VTYmJscWxxUmtnS3g4cm5EX2VhY25vazEzLTFxVTZUTWN3MkRZUDJNdXUwNHcxTDBhWkUxcVd6RVplTW9aQUVWMGM5VGZhU2lhcnFBQmFydW0?oc=5",
-   "date": "2026-11-29T23:56:43.000Z",
-   "source": "Wisevoter",
-   "origin": "Deal search: cancellations and delays",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Global",
-   "market": "other",
-   "score": 10
-  },
-  {
-   "title": "bp and Iberdrola Start Up 25MW Green Hydrogen Plant at Castellon Refinery - News and Statistics",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXFYWmlKanV6eFpmNG1HaloxVnJUeW9yYWtETk1ZVEo1V1hLVkRvd2JsWWtCbGFhTFNVQmVGc1E1VDFtbkdnSVhYM2FKWXh6dmhkeVJJYVJuaFZEZHdzZkNIQmMyUWZzNC1OQ2NWUS1kNmNtVDA1dnRFMTJRcnV3VndNQ0FqX1FHSGEwdWdwTGo5VnBMVU44UnVzRDNyQUh6bVpR?oc=5",
-   "date": "2026-11-29T10:40:25.000Z",
-   "source": "IndexBox",
-   "origin": "Deal search: refineries and industry",
-   "image": "",
-   "topic": "Steel & Industry",
-   "region": "Global",
-   "market": "other",
-   "score": 7
-  },
-  {
-   "title": "Phelan Green Advances $2.5 Billion eSAF Plant",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVldqLVNQN0djUUg2QldvbTY3UkJUenptMDZJbTRXc1dubDdNaVY0X3pfMHJVeWRwOERudjBUdWdVUldfaEpqNTl6TzRncm9qMXZ1X2xlRjUyWmxkVXQwdWxSbG53UUJ5WEptb0p3aXd2NEhFMEtwRGUzdUVYUUlOdEFfbm1YelFSTHc?oc=5",
-   "date": "2026-11-29T02:14:12.000Z",
-   "source": "Wisevoter",
-   "origin": "Deal search: eSAF and aviation fuel",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Global",
-   "market": "other",
-   "score": 7
-  },
-  {
-   "title": "South Africa Advances $2.5B Green Hydrogen Project for Jet Fuel Production",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejMtZEV5ZHBLODl3dDNLLThFS093SmdPalRBblIxUTZIUDdKRkVDZHdpNG5QM05oS1NDbVpLZFFYMlRPS2s1RTlWc0ljLTBqNDlyakhndXBYQUU1ajlBTEthbUg4TEw5cUtnYm5DT0w3emdMZ3VmQzhwV25URGN0S05tRWtVSHhwNnRIcjlvblFUN0hGMTloczhqeEdxQ2xDUjc0ZkZpNnJVTTA?oc=5",
-   "date": "2026-11-29T01:33:59.000Z",
-   "source": "Engineering News-Record",
-   "origin": "Deal search: refineries and industry",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Africa",
-   "market": "other",
-   "score": 9
   }
  ],
  "sources": [
@@ -11743,7 +11771,7 @@
   },
   {
    "name": "Fuel Cells Works",
-   "shown": 120,
+   "shown": 125,
    "status": "ok",
    "error": ""
   },
@@ -11804,8 +11832,8 @@
   {
    "name": "European Hydrogen Observatory",
    "shown": 0,
-   "status": "unreachable",
-   "error": "ECONNRESET"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Clean Energy Wire",
@@ -12679,13 +12707,13 @@
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 34,
+   "shown": 31,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: eSAF and aviation fuel",
-   "shown": 24,
+   "shown": 23,
    "status": "ok",
    "error": ""
   },
@@ -12697,7 +12725,7 @@
   },
   {
    "name": "Deal search: cancellations and delays",
-   "shown": 37,
+   "shown": 36,
    "status": "ok",
    "error": ""
   },
@@ -12733,7 +12761,7 @@
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 15,
+   "shown": 17,
    "status": "ok",
    "error": ""
   },
