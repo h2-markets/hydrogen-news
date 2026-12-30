@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-30T16:01:28.066Z",
+ "generatedAt": "2026-12-30T22:01:57.601Z",
  "articles": [
+  {
+   "title": "PetroChina launches megawatt-scale pilot project to produce green hydrogen from oil and gas wastewater",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa18tX0JTRktLVU12X1FxZkVCang4a3lRQWtVTHRLZU4yZ2JoM0ZSNG1BZElxdWQ1eWV5bEE2Z3QwQjI4eVBUd3ctWmtuYzhjdnRXN3N2RmN2VzVRM2h5VGMxUjkyaTZoSlZGMXNCd0xwclJaS3VKckRrSENzNTRVSzhUM3o2VXNjTFJzNlQ0TjEySGxKbmNNeHNmbHF4VXhFZk5oUWJXM28wSjZVcG94YzF1cktSTVNVSkdac3VsRU9FT0dvWHpvQ3Bfc3picW9jQkVDZUZVMmVfdWJJVm5MeGNDQjRJdEF5NVNSRDZR?oc=5",
+   "date": "2026-12-30T17:09:27.000Z",
+   "source": "Hydrogen Insight",
+   "origin": "Hydrogen Insight",
+   "image": "",
+   "topic": "Other Hydrogen News",
+   "region": "Global",
+   "market": "other",
+   "score": 3
+  },
   {
    "title": "Bloom Energy Is Up 28% in a Month. Is SpaceX’s 4.3 GW Permit Filing Really That Good?",
    "lang": "en",
@@ -285,6 +299,20 @@
    "score": 3
   },
   {
+   "title": "Lhyfe orders a substation for a 100 MW hydrogen plant in France; investment decision to follow in 2027",
+   "lang": "en",
+   "summary": "Lhyfe has ordered a 225 kV electrical substation from Schneider Electric for Green Horizon, its planned 100 MW hydrogen production plant in Normandy. The final investment decision has yet to be made, but as the project progresses, €18.6 million in state aid will be made available, according to Lhyfe. Schneider Electric",
+   "link": "https://www.industrylinqs.com/hydrogen/2026/12/lhyfe-orders-a-substation-for-a-100-mw-hydrogen-plant-investment-decision-to-follow-in-2027/",
+   "date": "2026-12-29T08:28:57.000Z",
+   "source": "Industrylinqs",
+   "origin": "Industrylinqs",
+   "image": "https://www.industrylinqs.com/wp-content/uploads/2026/12/Lhyfe_ONSHORE_Projection-onsite-840x840.jpeg",
+   "topic": "Investments & FIDs",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 25
+  },
+  {
    "title": "EWI-Analyse: Geplante Wasserstoffspeicher reichen nicht für den künftigen Bedarf",
    "titleEn": "EWI analysis: Planned hydrogen storage facilities are not sufficient to meet future demand",
    "lang": "de",
@@ -541,6 +569,20 @@
    "score": 5
   },
   {
+   "title": "California hydrogen news: Judge restores ARCHES clean hydrogen grant after DOE Equal Protection ruling",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRDFnOEpvVGRjZFRNR1pRYThBNUUycGVvWlJMdTJfZVJaa0EzMU05TWpVU3BWaVJhdmxLRDhFejh6dUE0a2dER2RxeUxRLXotcVB0V1gtX2NrTkk2bGUzaTNNMHJFV2RVcU1kOWg3b281Mk1aaUVUcEd2bTkxU20xdHM3WjJJZ0g5LWdwS0pUVTRlMGp4Y0d1ZFEwTzZwdk5fQzBfRXdfVk1QQkdyaUNJUDloTlo5aEpzQVdBWUpBdw?oc=5",
+   "date": "2026-12-27T08:00:00.000Z",
+   "source": "Hydrogen Fuel News",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "North America",
+   "market": "other",
+   "score": 5
+  },
+  {
    "title": "Ryze-led H2-to-Site tests modular refuelling for construction machinery",
    "lang": "en",
    "summary": "Ryze Power has helped lead H2-to-Site, a UK government-backed project that tested modular hydrogen refuelling for construction machinery at live sites. DESNZ’s final report says the trial used 7,600 kg of hydrogen, recorded more than 50 refuelling events across 12 commercial sites and covered more than 3,000 road miles",
@@ -710,20 +752,6 @@
    "score": 9
   },
   {
-   "title": "Germany invests $1 billion in green hydrogen",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNaEdESXYxT3o4eWhza18tRUdUeHpxOW1ta05BTXA1NU5HNDY3bWxzVkNvVkRMQ2dDcHJucHZZLXRSbzhCNFU2UEdlVnNJa0xsdFRMTW1GQnZ0VGo1UlNWNUNjMTRxWTVsQk5mc1FsX2ZTaDZC?oc=5",
-   "date": "2026-12-25T01:34:12.000Z",
-   "source": "Energynews.pro",
-   "origin": "Deal search: policy and auctions",
-   "image": "",
-   "topic": "Investments & FIDs",
-   "region": "Germany",
-   "market": "core",
-   "score": 9
-  },
-  {
    "title": "De Nora liefert Zellen für Repsols 150-MW-Elektrolyseur in Tarragona",
    "titleEn": "De Nora supplies cells for Repsol's 150 MW electrolyzer in Tarragona",
    "lang": "de",
@@ -734,6 +762,20 @@
    "origin": "Deal search: fuel cells and e-fuels (DE)",
    "image": "",
    "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 9
+  },
+  {
+   "title": "Germany invests $1 billion in green hydrogen",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNaEdESXYxT3o4eWhza18tRUdUeHpxOW1ta05BTXA1NU5HNDY3bWxzVkNvVkRMQ2dDcHJucHZZLXRSbzhCNFU2UEdlVnNJa0xsdFRMTW1GQnZ0VGo1UlNWNUNjMTRxWTVsQk5mc1FsX2ZTaDZC?oc=5",
+   "date": "2026-12-25T01:34:12.000Z",
+   "source": "Energynews.pro",
+   "origin": "Deal search: policy and auctions",
+   "image": "",
+   "topic": "Investments & FIDs",
    "region": "Germany",
    "market": "core",
    "score": 9
@@ -962,6 +1004,20 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 6
+  },
+  {
+   "title": "Nextchem secures Egypt refinery contracts to boost hydrogen production and sulphur recovery",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNEREd3dveXJWMkI4VnpmRUVzclMxTTN0NGFBcTZWUTVHdS1zdHFEWTZERjQyeEZaSXFxNFZYWF9HSnlHU1VOSENfR1p2ZGxQMTRDaGdVV21HSkpyUk5ORnBvMEc5M2x1aXBWTzEwZFdGVEtacnJqMjFfUjgtQlhic0UyQjl6bmVSVkU1aVRRQ0loRFpkdHV4QlJnN21SaTNUZDhPYmM3UzVOcDQydk8xNjFxNTZZN3RyTkp4T2JZSXpEeEFXazNsanR5dnlLWkRsRVHSAdgBQVVfeXFMTktPYUUzNVg1aE81Nm9PcTdiZGp0QzVCQ3RnVldMWnZ3cmtLR1pyUVQ2NWxiZmRXLTBRcU12dnpwbHZkc3k2aVZLVERabWV5YnNmb2F1dkwtTjBaLU5UX21TU05jWjM5RWctMzZJNkF4MFFGQ28zOV9yRFl5MDlsQ2xtbGZfeGNrSlQ2cGhQNC1GYWkzZ0k3UzByX014T3NZN3c2UnZfTmctRzNLeEZvWWVubGQ2elZ1YUVXdjlsaWY1Q2NpY1M2OUNQUkNKdVJhWXBlZDRDanlv?oc=5",
+   "date": "2026-12-24T12:57:12.000Z",
+   "source": "Indian Chemical News",
+   "origin": "Deal search: refineries and industry",
+   "image": "",
+   "topic": "Steel & Industry",
+   "region": "Africa",
+   "market": "other",
+   "score": 7
   },
   {
    "title": "Next Hydrogen and IEPS map out Brooks Newell electrolyzer project in Alberta",
@@ -2125,7 +2181,7 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbGR5am1uLTQzbzBsRW82R0F1aXNnTVRhOHFhOW5WMnNUeUt1Rmt5SUVPeFVvQ2pCeXNvcE9waFQxb1JKY3VvWTdBLThheHYwZ2Frc19fc1RPYlhCcC1CYU1vX3h6TjZtYnpmQk9uNWxfQlpYOUNDbXFBZGxXWER5R3pqUXFFUkVrZHdkOUZZNDBDRjA4WXF0VEVHdGZDWUE5UkZ3VFIyUnZYbXktX0V0bW9lLWk?oc=5",
    "date": "2026-12-22T08:42:54.000Z",
    "source": "gasworld",
-   "origin": "Deal search: final investment decisions",
+   "origin": "Deal search: policy and auctions",
    "image": "",
    "topic": "Production & Technology",
    "region": "Global",
@@ -2193,7 +2249,7 @@
    "title": "EU hydrogen rules overhaul delays key phase-ins for renewables",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcnhEMWtGQWV6WlUwTnZxM2doZEtDT2czREM1WU93QWE1LUhILXRqV0JZczhPc3dlSXNvU0laNW1zWm1TQ0g4NmF4emJBUWdfdHBpYmxpZHVib04tenhjN2pwM0lNTjBEX0pJUjdLbWRqWlJUY1R5WkNKY2FZWl8zSDRPdDdJYXdSS0tmMEFKZXV4cTVjdU9tRVR0X3JzdVhLLXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGlkUlFZZWVjZUFqakdDQ0FzNnN0QWVFc2NidFpabFJuLVdYRWRLY29UaEpaTDhIVjdJNU9ob050eXdsWnJqRkk2UEoxNW5uV2pfUC1hMkJjWWtZUlVPSXk2Wmd0YjRTclRJWE9TSG5KdTRsalBJVEY0Rmg0czB6VmdXX2RDLVREYV9FYnNRcFdVNlBMRHdYbnBpVlQzalR3Z1RRdDluQTU2a1E3VnZjYg?oc=5",
    "date": "2026-12-22T08:00:00.000Z",
    "source": "The Brussels Times",
    "origin": "Deal search: cancellations and delays",
@@ -5172,6 +5228,20 @@
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Benelux",
+   "market": "core",
+   "score": 5
+  },
+  {
+   "title": "UK scales back hydrogen ambitions in major policy shift",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXdqWXVkWjFaaUlkMUxJN1U5TlZvdmh0bmQ4QUdpMU1QbTR1LVc3UTBDLVNHRTdtVFQ5bGw2bDlSdDVJN3gzTF9QR0xxeExxTk1uWW1RM2lIcExqajFTVFNaOWlHUWZzVlJERzlEd1Vsa0wyN3FZV2xUOFBvNnFCc1VPVFYtaGstc0h5eXlxTHZZTTNXdV96Ulh6MkZHV05nR3RvMEV3?oc=5",
+   "date": "2026-12-15T08:00:00.000Z",
+   "source": "gasworld",
+   "origin": "Deal search: cancellations and delays",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "UK & Ireland",
    "market": "core",
    "score": 5
   },
@@ -10557,7 +10627,7 @@
    "title": "EU approves €300m Dutch plan to bolster industrial shift to clean hydrogen",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNclN1OEs0VVBJOTZJc0x1RVA2ZHA4dXNXOHNNbG9zWHNNTXVHZ2JZYnBISTRLT1VjOHNub3BYVlR5d0FkWFQ4azBwbEw0NzRlSkhuaGZwcVJ0WnVjSkRrdS1BaFhmMVhNVEtxZE9fOWlTSTFCeXd0T3pPbDNMYmJ3Z2JKUlphcGFyWDA1azV4SDVfQUtUYUxHcG9zT0dRbkpkRHNOR3I3eDl3Z05WWGJ2QjhR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzE3WEQ1R0J5NWlOZjVmV2lIb2w0aWpUdV9zcVE4cm1WblFaQ0hUWHphdFRYVWttdHFwcWZObC1LbkY1OHlQSWpMaVAydWVOQlhtUk5ManMzZzJlSXZOekNsZDNvWXJIanNJekxsdnRvdk10RFpFSFVpb0N3RnBtUmJyak1LUjMwYUx3Q0Y0RXRVQ3gzQ1pBOVcxSFNObUstZFJtUmZodFljLXFvekdSeXd3MFZkZ24tcDFTNlpVeTQ?oc=5",
    "date": "2026-12-03T08:00:00.000Z",
    "source": "The Brussels Times",
    "origin": "Deal search: policy and auctions",
@@ -11672,9 +11742,9 @@
   },
   {
    "name": "Industrylinqs",
-   "shown": 19,
-   "status": "unreachable",
-   "error": "HTTP 403"
+   "shown": 20,
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Hydrogen Tech World",
@@ -11691,8 +11761,8 @@
   {
    "name": "Hydrogen Central",
    "shown": 3,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "Hydrogen Europe",
@@ -11721,14 +11791,14 @@
   {
    "name": "Gasworld",
    "shown": 0,
-   "status": "unreachable",
-   "error": "HTTP 403"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "European Hydrogen Observatory",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "ECONNRESET"
   },
   {
    "name": "Clean Energy Wire",
@@ -11931,14 +12001,14 @@
   {
    "name": "Bioenergy International",
    "shown": 5,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "Green Air News",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "gCaptain",
@@ -11949,8 +12019,8 @@
   {
    "name": "Splash247",
    "shown": 2,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "Euractiv",
@@ -12063,14 +12133,14 @@
   {
    "name": "Gas Infrastructure Europe",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "UND_ERR_SOCKET"
   },
   {
    "name": "Gas for Climate",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "UND_ERR_SOCKET"
   },
   {
    "name": "GlobeNewswire (press releases)",
@@ -12092,7 +12162,7 @@
   },
   {
    "name": "Hydrogen Insight",
-   "shown": 53,
+   "shown": 54,
    "status": "ok",
    "error": ""
   },
@@ -12381,8 +12451,8 @@
   {
    "name": "ZEIT",
    "shown": 1,
-   "status": "unreachable",
-   "error": "HTTP 429"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "HZwei",
@@ -12531,8 +12601,8 @@
   {
    "name": "H2 View",
    "shown": 0,
-   "status": "unreachable",
-   "error": "HTTP 429"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Business Wire",
@@ -12590,7 +12660,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 45,
+   "shown": 44,
    "status": "ok",
    "error": ""
   },
@@ -12602,7 +12672,7 @@
   },
   {
    "name": "Deal search: refineries and industry",
-   "shown": 28,
+   "shown": 29,
    "status": "ok",
    "error": ""
   },
@@ -12614,19 +12684,19 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 92,
+   "shown": 93,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: cancellations and delays",
-   "shown": 33,
+   "shown": 34,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 28,
+   "shown": 29,
    "status": "ok",
    "error": ""
   },
