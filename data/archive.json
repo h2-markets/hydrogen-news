@@ -1,6 +1,48 @@
 {
- "generatedAt": "2026-12-31T06:09:47.688Z",
+ "generatedAt": "2026-12-31T16:21:18.590Z",
  "articles": [
+  {
+   "title": "Europe’s Hydrogen Pipeline Plans Need a Customer Check",
+   "lang": "en",
+   "summary": "Europe’s hydrogen pipelines need credible customers. ACER’s evidence tests demand, investment risks and the next EU priority list. The post Europe’s Hydrogen Pipeline Plans Need a Customer Check appeared first on CleanTechnica .",
+   "link": "https://cleantechnica.com/2026/12/31/europes-hydrogen-pipeline-plans-need-a-customer-check/",
+   "date": "2026-12-31T15:08:47.000Z",
+   "source": "CleanTechnica",
+   "origin": "CleanTechnica",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 6
+  },
+  {
+   "title": "Hydrogen Pipelines Construction Begins in Lower Saxony",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd1lNYVVYN2FqakgzTjdzR0pFRURVcHJpVjRTSXg4eFFOdFhLV0JKdTZZQTZNNk1xWm41YzNOQmJZMjlDSmZFX0R0WFg3Ti1tdnF2RFBIbVhmcU8ydWFwNWdVZ2JUY2NnN2ZEMGxFbmhNd1kwakZXMk1QQkJCeUt0VmpIZDhYVGRTb1FQNGZ0T1RhQWp5dUZlS050eGhvWkFhNlo3SXI0NlhmbGctdWFlX0cyMk1ncFRGQ0Z5RldTYU5PVWpjYy0yR09oLXMtVmN4YWt0SER3?oc=5",
+   "date": "2026-12-31T14:41:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Deal search: project milestones",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Lhyfe secures second €18.6m payment for 100MW green hydrogen plant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaWtKMzJSQjNQbFpNRExQTXFFWVA2MUhVYklYajZrNTgxYUloazdBYmpTR1dFd0NlY2diZWZSWllJdHp6SUZNQzlVY0hBWWZkc2VrM1pzZVhxaW02bmZYT0ZLamtlWU5XSkNIUXNXb1VxcHEzcUMtVnNLd2dZZFg4SEhpSnJyRE1PaVZ4T0pRV09vQTBwc0M3dA?oc=5",
+   "date": "2026-12-31T10:30:20.000Z",
+   "source": "Hydrogen Europe",
+   "origin": "Deal search: final investment decisions",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Global",
+   "market": "other",
+   "score": 10
+  },
   {
    "title": "Ameren Missouri proposes fuel cell projects to support growing energy needs – Company Announcement",
    "lang": "en",
@@ -14,6 +56,20 @@
    "region": "Global",
    "market": "other",
    "score": 3
+  },
+  {
+   "title": "Hydrogen: investment and capacity on the rise",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03UFY3dHd0YkdSVms5TVRvU2hSRTdIRi01aUFsOTZMZklCZnpIX2F0aTQzV2R3SkZrNVI5OWVybmc4bXdiU2hqS2RKREdOOXpPTTZfLTlSU1lIVHhYcUZRX0xEdENjVFo4VDJwNGNoRU5fZ3owWlE?oc=5",
+   "date": "2026-12-30T22:54:50.000Z",
+   "source": "Energynews.pro",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 5
   },
   {
    "title": "Germany Funds Its Offshore Hydrogen Pilot at €37.8 Million — and Quietly Shrinks It by Two-Thirds",
@@ -111,6 +167,21 @@
    "topic": "Ammonia & e-Fuels",
    "region": "Global",
    "market": "other",
+   "score": 5
+  },
+  {
+   "title": "Andalusien fördert drei Wasserstoffprojekte mit knapp 6 Millionen Euro",
+   "titleEn": "Andalusia is funding three hydrogen projects with almost €6 million",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFJ4cml5blZLRHZyMnRrUU1OLXBBV0FDcXV2UTFIdE0zUXh0UzBjZGdaTnMzREVWMmJNWmhPcHdnVFhBM3ZHWFp0RTdDaWZubnhRSTdfdG5xWktrMG44Mm5KRFE4SVJxVm10UVNsckVuUzdJbVhfZTdLMXlBT080cUU3Y2U5cnJjMjFOUFR4cVFCN0ZVbnlIQjRJQWVrUQ?oc=5",
+   "date": "2026-12-30T12:34:26.000Z",
+   "source": "energynews.pro",
+   "origin": "Deal search: fuel cells and e-fuels (DE)",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Germany",
+   "market": "core",
    "score": 5
   },
   {
@@ -628,7 +699,7 @@
    "title": "California hydrogen news: Judge restores ARCHES clean hydrogen grant after DOE Equal Protection ruling",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRDFnOEpvVGRjZFRNR1pRYThBNUUycGVvWlJMdTJfZVJaa0EzMU05TWpVU3BWaVJhdmxLRDhFejh6dUE0a2dER2RxeUxRLXotcVB0V1gtX2NrTkk2bGUzaTNNMHJFV2RVcU1kOWg3b281Mk1aaUVUcEd2bTkxU20xdHM3WjJJZ0g5LWdwS0pUVTRlMGp4Y0d1ZFEwTzZwdk5fQzBfRXdfVk1QQkdyaUNJUDloTlo5aEpzQVdBWUpBdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS0pRQkRhRzlyblpPVFJCZHNCOHNOcy1zUkItbEg1XzhLTzN5aGx1d05qYzVlcFBiTjlSdjA2b2IxMEhWN1dveXlCRm5qWHlYLXRCOEpsZ1BoLVZwLWVMZ0FxNHcyZHJwZm5vYk5OVGJCdkhIdFl2R1VLdXpoZHRQcXA1NDRabGtxVzFmQkE2SW1CdHlfd3hERmREdEZpcjJBckdGQTljQWNTVFdqb2l2eFc5YlJYX054elE?oc=5",
    "date": "2026-12-27T08:00:00.000Z",
    "source": "Hydrogen Fuel News",
    "origin": "Deal search: large investments and funding",
@@ -1187,6 +1258,20 @@
    "region": "Germany",
    "market": "core",
    "score": 9
+  },
+  {
+   "title": "thyssenkrupp nucera_General Investor Presentation December 2026",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd2tlT3g3OF81ekpiZWVzWXQ3WE5NSGhGb3JFaUZzeFd4U3o4SktTS1IyNmhSOWwwRGVZTTRGcHg5VFlmNm1acGxyQVVQbDJjR3BrUjhaVVJSMlpEVXFRX3dFeVJ2ZGoxMVdyZGdTTGtNazdIX1kyN3lBc21sSV81bjR2V2ZnSUJkM2l2Ym9Ldjh5ZlhRZThUcXN0a3JFZVJPaTNHUGZYN1dsMlIxNWdwVEZVZnhrSGdkNk1ELXh4YnI1ZjZpMy1kM1NCMjBNTzhCX2NqbEFaeXlkb3pMckUtYlhORWY0Um1RWlp6eUdLUFV0azhjSHNxVGhxcWY?oc=5",
+   "date": "2026-12-24T08:00:00.000Z",
+   "source": "thyssenkrupp nucera",
+   "origin": "thyssenkrupp nucera",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 4
   },
   {
    "title": "Juno Joule secures €29.97 million German grant for green hydrogen and ammonia project in Andhra Pradesh",
@@ -2244,20 +2329,6 @@
    "region": "Other Europe",
    "market": "eu",
    "score": 3
-  },
-  {
-   "title": "Lhyfe secures second €18.6m payment for 100MW green hydrogen plant",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbGR5am1uLTQzbzBsRW82R0F1aXNnTVRhOHFhOW5WMnNUeUt1Rmt5SUVPeFVvQ2pCeXNvcE9waFQxb1JKY3VvWTdBLThheHYwZ2Frc19fc1RPYlhCcC1CYU1vX3h6TjZtYnpmQk9uNWxfQlpYOUNDbXFBZGxXWER5R3pqUXFFUkVrZHdkOUZZNDBDRjA4WXF0VEVHdGZDWUE5UkZ3VFIyUnZYbXktX0V0bW9lLWk?oc=5",
-   "date": "2026-12-22T08:42:54.000Z",
-   "source": "gasworld",
-   "origin": "Deal search: policy and auctions",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Global",
-   "market": "other",
-   "score": 10
   },
   {
    "title": "Virya Energy takes a stake in hydrogen producer Lhyfe",
@@ -4580,26 +4651,12 @@
    "score": 6
   },
   {
-   "title": "Modular 20 kW electrolyzer integrates hydrogen compression up to 200 bar",
-   "lang": "en",
-   "summary": "Spain’s Hydros Power and Latvia’s ProtiumTech are developing a modular hydrogen production and compression system for industrial applications. A six-month pilot will assess energy consumption, pressure and flow stability, hydrogen purity, and equipment performance. The post Modular 20 kW electrolyzer integrates hydroge",
-   "link": "https://www.pv-magazine.com/2026/12/16/modular-20-kw-electrolyzer-integrates-hydrogen-compression-up-to-200-bar/",
-   "date": "2026-12-16T07:33:07.000Z",
-   "source": "pv magazine",
-   "origin": "pv magazine",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Other Europe",
-   "market": "eu",
-   "score": 4
-  },
-  {
    "title": "H2-Markt - Messer steigt bei vier Lhyfe-Elektrolyseanlagen ein",
    "titleEn": "H2 market – Messer invests in four Lhyfe electrolysis plants",
    "lang": "de",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORlJIN3R6YklaUzJ0cGwxT3dOeVRPbnBIUk90VElWVFRZYmlHTW9yNHhnMjh6eS1yZ2pqdUhMT0l1VE9HVEE4aFlzQ2x5VnV2eHo0RFk2SzNiaTczS1dERDNqMDVJdmNXYUxfVnZWNFhra2xRUHZaWlFkS3ZiWjlLdFNPZG5UMVlQXy1Jd3B0eTFuQUU?oc=5",
-   "date": "2026-12-16T07:30:07.000Z",
+   "date": "2026-12-16T08:00:00.000Z",
    "source": "HZwei",
    "origin": "HZwei",
    "image": "",
@@ -4614,7 +4671,7 @@
    "lang": "de",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONndfQ1RLSTV1eUhpU2RzTWRQOXVxalY4TVNDeXRicktPekluX3dTYktMeF9FTklvaklubklfZFRJRGdjSWlnYVJxUFVDLTR2aUEyX3pKM1ZocU1lZDFoa2VzMWUyYTdleUw4VEVfVDZDcm1VSFk0NlZGM0lleTZzd1ptMkZYSTZrems5U2FOZVZNLWJ2M2oweUZKWHNyQXQwVmZJcE93N2U?oc=5",
-   "date": "2026-12-16T07:15:57.000Z",
+   "date": "2026-12-16T08:00:00.000Z",
    "source": "Chemie.de",
    "origin": "Chemie.de",
    "image": "",
@@ -4622,6 +4679,20 @@
    "region": "Germany",
    "market": "core",
    "score": 3
+  },
+  {
+   "title": "Modular 20 kW electrolyzer integrates hydrogen compression up to 200 bar",
+   "lang": "en",
+   "summary": "Spain’s Hydros Power and Latvia’s ProtiumTech are developing a modular hydrogen production and compression system for industrial applications. A six-month pilot will assess energy consumption, pressure and flow stability, hydrogen purity, and equipment performance. The post Modular 20 kW electrolyzer integrates hydroge",
+   "link": "https://www.pv-magazine.com/2026/12/16/modular-20-kw-electrolyzer-integrates-hydrogen-compression-up-to-200-bar/",
+   "date": "2026-12-16T07:33:07.000Z",
+   "source": "pv magazine",
+   "origin": "pv magazine",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 4
   },
   {
    "title": "Thyssenkrupp Nucera: Elektrolyse-Spezialist hält weiteren Jahresverlust für möglich",
@@ -9106,20 +9177,6 @@
    "score": 8
   },
   {
-   "title": "Indian Oil approves $1.8bn green ammonia, petrochemical projects",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGZnVjN3U1l6S2g2bTNqMG10X3hYZHpJemNyWG1sa3dDM1g0N2tiMHE1TFlYWnczLWlINnphbGR5d2dxUk5YTjBnTHc1TTE1X3ozU0dyMFRkbXpKemhxOEh2M2g2UzZXQm5nRjFMREJGZnFrZ3o4S3ItMDE1NUlJTTlQM0xXcjI4TWpYUUlkWkJxX3M2X1p0ajFzOVQzcVBRejVqbFFsd3BnSnh2QmlF?oc=5",
-   "date": "2026-12-07T08:00:00.000Z",
-   "source": "gasworld",
-   "origin": "Deal search: refineries and industry",
-   "image": "",
-   "topic": "Ammonia & e-Fuels",
-   "region": "Asia-Pacific",
-   "market": "other",
-   "score": 8
-  },
-  {
    "title": "IOC Approves $1.8 Billion Green Ammonia and Petrochemical Projects",
    "lang": "en",
    "summary": "",
@@ -9130,6 +9187,20 @@
    "image": "",
    "topic": "Ammonia & e-Fuels",
    "region": "Global",
+   "market": "other",
+   "score": 8
+  },
+  {
+   "title": "Indian Oil approves $1.8bn green ammonia, petrochemical projects",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGZnVjN3U1l6S2g2bTNqMG10X3hYZHpJemNyWG1sa3dDM1g0N2tiMHE1TFlYWnczLWlINnphbGR5d2dxUk5YTjBnTHc1TTE1X3ozU0dyMFRkbXpKemhxOEh2M2g2UzZXQm5nRjFMREJGZnFrZ3o4S3ItMDE1NUlJTTlQM0xXcjI4TWpYUUlkWkJxX3M2X1p0ajFzOVQzcVBRejVqbFFsd3BnSnh2QmlF?oc=5",
+   "date": "2026-12-07T08:00:00.000Z",
+   "source": "gasworld",
+   "origin": "Deal search: refineries and industry",
+   "image": "",
+   "topic": "Ammonia & e-Fuels",
+   "region": "Asia-Pacific",
    "market": "other",
    "score": 8
   },
@@ -9551,7 +9622,7 @@
    "lang": "de",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhclFTQnVXZ2E5MUdYUkRiZ3M2SjNzem45cHA4YnNBV01TZlRrOWtGSUpSSmlzLS16RGhVSVhHUHJ2VHFIS0cwRWtOaHZGMzVzNWl3V2FKMElLaDNiZEpoY1BLQXUzd25qTHA3MVhRbUt3WGNRLUVtSVJQcw?oc=5",
-   "date": "2026-12-05T05:49:00.000Z",
+   "date": "2026-12-05T08:00:00.000Z",
    "source": "GameStar",
    "origin": "Deal search: Germany (DE)",
    "image": "",
@@ -10094,7 +10165,7 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUWdLRWxudGo0dWRMQWZUNTB1X3BtQlR0eU9SMi1zMUJvaDJqVmdKdFhzSm54VGVpa1kxVllmejNFR3BFNUNUN005bW1YNV9yTXNueWJIdVVPUTJ0ZnZUaFQ1UGhXUTdCQUZBRFNra1hmdDJ5S0d3X3pNWWVMWEc4MF9hXzlKLW5aWUFMWkdwMFJ3MEVTX04tcGxUUzZ4WXNETy1tQnczZFhpaWt6dEhlNjQ5V3dOU1NHOTJDWHdOQ29yWnhUd3VHTnZUQk5sdnVWVmZwVHFuaWo2bGNV?oc=5",
    "date": "2026-12-04T08:00:00.000Z",
    "source": "Hydrogen Central",
-   "origin": "Deal search: policy and auctions",
+   "origin": "Deal search: large investments and funding",
    "image": "",
    "topic": "Policy & Auctions",
    "region": "Nordics",
@@ -10712,7 +10783,7 @@
    "title": "EU approves €300m Dutch plan to bolster industrial shift to clean hydrogen",
    "lang": "en",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzE3WEQ1R0J5NWlOZjVmV2lIb2w0aWpUdV9zcVE4cm1WblFaQ0hUWHphdFRYVWttdHFwcWZObC1LbkY1OHlQSWpMaVAydWVOQlhtUk5ManMzZzJlSXZOekNsZDNvWXJIanNJekxsdnRvdk10RFpFSFVpb0N3RnBtUmJyak1LUjMwYUx3Q0Y0RXRVQ3gzQ1pBOVcxSFNObUstZFJtUmZodFljLXFvekdSeXd3MFZkZ24tcDFTNlpVeTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNclN1OEs0VVBJOTZJc0x1RVA2ZHA4dXNXOHNNbG9zWHNNTXVHZ2JZYnBISTRLT1VjOHNub3BYVlR5d0FkWFQ4azBwbEw0NzRlSkhuaGZwcVJ0WnVjSkRrdS1BaFhmMVhNVEtxZE9fOWlTSTFCeXd0T3pPbDNMYmJ3Z2JKUlphcGFyWDA1azV4SDVfQUtUYUxHcG9zT0dRbkpkRHNOR3I3eDl3Z05WWGJ2QjhR?oc=5",
    "date": "2026-12-03T08:00:00.000Z",
    "source": "The Brussels Times",
    "origin": "Deal search: policy and auctions",
@@ -11593,7 +11664,7 @@
   },
   {
    "name": "CleanTechnica",
-   "shown": 9,
+   "shown": 10,
    "status": "ok",
    "error": ""
   },
@@ -12061,7 +12132,7 @@
   },
   {
    "name": "thyssenkrupp nucera",
-   "shown": 0,
+   "shown": 1,
    "status": "ok",
    "error": ""
   },
@@ -12349,7 +12420,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 45,
+   "shown": 46,
    "status": "ok",
    "error": ""
   },
@@ -12373,7 +12444,7 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 91,
+   "shown": 93,
    "status": "ok",
    "error": ""
   },
@@ -12385,7 +12456,7 @@
   },
   {
    "name": "Deal search: policy and auctions",
-   "shown": 28,
+   "shown": 26,
    "status": "ok",
    "error": ""
   },
@@ -12403,7 +12474,7 @@
   },
   {
    "name": "Deal search: fuel cells and e-fuels (DE)",
-   "shown": 17,
+   "shown": 18,
    "status": "ok",
    "error": ""
   },
@@ -12415,7 +12486,7 @@
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 17,
+   "shown": 18,
    "status": "ok",
    "error": ""
   },
