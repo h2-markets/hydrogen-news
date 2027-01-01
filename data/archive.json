@@ -1,6 +1,34 @@
 {
- "generatedAt": "2027-01-01T01:22:10.516Z",
+ "generatedAt": "2027-01-01T12:44:19.779Z",
  "articles": [
+  {
+   "title": "California Hydrogen Hub Wins Back $1.2 Billion Federal Grant",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlNLU2ZMZjFiX1d1VWo3bUNmRG5pU0JMRXNXZDY3NWx2RVg2ZjNWZkwxYzlsRGRhazJnbmVKaGpPbGtGUEJld1B5TTZtbmpGNFFGbENMc1BCUmpWWmgxdnpiWmpESkExaEk2OWw2alQ1VF80RHhDYktkWTU4NlZ1eHZ5RU43cmlZOVFuLXdqeGtCNkF3VkVBazk4MU9jQ0FNLWRpbnRReE01YU41WW9GVURR?oc=5",
+   "date": "2027-01-01T01:59:05.000Z",
+   "source": "Forbes",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "North America",
+   "market": "other",
+   "score": 10
+  },
+  {
+   "title": "NOFO: Fixed Premium Auction for RFNBO Hydrogen Production",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkZLRUF0R1RfQjZqdkZCVlpLTXlRNDZnNFBkZ1VrWXIyT09wS05JeWFnZXpjeTJ0TU1nVEl6RWZpdTFsQW90UUZaZThIcTFkYl8wZEFzTDJaNk5vWTdfQndxQ0R4TVI4T004aXg4U0NKTm9GVW9GaEpHQVU1cllIMFR1WlNoTkdjQnJuWGVkSmk5Qy1MblB0YnNLUGNaalNy0gGmAUFVX3lxTE8wZTNvSk50SDdwQXpHMGxzQ20tTm9wN0F3aG1TRDVYUmU4UU5kVzNXejJLLW1QSkN3MnNmVE8wR0xUQ3Ryd1RfcklmWEVnYlA4OWNrcTBIOFBCYWhGdzNUbkJ5aFkxdHVmMVNYWnlQUW1OTFE5ZXhCbU9nekY3Ukpkbl9oQkRGMEFnc254czg4S0FBaGItMEVhc0dzb0VGNkdqa0hvTXc?oc=5",
+   "date": "2027-01-01T00:00:44.000Z",
+   "source": "fundsforNGOs",
+   "origin": "Deal search: policy and auctions",
+   "image": "",
+   "topic": "Policy & Auctions",
+   "region": "Global",
+   "market": "other",
+   "score": 6
+  },
   {
    "title": "World-first: China completes MW-scale seawater hydrogen trial with 99.99% pure output",
    "lang": "en",
@@ -580,6 +608,20 @@
    "region": "Germany",
    "market": "core",
    "score": 8
+  },
+  {
+   "title": "Elogen liefert 2,5-MW-Elektrolyseur für den Energiehub von CrossWind",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRS10ZG1ZakdyNGVTeEhCTEt6QmZja2VYalZzUXc4a2pWSEdndU5Rb3R6TVdlYmwyQjMyV0JpcXBIQ2xXcWw3LWlyQ24xT2FmcThxbUprYmFWY1ZBTG5Cc1Bpc1lJTmFUUUdnVVcxbzd2dkJ1Y0ttSl9XQ1ZlMWN1d1ZpOWVBTkxITUg4NHdNenUtTUZudW9IcHhyTQ?oc=5",
+   "date": "2026-12-28T17:34:02.000Z",
+   "source": "energynews.pro",
+   "origin": "Deal search: project milestones (DE)",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 7
   },
   {
    "title": "Green Hydrogen Rules: EU Plans Delay to 2035",
@@ -1387,20 +1429,6 @@
    "score": 9
   },
   {
-   "title": "NOFO: Fixed Premium Auction for RFNBO Hydrogen Production",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkZLRUF0R1RfQjZqdkZCVlpLTXlRNDZnNFBkZ1VrWXIyT09wS05JeWFnZXpjeTJ0TU1nVEl6RWZpdTFsQW90UUZaZThIcTFkYl8wZEFzTDJaNk5vWTdfQndxQ0R4TVI4T004aXg4U0NKTm9GVW9GaEpHQVU1cllIMFR1WlNoTkdjQnJuWGVkSmk5Qy1MblB0YnNLUGNaalNy0gGmAUFVX3lxTE8wZTNvSk50SDdwQXpHMGxzQ20tTm9wN0F3aG1TRDVYUmU4UU5kVzNXejJLLW1QSkN3MnNmVE8wR0xUQ3Ryd1RfcklmWEVnYlA4OWNrcTBIOFBCYWhGdzNUbkJ5aFkxdHVmMVNYWnlQUW1OTFE5ZXhCbU9nekY3Ukpkbl9oQkRGMEFnc254czg4S0FBaGItMEVhc0dzb0VGNkdqa0hvTXc?oc=5",
-   "date": "2026-12-24T06:38:22.000Z",
-   "source": "fundsforNGOs",
-   "origin": "Deal search: policy and auctions",
-   "image": "",
-   "topic": "Policy & Auctions",
-   "region": "Global",
-   "market": "other",
-   "score": 6
-  },
-  {
    "title": "ACME withdraws ₹52,474 crore green hydrogen project at Thoothukudi, returns land to VOC Port",
    "lang": "en",
    "summary": "",
@@ -2169,7 +2197,7 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMVNZVDhpS0tUXzQxRXpjRUMwRG40R2E2eVNJdUNsRUVFUnQ4bm1EcFpSODNyWVRqemhYN281S0hPM3RUT1l4UjhnQ2pQeFdsMllBalNmeVJiek85dVYtTnZCVWVndWthTERmNWluUHhJeTBIbDZWM0hjQ0FQZ012LUxfZElQLVN0QTM1STJETmFDQ2pzSi03bWl1b2lFY0NuQ2ZwcVM5cGYwY0VZUjdUaHJlZ0h6aTNwUDAxMDF3?oc=5",
    "date": "2026-12-22T13:22:41.000Z",
    "source": "Investing.com",
-   "origin": "Deal search: final investment decisions",
+   "origin": "Investing.com",
    "image": "",
    "topic": "Production & Technology",
    "region": "UK & Ireland",
@@ -4360,7 +4388,7 @@
    "lang": "en",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWF9hMWZHNERlUkhaOVcyUzRQOU9VZTFBd1I3VnNfUVFPajBjcXQ2a0lGUElFbGt0YW5HcTNsT2hCZWpJeWl5Q1dEZXJXaWVmeWNBZXdwLW1HNlB3eU50TGJaSGdrMWNlc3ZFM19hcjBOdDdydmkyS05IT3N5TTdaREo1T2tudHhJcmZzb2hwY3pVZmlnZXVvcDlLVDI3czRmQ1g1cVJPWjRjTjVUaW1Ialh3NUdXaktnTDVJTVln?oc=5",
-   "date": "2026-12-16T17:48:08.000Z",
+   "date": "2026-12-16T17:51:44.000Z",
    "source": "Quantum Commodity Intelligence",
    "origin": "Deal search: project milestones",
    "image": "",
@@ -4750,21 +4778,6 @@
    "score": 6
   },
   {
-   "title": "Co-Elektrolyse und Direktreduktion erstmals erfolgreich gekoppelt",
-   "titleEn": "Co-electrolysis and direct reduction successfully coupled for the first time",
-   "lang": "de",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONndfQ1RLSTV1eUhpU2RzTWRQOXVxalY4TVNDeXRicktPekluX3dTYktMeF9FTklvaklubklfZFRJRGdjSWlnYVJxUFVDLTR2aUEyX3pKM1ZocU1lZDFoa2VzMWUyYTdleUw4VEVfVDZDcm1VSFk0NlZGM0lleTZzd1ptMkZYSTZrems5U2FOZVZNLWJ2M2oweUZKWHNyQXQwVmZJcE93N2U?oc=5",
-   "date": "2026-12-16T08:00:00.000Z",
-   "source": "Chemie.de",
-   "origin": "Chemie.de",
-   "image": "",
-   "topic": "Production & Technology",
-   "region": "Germany",
-   "market": "core",
-   "score": 3
-  },
-  {
    "title": "H2-Markt - Messer steigt bei vier Lhyfe-Elektrolyseanlagen ein",
    "titleEn": "H2 market – Messer invests in four Lhyfe electrolysis plants",
    "lang": "de",
@@ -4773,6 +4786,21 @@
    "date": "2026-12-16T08:00:00.000Z",
    "source": "HZwei",
    "origin": "HZwei",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
+   "title": "Co-Elektrolyse und Direktreduktion erstmals erfolgreich gekoppelt",
+   "titleEn": "Co-electrolysis and direct reduction successfully coupled for the first time",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONndfQ1RLSTV1eUhpU2RzTWRQOXVxalY4TVNDeXRicktPekluX3dTYktMeF9FTklvaklubklfZFRJRGdjSWlnYVJxUFVDLTR2aUEyX3pKM1ZocU1lZDFoa2VzMWUyYTdleUw4VEVfVDZDcm1VSFk0NlZGM0lleTZzd1ptMkZYSTZrems5U2FOZVZNLWJ2M2oweUZKWHNyQXQwVmZJcE93N2U?oc=5",
+   "date": "2026-12-16T08:00:00.000Z",
+   "source": "Chemie.de",
+   "origin": "Chemie.de",
    "image": "",
    "topic": "Production & Technology",
    "region": "Germany",
@@ -10865,6 +10893,20 @@
    "score": 10
   },
   {
+   "title": "Orica Secures up to A$150m [US$99.3m] Government Loan to Support 50MW Hunter Valley Hydrogen Hub",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU0RsdEc5SE1kR1hMMS0ybXhEekQ3dWU1ZDl0R0ZfQm42NTJzMms5RkpnVF92cGxnR3pXeXBibWtZYzdxOU1zeHFLWEh5V2tUN1hEOGVUYzdtb0h2TmJrUjZMYkxLenN6UnVkTTBlZF9qVnZiTTZkTGNDRFhtalZobnJsa3N2SEk4SFZHZ3hfQUNkWkl2R19HR1lOM2NLV3E3SExHQ0FMUDRqRERTOFhCTXBWZWNnM0FWUGt1ZUlNN2hQSW12TG8wZTAwc2k2c05R?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 10
+  },
+  {
    "title": "Germany launches €183m green shipping funding call, including green H₂ infrastructure",
    "lang": "en",
    "summary": "",
@@ -10890,6 +10932,20 @@
    "topic": "Investments & FIDs",
    "region": "Benelux",
    "market": "core",
+   "score": 8
+  },
+  {
+   "title": "ACME Duqm Green Hydrogen Project Advances with 450MW Solar Development in Oman",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUloxUk16dk1mSmtIT0x0QlM4SVF2YnRZTzM4bHlKdzZIc19uQ2ZjZUgtZlNQNE9yWXFGUzhXaDB6T05MSlFSWlZZVVhBdXZScXRib1EwTG1ndXQtY0g5TFpvZmJ5R3NNTGhCVHB1T3NWLVA5Zk1PcU9OaG53WUZVTFdGcThoTWRkRUhYZFlJdWZ4T0lET2p3dVhSOGh0VDhtdkpGNEZSbHpIQk9hTlV2cEQxazZfQURGaFdUQ2FFMG5FQQ?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "source": "Construction Review",
+   "origin": "Deal search: project milestones",
+   "image": "",
+   "topic": "Production & Technology",
+   "region": "Middle East",
+   "market": "other",
    "score": 8
   },
   {
@@ -11079,8 +11135,8 @@
   {
    "name": "Industrylinqs",
    "shown": 19,
-   "status": "unreachable",
-   "error": "HTTP 403"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Hydrogen Tech World",
@@ -11097,8 +11153,8 @@
   {
    "name": "Hydrogen Central",
    "shown": 3,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "Hydrogen Europe",
@@ -11127,8 +11183,8 @@
   {
    "name": "Gasworld",
    "shown": 0,
-   "status": "unreachable",
-   "error": "HTTP 403"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "European Hydrogen Observatory",
@@ -11337,14 +11393,14 @@
   {
    "name": "Bioenergy International",
    "shown": 5,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "Green Air News",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "EAI_AGAIN"
   },
   {
    "name": "gCaptain",
@@ -11355,8 +11411,8 @@
   {
    "name": "Splash247",
    "shown": 2,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 415"
   },
   {
    "name": "Euractiv",
@@ -11469,14 +11525,14 @@
   {
    "name": "Gas Infrastructure Europe",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "UND_ERR_SOCKET"
   },
   {
    "name": "Gas for Climate",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "UND_ERR_SOCKET"
   },
   {
    "name": "GlobeNewswire (press releases)",
@@ -11900,7 +11956,7 @@
   },
   {
    "name": "Investing.com",
-   "shown": 15,
+   "shown": 16,
    "status": "ok",
    "error": ""
   },
@@ -11996,7 +12052,7 @@
   },
   {
    "name": "Deal search: final investment decisions",
-   "shown": 46,
+   "shown": 45,
    "status": "ok",
    "error": ""
   },
@@ -12020,7 +12076,7 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 89,
+   "shown": 91,
    "status": "ok",
    "error": ""
   },
@@ -12062,13 +12118,13 @@
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 18,
+   "shown": 19,
    "status": "ok",
    "error": ""
   },
   {
    "name": "Deal search: project milestones (DE)",
-   "shown": 7,
+   "shown": 8,
    "status": "ok",
    "error": ""
   }
