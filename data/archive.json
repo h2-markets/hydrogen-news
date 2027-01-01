@@ -1,6 +1,20 @@
 {
- "generatedAt": "2027-01-01T12:44:19.779Z",
+ "generatedAt": "2027-01-01T22:13:42.357Z",
  "articles": [
+  {
+   "title": "Brazil approves $4.6 billion investment in hydrogen and green iron",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeG9LM3pwcEV4WEZPYjlyT0x5Y1B6MElIbEw2OXY3eXJoYlMzdzRkMUJuc1hzcGhYMzBmckFUWE5KYldkdkZWbkVVcy1NeEQtSHA1ajRZYjhDMjZSSENCQzQ4WFV0MFhaT0dBbDZwSmFkSGRVM3ZJbDFoRFBhX2g5RjZzSDNaYnFQUjFTZlg0OHd2VFkxZ25jZNIBngFBVV95cUxOMnRYMmI5TVdkSVhFd3dESXNnLUVnclN5WnVYckpzNDQ0SlpFTXY1V0pFVHlyQjV5ZlgwV3FwbUk1dndQT2k1TUdFOW9FOWRIQjhfYWgyMVZnMjh5dGtnNWdBX28wekNNRkRycGxaYmp5VHpqMW11NzZsb1ZteG9jWk91NFpkS1V0XzdlZUJZc2J1WFJlSkNHaDFnQzhiUQ?oc=5",
+   "date": "2027-01-01T09:10:49.000Z",
+   "source": "GMK Center",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Latin America",
+   "market": "other",
+   "score": 9
+  },
   {
    "title": "California Hydrogen Hub Wins Back $1.2 Billion Federal Grant",
    "lang": "en",
@@ -581,6 +595,21 @@
    "score": 4
   },
   {
+   "title": "2400 km Wasserstoff-Pipeline: Europas Nord-Süd-Achse wird konkret",
+   "titleEn": "2,400 km hydrogen pipeline: Europe's north-south axis is taking shape",
+   "lang": "de",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUTVsNzJiMnBxTDVkaDlZd3RVeW1QWDBycU00SjVVWTJCM0RSVGFFbXdzTVV1VUJjVVJkZ1JOdWpITHRRUVlBUk5RbTEwdnhIeTB5VnhrdlVrMlVOZmhobDVjeUhZcG1GUkEtV1Y5T3J1Vl9XZUFwQUpjQkZHU2xkajlhaDFVS0Z3WkNnNlVKU1FYaVd6T0xURlJ5US1HQ252Zk9kZUFVRzlJWm5LNzNRSjdyT3pWR25PRWI1LW9pZkVvR2xCdFNN?oc=5",
+   "date": "2026-12-29T08:00:00.000Z",
+   "source": "ingenieur.de",
+   "origin": "ingenieur.de",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Germany",
+   "market": "core",
+   "score": 3
+  },
+  {
    "title": "EWI-Analyse: Geplante Wasserstoffspeicher reichen nicht für den künftigen Bedarf",
    "titleEn": "EWI analysis: Planned hydrogen storage facilities are not sufficient to meet future demand",
    "lang": "de",
@@ -611,6 +640,7 @@
   },
   {
    "title": "Elogen liefert 2,5-MW-Elektrolyseur für den Energiehub von CrossWind",
+   "titleEn": "Elogen supplies 2.5 MW electrolyzer for CrossWind's energy hub",
    "lang": "de",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRS10ZG1ZakdyNGVTeEhCTEt6QmZja2VYalZzUXc4a2pWSEdndU5Rb3R6TVdlYmwyQjMyV0JpcXBIQ2xXcWw3LWlyQ24xT2FmcThxbUprYmFWY1ZBTG5Cc1Bpc1lJTmFUUUdnVVcxbzd2dkJ1Y0ttSl9XQ1ZlMWN1d1ZpOWVBTkxITUg4NHdNenUtTUZudW9IcHhyTQ?oc=5",
@@ -1497,6 +1527,20 @@
    "region": "Germany",
    "market": "core",
    "score": 9
+  },
+  {
+   "title": "Denmark meets hydrogen pipeline booking threshold",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU181cktGR2dsdnhEMjZmNjJDbUNwOXVRSmstUHFtQlhna1NPRHNBYUdvaHZGeWRBMTZaYmdMUXdoLTl1LTZKbFJ3V2JIdzlFZVdFWmhNQ1NNWFVxd2QzRXI5RkZMLXVIWHRsVmxyX3ExbmZKU21rS0NjRWtpXzE5ai1xVTJudEh0YjhNZVJINHJBVkJCY21KNldoT3RObkNJWlBaeDJEdzNvb0I4MUthY3VEZjE0Unk3YzR0NGp3UkJyQQ?oc=5",
+   "date": "2026-12-23T18:48:42.000Z",
+   "source": "Argus Media",
+   "origin": "Argus Media",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Nordics",
+   "market": "core",
+   "score": 3
   },
   {
    "title": "Green hydrogen: Trafford 15MW scheme secures investment",
@@ -4167,6 +4211,20 @@
    "region": "Asia-Pacific",
    "market": "other",
    "score": 9
+  },
+  {
+   "title": "Lhyfe Secures 15M Funding as Virya Energy Acquires 54 Stake",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOE9pbDhPLVpYbzdQUGRSdV9TeHNpaTZrVE52ei1lcWluOWpxUmsxZWYyYkZUOUU3djBCWXZ5eElraTY3bUxEUnpJS2ZYNjE3aDdVTjRhdVhKZVhLNmEtcnBFcUlLQ3JpRHB3TTlUYlY1clVYazQ0U29aeTVNTS04QzhBUWR4ZktMRjlFWS1QM2NtSjlpdm9JanQtck91bmtoYUZCYVUyZXJOZms?oc=5",
+   "date": "2026-12-17T08:00:00.000Z",
+   "source": "Fuel Cells Works",
+   "origin": "Deal search: project milestones",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 7
   },
   {
    "title": "Subsidieregeling grootschalige productie volledig hernieuwbare waterstof via elektrolyse (OWE)",
@@ -6941,6 +6999,20 @@
    "score": 9
   },
   {
+   "title": "Hydrogen Generation Market to Reach USD 285.3 Billion by 2035 as Linde, Air Liquide, Air Products, Nel, ITM Power and Plug Power Shape Industry Growth",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOb1BMSTl6MXIyVjdKZFlScUNJX0R4bHJqbmllX0tqTk9RcWlkRTRJUE1xQ3BjU281ang5QjZxckFybXlkbTA0TWpZYlhlR3pkSWdWTG55QUpqUVowUlhQRjJjaDBXYzg1N3ZOUEJnRlREWFZVUTNxMnZ2ajE0Wk12SUE2UzlMU21RZFQtNlNkSFlLczFVZENNN0t1TlVFcEtsa1Q3b2gwSmpfZ3A1QWJwRzJLSGdXN0NQWEs2b1RUaG1JOGVaOTlpT0JzdW5nOUVPenAwcEFRYTkzS0doUVM1WFotLXRpOFB3d2xGbW10dDVRWlRneEVOa0xwRF95N3YyMlNGNzVCdHJjNnBuU2V4dW13NFNNQzJiUmpDLWxTcDJRRVIxQXNqSVJRb1FmNnc2VjJPYXBmTGxYQXZHRG5RTElRRFFrMi1oOWc?oc=5",
+   "date": "2026-12-11T08:00:00.000Z",
+   "source": "Business Insider",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Investments & FIDs",
+   "region": "Global",
+   "market": "other",
+   "score": 7
+  },
+  {
    "title": "Hydrogen Generation Market to Reach USD 285.3 Billion by",
    "lang": "en",
    "summary": "",
@@ -8709,6 +8781,20 @@
    "score": 6
   },
   {
+   "title": "Airbus helps fund engineering of RIC Energy's Spanish e-SAF project",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd3pscDdUQjBTcTBrTXFTMUw0V3kyQzVnV2tjQ29heV9weHdERFFyTmZWcTdWUGpUZm1meVpnYU9wNFpqTXplZVFmZlV5eU5ab1EtWkRmRGJJazBGRWpfVUl2RHhPRzl5dlZ2cGNyZjh2enR2WFE5SkdQN0FrSDBYTWNMNkFWN0xVZlBuWmhEd3ZVUmtLZTZRMVNjY2xBS2Z5Y3Q2dGlvWGdjdw?oc=5",
+   "date": "2026-12-08T08:00:00.000Z",
+   "source": "Renewables Now",
+   "origin": "Renewables Now",
+   "image": "",
+   "topic": "Aviation & e-SAF",
+   "region": "Other Europe",
+   "market": "eu",
+   "score": 3
+  },
+  {
    "title": "Hydrogen pipeline fire disrupts Rotterdam port operations",
    "lang": "en",
    "summary": "",
@@ -8720,20 +8806,6 @@
    "topic": "Infrastructure & Storage",
    "region": "Benelux",
    "market": "core",
-   "score": 3
-  },
-  {
-   "title": "Airbus helps fund engineering of RIC Energy's Spanish e-SAF project",
-   "lang": "en",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd3pscDdUQjBTcTBrTXFTMUw0V3kyQzVnV2tjQ29heV9weHdERFFyTmZWcTdWUGpUZm1meVpnYU9wNFpqTXplZVFmZlV5eU5ab1EtWkRmRGJJazBGRWpfVUl2RHhPRzl5dlZ2cGNyZjh2enR2WFE5SkdQN0FrSDBYTWNMNkFWN0xVZlBuWmhEd3ZVUmtLZTZRMVNjY2xBS2Z5Y3Q2dGlvWGdjdw?oc=5",
-   "date": "2026-12-08T07:23:01.000Z",
-   "source": "Renewables Now",
-   "origin": "Renewables Now",
-   "image": "",
-   "topic": "Aviation & e-SAF",
-   "region": "Other Europe",
-   "market": "eu",
    "score": 3
   },
   {
@@ -10921,6 +10993,20 @@
    "score": 10
   },
   {
+   "title": "NRFC tips $150m into Orica's Hunter Valley hydrogen hub in first Net Zero Fund deal",
+   "lang": "en",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmY5ZVkwT010bFhUYmF1UXE5OTBNMGxzd21ncjVnZnZqeTZNVlI5RjV5NWgwckNGSmJZZk14QUlWXzJSa1V6dXZQcXhYbDczQ1FyWDYyWEFQdW5kSkVkTXRNRWdIUUNDemNKRjkybWl4ekswYXBOeDNJUTlXN3cwT3d3Sm5DX0JLZUY3SDdIeEtYMHNwQk96WmpFSW92TlJ6ZW42QjJLN1hYS2d1b19xS1I1WFB4MFgwWVVSZndjREhzRFF1LWU1MDA1dTltVUXSAdsBQVVfeXFMUFZSV2cyeks1SlpGVncxM3ozcG9ZV3JRMEJFMndZdzUzMWlvTVlLbG05S1hqbUNpM19HN2xQa0VaRV9hTThrNEg2WVpuU18tc0JXd21iNk1kNDdNYWV6RUx2Z1FwU2ppTFNBeUxKZXlhMkNxblRRLVlCWlBOYm13R2dXa3k0d0tvaVJsYlE4QnFnNzY2WFNsYUxyS3NZV3BENWh6c0tsTnNIOVhDaTEyVUtGa0xZVVpKc1AtZm9DYXYySFRZaTgydnJNSUFMRXRUb3VWYWhDTmg2UEdn?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "source": "Business News Australia",
+   "origin": "Deal search: large investments and funding",
+   "image": "",
+   "topic": "Infrastructure & Storage",
+   "region": "Global",
+   "market": "other",
+   "score": 9
+  },
+  {
    "title": "EU approves €300m Dutch plan to bolster industrial shift to clean hydrogen",
    "lang": "en",
    "summary": "",
@@ -11135,8 +11221,8 @@
   {
    "name": "Industrylinqs",
    "shown": 19,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 403"
   },
   {
    "name": "Hydrogen Tech World",
@@ -11153,8 +11239,8 @@
   {
    "name": "Hydrogen Central",
    "shown": 3,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Hydrogen Europe",
@@ -11183,8 +11269,8 @@
   {
    "name": "Gasworld",
    "shown": 0,
-   "status": "ok",
-   "error": ""
+   "status": "unreachable",
+   "error": "HTTP 403"
   },
   {
    "name": "European Hydrogen Observatory",
@@ -11393,8 +11479,8 @@
   {
    "name": "Bioenergy International",
    "shown": 5,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Green Air News",
@@ -11411,8 +11497,8 @@
   {
    "name": "Splash247",
    "shown": 2,
-   "status": "unreachable",
-   "error": "HTTP 415"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Euractiv",
@@ -11525,14 +11611,14 @@
   {
    "name": "Gas Infrastructure Europe",
    "shown": 0,
-   "status": "unreachable",
-   "error": "UND_ERR_SOCKET"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "Gas for Climate",
    "shown": 0,
-   "status": "unreachable",
-   "error": "UND_ERR_SOCKET"
+   "status": "ok",
+   "error": ""
   },
   {
    "name": "GlobeNewswire (press releases)",
@@ -11584,7 +11670,7 @@
   },
   {
    "name": "Argus Media",
-   "shown": 3,
+   "shown": 4,
    "status": "ok",
    "error": ""
   },
@@ -11902,7 +11988,7 @@
   },
   {
    "name": "ingenieur.de",
-   "shown": 6,
+   "shown": 7,
    "status": "ok",
    "error": ""
   },
@@ -12076,7 +12162,7 @@
   },
   {
    "name": "Deal search: large investments and funding",
-   "shown": 91,
+   "shown": 94,
    "status": "ok",
    "error": ""
   },
@@ -12118,7 +12204,7 @@
   },
   {
    "name": "Deal search: project milestones",
-   "shown": 19,
+   "shown": 20,
    "status": "ok",
    "error": ""
   },
